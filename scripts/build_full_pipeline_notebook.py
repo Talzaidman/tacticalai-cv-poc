@@ -1,5 +1,6 @@
 """Build the single-video Colab driver for the automatic POC pipeline."""
 import json
+import argparse
 from pathlib import Path
 
 
@@ -42,16 +43,23 @@ evidence and unknowns. Contact and shooter are inferred offline, and outcome is 
 from google.colab import drive, userdata
 from pathlib import Path
 from datetime import datetime
-import json, os, shutil, subprocess, sys, zipfile
+import hashlib, json, os, shutil, subprocess, sys, zipfile
 
-drive.mount('/content/drive')
+cli_run = globals().get('CLI_RUN')
+if not cli_run:
+    drive.mount('/content/drive')
 ROOT = Path('/content/drive/MyDrive/TacticalAI')
 VIDEO_ROOT = ROOT / 'data/raw'
 CLIP_NAME = 'attack_clip2'  # Validate on this 7-second clip, then switch to 'galil_elion_offense_30s'.
+if cli_run:
+    CLIP_NAME = cli_run['clip']
 SHOT_MAX_HOLDER_AGE_S = 1.25  # Seconds from last measured control to possible basket contact.
 HOOP_STRIDE = 5  # Use 1 for the full-rate boxes-only reference.
+BACKBOARD_CALIBRATION = bool(cli_run.get('backboard_calibration', False)) if cli_run else False
 VIDEO = VIDEO_ROOT / f'{CLIP_NAME}.mp4'
 ARCHIVE = ROOT / 'code/tacticalai-source-adaptive-hoop.zip'
+if cli_run:
+    ARCHIVE = Path('/content/tacticalai-source.zip')
 MODEL_ROOT = ROOT / 'models'
 assert VIDEO.is_file(), VIDEO
 
@@ -70,7 +78,7 @@ def current_archive():
     return None
 
 source_archive = current_archive()
-if source_archive is None:
+if source_archive is None and not cli_run:
     print('Source archive missing or outdated in the current Drive mount. Refreshing the mount.')
     drive.mount('/content/drive', force_remount=True)
     source_archive = current_archive()
@@ -78,6 +86,17 @@ if source_archive is None:
     raise RuntimeError(f'Could not find the adaptive hoop source ZIP at {ARCHIVE}. '
                        'Check that Colab mounted the Google account containing TacticalAI.')
 print('Using source archive:', source_archive.name)
+
+if cli_run:
+    def sha256(path):
+        with path.open('rb') as stream:
+            return hashlib.file_digest(stream, 'sha256').hexdigest()
+
+    source_hash = sha256(source_archive)
+    if source_hash != cli_run['source_sha256']:
+        raise RuntimeError('Uploaded source archive hash mismatch')
+    video_hash = sha256(VIDEO)
+    print(f'Input SHA-256: {video_hash}', flush=True)
 
 WORK = Path('/content/tacticalai')
 if WORK.exists(): shutil.rmtree(WORK)
@@ -116,29 +135,56 @@ HOOP_STAGE = f'sam3-hoop-boxes-stride-{HOOP_STRIDE}'
 FINAL_STAGE = f'06-final-shots-boxes-stride-{HOOP_STRIDE}'
 if SHOT_MAX_HOLDER_AGE_S != 1.25:
     FINAL_STAGE += f'-holder-{SHOT_MAX_HOLDER_AGE_S}s'
+if BACKBOARD_CALIBRATION:
+    FINAL_STAGE += '-backboard-calibration'
 output_root = ROOT / 'outputs'
 output_root.mkdir(parents=True, exist_ok=True)
-candidates = [path for path in sorted(output_root.glob(f'unified-{CLIP_NAME}-*'), reverse=True)
-              if stage_complete(path/'01-foundation') and stage_complete(path/'02-segmented')]
+candidates = [] if cli_run else [
+    path for path in sorted(output_root.glob(f'unified-{CLIP_NAME}-*'), reverse=True)
+    if stage_complete(path/'01-foundation') and stage_complete(path/'02-segmented')]
 RUN = next((path for path in candidates if (path/HOOP_STAGE/CLIP_NAME/'experiment.json').is_file()),
            candidates[0] if candidates else None)
 if RUN is None:
-    RUN = output_root / (f'unified-{CLIP_NAME}-' + datetime.now().strftime('%Y%m%d-%H%M%S'))
+    run_id = cli_run['id'] if cli_run else datetime.now().strftime('%Y%m%d-%H%M%S')
+    RUN = output_root / f'unified-{CLIP_NAME}-{run_id}'
     RUN.mkdir()
     print('Starting persistent output:', RUN)
 else:
     print('Resuming persistent output:', RUN)
 
-try:
-    HF_TOKEN = userdata.get('HF_TOKEN')
-except Exception:
-    HF_TOKEN = None
+if cli_run:
+    HF_TOKEN = os.environ.get('HF_TOKEN')
+    (RUN/'run-inputs.json').write_text(json.dumps(dict(
+        source_sha256=source_hash, video_sha256=video_hash, clip=CLIP_NAME,
+        hoop_stride=HOOP_STRIDE, shot_max_holder_age_s=SHOT_MAX_HOLDER_AGE_S,
+        backboard_calibration=BACKBOARD_CALIBRATION,
+        gpu=torch.cuda.get_device_name(0), torch=torch.__version__,
+        ultralytics=ultralytics.__version__,
+    ), indent=2))
+else:
+    try:
+        HF_TOKEN = userdata.get('HF_TOKEN')
+    except Exception:
+        HF_TOKEN = None
 if not HF_TOKEN:
     from getpass import getpass
     HF_TOKEN = getpass('Hugging Face read token for facebook/sam3 (hidden): ').strip()
 if not HF_TOKEN:
     raise RuntimeError('HF_TOKEN is required for SAM 3')
 os.environ['HF_TOKEN'] = HF_TOKEN
+
+def run_stage(name, cmd):
+    with subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                          text=True, encoding='utf-8', errors='replace',
+                          env={**os.environ, 'PYTHONUNBUFFERED': '1'}) as process:
+        try:
+            for line in process.stdout:
+                print(line.replace(HF_TOKEN, '[REDACTED]'), end='', flush=True)
+        except KeyboardInterrupt:
+            process.terminate()
+            raise
+        if process.wait():
+            raise RuntimeError(f'{name} failed with exit code {process.returncode}')
 """),
     cell("code", r"""
 # Stage 1: fresh automatic tracks, camera/court, and projection.
@@ -157,10 +203,7 @@ else:
            '--person-track-buffer', '50',
            '--device', '0', '--imgsz', '1280', '--tiles', '--person-crops',
            '--automatic-court', '--court-models', str(MODEL_ROOT/'kalicalib')]
-    result = subprocess.run(cmd, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-    print(result.stdout)
-    if result.returncode:
-        raise RuntimeError(f'Foundation stage failed with exit code {result.returncode}; see output above')
+    run_stage('Foundation', cmd)
 print(json.loads((foundation/'experiment.json').read_text())['status'])
 """),
     cell("code", r"""
@@ -169,14 +212,10 @@ segmented = RUN / '02-segmented'
 if stage_complete(segmented):
     print('Reusing completed segmentation stage')
 else:
-    result = subprocess.run([sys.executable, '-m', 'tacticalai.silhouette_presentation',
+    run_stage('Segmentation', [sys.executable, '-m', 'tacticalai.silhouette_presentation',
         '--source', str(foundation), '--output', str(segmented),
         '--model', str(MODEL_ROOT/'yolo26s-seg.pt'), '--device', '0',
-        '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--cache-only'],
-        text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-    print(result.stdout)
-    if result.returncode:
-        raise RuntimeError(f'Segmentation stage failed with exit code {result.returncode}; see output above')
+        '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--cache-only'])
 print(json.loads((segmented/'experiment.json').read_text())['status'])
 """),
     cell("code", r"""
@@ -185,14 +224,10 @@ roles = RUN / '03-roles-teams'
 if not stage_complete(roles):
     if roles.exists():
         shutil.rmtree(roles)
-    result = subprocess.run([sys.executable, '-m', 'tacticalai.role_team_cli',
+    run_stage('Role/team', [sys.executable, '-m', 'tacticalai.role_team_cli',
         '--source', str(segmented), '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME,
         '--config', 'configs/role_team.json', '--model-cache', str(MODEL_ROOT/'role-clip'),
-        '--device', 'cuda:0', '--output', str(roles)],
-        text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-    print(result.stdout)
-    if result.returncode:
-        raise RuntimeError(f'Role/team stage failed with exit code {result.returncode}; see output above')
+        '--device', 'cuda:0', '--output', str(roles)])
 else:
     print('Reusing completed role/team stage')
 print(json.loads((roles/'experiment.json').read_text())['status'])
@@ -203,13 +238,9 @@ sam3_ball = RUN / '04-sam3-ball'
 if not stage_complete(sam3_ball):
     if sam3_ball.exists():
         shutil.rmtree(sam3_ball)
-    result = subprocess.run([sys.executable, '-m', 'tacticalai.sam3_ball_cli',
+    run_stage('SAM 3', [sys.executable, '-m', 'tacticalai.sam3_ball_cli',
         '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--output', str(sam3_ball),
-        '--prompt', 'basketball'],
-        text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-    print(result.stdout)
-    if result.returncode:
-        raise RuntimeError(f'SAM 3 stage failed with exit code {result.returncode}; see output above')
+        '--prompt', 'basketball'])
 else:
     print('Reusing completed SAM 3 stage')
 print(json.loads((sam3_ball/'experiment.json').read_text())['status'])
@@ -220,14 +251,10 @@ poses = RUN / '05-ball-poses'
 if not stage_complete(poses):
     if poses.exists():
         shutil.rmtree(poses)
-    result = subprocess.run([sys.executable, '-m', 'tacticalai.pose_cache_cli',
+    run_stage('Pose', [sys.executable, '-m', 'tacticalai.pose_cache_cli',
         '--people-results', str(roles), '--ball-results', str(sam3_ball),
         '--ball-prefix', 'SAM3-Native', '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME,
-        '--model', str(MODEL_ROOT/'yolo26n-pose.pt'), '--device', '0', '--output', str(poses)],
-        text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-    print(result.stdout)
-    if result.returncode:
-        raise RuntimeError(f'Pose stage failed with exit code {result.returncode}; see output above')
+        '--model', str(MODEL_ROOT/'yolo26n-pose.pt'), '--device', '0', '--output', str(poses)])
 else:
     print('Reusing completed pose stage')
 print(json.loads((poses/'experiment.json').read_text())['status'])
@@ -243,16 +270,7 @@ if not stage_complete(hoop):
            '--prompts', 'basketball hoop', 'basketball backboard']
     if HOOP_STRIDE > 1:
         cmd.extend(['--ball-results', str(sam3_ball)])
-    with subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                          text=True, encoding='utf-8', errors='replace') as process:
-        try:
-            for line in process.stdout:
-                print(line.replace(HF_TOKEN, '[REDACTED]'), end='', flush=True)
-        except KeyboardInterrupt:
-            process.terminate()
-            raise
-        if process.wait():
-            raise RuntimeError('SAM 3 hardware detection failed. See output above.')
+    run_stage('SAM 3 hardware detection', cmd)
 else:
     print('Reusing completed SAM 3 hardware detection stage')
 print((hoop/'summary.json').read_text())
@@ -263,17 +281,14 @@ final = RUN / FINAL_STAGE
 if not stage_complete(final):
     if final.exists():
         shutil.rmtree(final)
-    result = subprocess.run([sys.executable, '-m', 'tacticalai.ball_fusion_cli',
+    run_stage('Fusion', [sys.executable, '-m', 'tacticalai.ball_fusion_cli',
         '--people-results', str(roles), '--ball-results', str(sam3_ball),
         '--ball-prefix', 'SAM3-Native', '--pose-results', str(poses),
         '--hoop-results', str(hoop_root),
         '--shot-max-holder-age-s', str(SHOT_MAX_HOLDER_AGE_S),
         '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--output', str(final),
-        '--association', 'temporal', '--player-presentation', 'silhouettes'],
-        text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-    print(result.stdout)
-    if result.returncode:
-        raise RuntimeError(f'Fusion stage failed with exit code {result.returncode}; see output above')
+        '--association', 'temporal', '--player-presentation', 'silhouettes',
+        *(['--backboard-calibration'] if BACKBOARD_CALIBRATION else [])])
 else:
     print('Reusing completed fusion stage')
 print(json.loads((final/'experiment.json').read_text())['status'])
@@ -284,6 +299,8 @@ from IPython.display import Video, display
 clip_output = final/CLIP_NAME
 required = [final/'experiment.json', clip_output/'metadata.json', clip_output/'frames.jsonl',
             clip_output/'ball_possession.csv', clip_output/'annotated.mp4', clip_output/'shot_events.json']
+if BACKBOARD_CALIBRATION:
+    required.append(clip_output/'backboard_calibration.json')
 for path in required:
     assert path.is_file() and path.stat().st_size > 0, path
 manifest = json.loads((final/'experiment.json').read_text())
@@ -294,11 +311,47 @@ summary = dict(run=str(RUN), video=metadata['video'], counts=metadata['counts'],
                processing_s=metadata['processing_s'], limitations=manifest['limitations'])
 (RUN/'run-summary.json').write_text(json.dumps(summary, indent=2))
 print(json.dumps(summary, indent=2))
-display(Video(str(clip_output/'annotated.mp4'), embed=True, width=960, html_attributes='controls'))
+if cli_run:
+    with zipfile.ZipFile('/content/tacticalai-results.zip', 'w', zipfile.ZIP_DEFLATED) as bundle:
+        for path in [*required, RUN/'run-inputs.json', RUN/'run-summary.json']:
+            bundle.write(path, path.relative_to(RUN))
+else:
+    display(Video(str(clip_output/'annotated.mp4'), embed=True, width=960, html_attributes='controls'))
 """)
 ]
 
 notebook = {"nbformat": 4, "nbformat_minor": 5,
             "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
                          "accelerator": "GPU"}, "cells": cells}
-Path('notebooks/colab_full_pipeline.ipynb').write_text(json.dumps(notebook, indent=1), encoding='utf8')
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--cli-driver', type=Path)
+    parser.add_argument('--clip')
+    parser.add_argument('--run-id')
+    parser.add_argument('--source-sha256')
+    parser.add_argument('--backboard-calibration', action='store_true')
+    args = parser.parse_args()
+    if args.cli_driver is None:
+        Path('notebooks/colab_full_pipeline.ipynb').write_text(
+            json.dumps(notebook, indent=1), encoding='utf8')
+        return
+    if not all((args.clip, args.run_id, args.source_sha256)):
+        parser.error('--cli-driver requires --clip, --run-id and --source-sha256')
+    config = dict(clip=args.clip, id=args.run_id, source_sha256=args.source_sha256,
+                  backboard_calibration=args.backboard_calibration)
+    bootstrap = """from pathlib import Path
+import os
+token_file = Path('/content/tacticalai-hf-token')
+try:
+    os.environ['HF_TOKEN'] = token_file.read_text(encoding='utf-8').strip()
+finally:
+    token_file.unlink(missing_ok=True)
+"""
+    source = '\n\n'.join(''.join(item['source']) for item in cells if item['cell_type'] == 'code')
+    script = f'CLI_RUN = {config!r}\n{bootstrap}\n{source}\n'
+    compile(script, str(args.cli_driver), 'exec')
+    args.cli_driver.write_text(script, encoding='utf-8')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,5 +1,12 @@
 # TacticalAI basketball video analysis — complete handoff context
 
+**Colab CLI available (2026-11-28):** This Windows workstation now runs the
+official Google Colab CLI 0.8.0 in Ubuntu on WSL 2. Google Application Default
+Credentials (ADC) are configured in Ubuntu. A fresh Colab session ran a
+PyTorch CUDA smoke test on an NVIDIA L4 and was released through the CLI.
+The full Galil video run and its artifact handoff remain unverified.
+See [Colab CLI workflow](#colab-cli-workflow) for the runner and stop commands.
+
 **Latest combined presentation:** `outputs/players-ball-control-v6/` restores the
 automatic team-colored silhouettes/person captions and mini-map, while retaining
 v5's solid assigned-player box and orange ball marker/trail for both clips. Filled
@@ -238,10 +245,36 @@ This metadata was confirmed with `ffprobe`; these are source files, not syntheti
 ## 5. Tools and infrastructure discussion
 
 - User has no capable local GPU and wants to use **Google Colab**.
-- Preferred developer UX: **write/review source in VS Code**, connect a Jupyter notebook to a **Colab GPU runtime** via the official Colab VS Code extension, and manage modular `.py` code in a Git repository. The runtime does not automatically have local source files or videos; use explicit synchronization/upload or `git clone/pull` and separately stage video assets in Colab or Drive.
+- Edit and review modular Python in VS Code. Use the Colab CLI for scripted GPU jobs and the VS Code Colab extension for interactive notebook work. Stage input clips separately in private Drive storage.
 - Colab is ephemeral; avoid assumptions of persistent installed packages, files, checkpoints or environment. Preserve reproducible configs, dependencies and run outputs; sync artifacts back to persistent storage.
 - CPU/local is suitable for geometry, lightweight transforms, visualization and evaluation. GPU preferred for PyTorch inference.
 - No database, API, frontend or MLOps platform required for the initial two clips.
+
+### Colab CLI workflow
+
+From PowerShell in the repository root, run:
+
+```powershell
+pwsh -NoProfile -File ./scripts/run_colab.ps1 -Auth adc
+```
+
+- The default job uses `galil_elion_offense_30s` on an L4. The runner packages
+  local source, uploads it, verifies its SHA-256 in Colab, and records the clip
+  hash and run settings. It retrieves the annotated MP4, frame data, run
+  metadata, and logs under `outputs/colab-cli/<run-id>/`. Intermediate outputs
+  persist in Drive. Use `-PrepareOnly` to verify local packaging without a GPU.
+- The clip and court models must be staged in `MyDrive/TacticalAI/data/raw/`
+  and `MyDrive/TacticalAI/models/kalicalib/`. Drive consent may be interactive.
+  SAM 3 requires a Hugging Face read token with access to `facebook/sam3`.
+  Add `-SaveHfToken` once to store it encrypted for the current Windows account.
+  Subsequent runs use it automatically when `HF_TOKEN` is unset.
+- To cancel, press **Ctrl+C**. The runner attempts to release its GPU on
+  exit. Verify with `wsl.exe --exec bash -lc 'colab --auth adc sessions'`.
+  If the job's session remains active, stop that exact session with
+  `wsl.exe --exec bash -lc 'colab --auth adc stop -s cli-RUN-ID'`.
+
+See the [README setup instructions](../README.md#colab-cli-from-windows)
+for installation and Google authorization.
 
 ## 6. Tracker selection and current experiment plan
 

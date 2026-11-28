@@ -18,7 +18,7 @@ from .pass_events import PassConfig, infer_pass_events
 from .video_set import resolve_clips
 
 
-def run(source, videos, clips, output, source_url=None):
+def run(source, videos, clips, output, source_url=None, *, smooth_minimap=True):
     manifest_path = source/'experiment.json'
     manifest = json.loads(manifest_path.read_text(encoding='utf8'))
     if (manifest.get('status') != 'complete' or
@@ -31,15 +31,16 @@ def run(source, videos, clips, output, source_url=None):
         source_experiment_sha256=sha256(manifest_path), clips={},
         presentation=dict(player_colors='anonymous automatic team groups',
             team_palette_bgr={'A':[230,155,65], 'B':[70,175,245]},
-            minimap_smoothing='robust Kalman/RTS over observed identity segments',
-            raw_court_xy_preserved=True, gaps_filled=False,
+            minimap_smoothing='robust Kalman/RTS over observed identity segments' if smooth_minimap else None,
+            raw_court_xy_preserved=True, player_gaps_filled=False,
             offline_future_frames_used=True),
         limitations=[
             'Smoothness is not court-position accuracy; calibration may be smoothly wrong.',
             'Team A/B are automatic anonymous clip-local groups, not roster identities.',
             'Missing player observations remain missing; no off-screen position is invented.',
             'Ball/controller evidence is inherited unchanged from the completed source run.',
-            'Pass paths are endpoint interpolations, not reconstructed airborne trajectories.'])
+            'Minimap passes link every estimated handler change, including turnovers.',
+            'The interpolated minimap ball marker is an offline display estimate.'])
     write_json(output/'experiment.json', report)
     started = time.perf_counter()
     try:
@@ -60,9 +61,13 @@ def run(source, videos, clips, output, source_url=None):
             for index, frame in enumerate(frames):
                 if frame['frame_idx'] != index or abs(frame['timestamp_s']-index/info['fps']) > 1e-6:
                     raise ValueError('Source frame timeline differs from the video')
-            stabilize_minimap(frames, info['fps'])
+            smoothing = None
+            if smooth_minimap:
+                stabilize_minimap(frames, info['fps'])
+                smoothing = dict(method='robust Kalman/RTS', display_only=True,
+                    raw_court_xy_preserved=True, gaps_filled=False,
+                    offline_future_frames_used=True, diagnostics=minimap_smoothing_summary(frames))
             pass_audit = infer_pass_events(frames, info['fps'], PassConfig())
-            diagnostics = minimap_smoothing_summary(frames)
             target = output/clip
             target.mkdir()
             shot_audit_path = source_folder/'shot_events.json'
@@ -83,19 +88,14 @@ def run(source, videos, clips, output, source_url=None):
             result = dict(status='complete', video=info,
                 source=dict(frames=str(source_frames_path.resolve()),
                     frames_sha256=expected, metadata_sha256=sha256(source_meta_path)),
-                minimap_smoothing=dict(method='robust Kalman/RTS', display_only=True,
-                    raw_court_xy_preserved=True, gaps_filled=False,
-                    offline_future_frames_used=True, diagnostics=diagnostics),
+                minimap_smoothing=smoothing,
                 ball_minimap_projection=dict(enabled=False,
                     reason='airborne ball depth is not observable from one broadcast view'),
-                pass_visualization=dict(method='offline controller-change endpoint interpolation',
+                pass_visualization=dict(method='offline handler-change endpoint interpolation',
                     accepted_events=pass_audit['accepted_events'],
-                    conservative_events=pass_audit['conservative_events'],
-                    tentative_events=pass_audit['tentative_events'],
-                    tentative_policy=pass_audit['tentative_policy'],
-                    styles=dict(conservative='solid orange',tentative='dashed yellow'),
+                    drawable_events=pass_audit['drawable_events'],
+                    frames_with_ball_estimate=sum(frame['ball_minimap_estimate'] is not None for frame in frames),
                     true_airborne_trajectory_known=False,
-                    same_automatic_team_required=True,
                     audit_artifact='pass_events.json'),
                 inherited_counts=metadata.get('counts'), annotated_frames_decoded=decoded,
                 accuracy_metrics=None,
@@ -110,8 +110,8 @@ def run(source, videos, clips, output, source_url=None):
         (output/'index.html').write_text(
             '<!doctype html><meta charset="utf-8"><title>Stable team minimap</title>'
             '<body style="margin:20px;background:#111;color:#eee;font:16px Arial">'
-            '<p>Automatic anonymous teams; offline display-only minimap smoothing and inferred passes. '
-            'Pass and shot lines show inferred endpoints.</p>'+''.join(
+            '<p>Orange arrows connect successive estimated ball handlers. '
+            'The orange dot shows an interpolated ball position.</p>'+''.join(
                 f'<h2>{clip}</h2><video controls preload="metadata" style="width:min(100%,1100px)" '
                 f'src="{clip}/annotated.mp4"></video>' for clip, _ in resolve_clips(videos, clips))+
             '</body>', encoding='utf8')
@@ -132,8 +132,10 @@ def main():
     parser.add_argument('--clips', nargs='+', required=True)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--source-url', help='Optional Drive/source provenance URL')
+    parser.add_argument('--pass-only', action='store_true', help='Keep cached player and handler positions as saved')
     args = parser.parse_args()
-    run(args.source, args.videos, args.clips, args.output, args.source_url)
+    run(args.source, args.videos, args.clips, args.output, args.source_url,
+        smooth_minimap=not args.pass_only)
 
 
 if __name__ == '__main__':

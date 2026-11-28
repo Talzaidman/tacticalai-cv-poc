@@ -1,38 +1,17 @@
-"""Conservative offline pass inference from controller-change endpoints.
-
-This module does not reconstruct an airborne ball in court coordinates.  It
-looks for a stable controller, a bounded interval without a controller, and a
-stable different controller on the same automatic team.  The displayed path
-is explicitly an interpolation between the two player floor positions.
-"""
-from collections import Counter
+"""Offline minimap links between successive estimated ball handlers."""
 from dataclasses import asdict, dataclass
+from itertools import pairwise
 import math
 
 
 @dataclass(frozen=True)
 class PassConfig:
-    minimum_control_s: float = .12
-    minimum_flight_s: float = .12
-    maximum_flight_s: float = 2.0
-    minimum_court_distance_m: float = .9
-    minimum_measured_ball_fraction: float = .15
-    minimum_visible_ball_fraction: float = .50
     endpoint_hold_s: float = .35
     maximum_endpoint_interpolation_s: float = .50
 
     def __post_init__(self):
-        values = asdict(self).values()
-        if any(not math.isfinite(value) for value in values):
-            raise ValueError('Pass settings must be finite')
-        if min(values) < 0 or self.minimum_control_s <= 0 or self.maximum_flight_s <= 0:
-            raise ValueError('Pass durations and distance must be non-negative')
-        if self.minimum_flight_s > self.maximum_flight_s:
-            raise ValueError('Minimum pass duration exceeds maximum')
-        if not 0 <= self.minimum_measured_ball_fraction <= 1:
-            raise ValueError('Invalid measured-ball fraction')
-        if not 0 <= self.minimum_visible_ball_fraction <= 1:
-            raise ValueError('Invalid visible-ball fraction')
+        if any(not math.isfinite(value) or value < 0 for value in asdict(self).values()):
+            raise ValueError('Minimap pass durations must be finite and non-negative')
 
 
 def _owner(frame):
@@ -52,24 +31,19 @@ def _runs(frames):
     return result
 
 
-def _owner_team(frames, run):
-    first,last,owner=run
-    teams=[]
-    for frame in frames[first:last+1]:
-        teams.extend(row.get('team_id') for row in frame['tracks']
-                     if row.get('player_id') == owner and row.get('role') == 'player'
-                     and row.get('team_id') is not None)
-    return Counter(teams).most_common(1)[0][0] if teams else None
+def _point(value):
+    if value is not None and len(value) == 2 and all(math.isfinite(float(x)) for x in value):
+        return [float(x) for x in value]
+    return None
 
 
 def _endpoint(frames, run, reverse=False):
     first,last,_=run
     indexes=range(last,first-1,-1) if reverse else range(first,last+1)
     for index in indexes:
-        point=frames[index]['possession'].get('minimap_xy_m')
-        if (point is not None and len(point) == 2 and
-                all(math.isfinite(float(value)) for value in point)):
-            return index,[float(point[0]),float(point[1])],dict(
+        point = _point(frames[index]['possession'].get('minimap_xy_m'))
+        if point is not None:
+            return index, point, dict(
                 source='observed_controller_minimap',anchor_frames=[index],
                 offline_future_frames_used=False)
     return None,None,None
@@ -123,121 +97,99 @@ def _interpolated_endpoint(frames,anchor,owner,fps,maximum_s):
     return point,quality
 
 
-def infer_pass_events(frames, fps, config=PassConfig()):
-    """Annotate frames with endpoint-derived same-team pass visualizations.
+def _resolve_endpoint(frames, run, fps, config, *, reverse=False):
+    index, point, quality = _endpoint(frames, run, reverse)
+    if point is not None:
+        return index, point, quality
+    anchor = run[1] if reverse else run[0]
+    point, quality = _interpolated_endpoint(
+        frames, anchor, run[2], fps, config.maximum_endpoint_interpolation_s)
+    return anchor if point is not None else None, point, quality
 
-    Returns an audit dictionary. Rejections remain available for development
-    review and no rejected candidate is rendered.
-    """
+
+def _same_scene(frames, first, last):
+    shot = frames[first].get('calibration', {}).get('shot')
+    return all(
+        frame.get('calibration', {}).get('shot') == shot and not frame.get('ball_camera_cut_reset')
+        for frame in frames[first + 1:last + 1]
+    )
+
+
+def _interpolate_marker(frames, first, last, start, end, source):
+    for index in range(first + 1, last + 1):
+        if frames[index]['ball_minimap_estimate'] is None:
+            progress = (index - first) / (last - first)
+            point = [a + (b - a) * progress for a, b in zip(start, end)]
+            frames[index]['ball_minimap_estimate'] = dict(xy_m=point, source=source)
+
+
+def infer_pass_events(frames, fps, config=PassConfig()):
+    """Link every change of estimated handler and infer a display-only ball marker."""
     if not math.isfinite(fps) or fps <= 0:
         raise ValueError('Invalid FPS')
     for frame in frames:
-        frame['pass_event']=None
-    minimum_control=max(1,math.ceil(config.minimum_control_s*fps-1e-9))
-    minimum_flight=max(1,math.ceil(config.minimum_flight_s*fps-1e-9))
-    maximum_flight=max(minimum_flight,math.floor(config.maximum_flight_s*fps+1e-9))
-    hold=math.floor(config.endpoint_hold_s*fps+1e-9)
-    decisions=[];events=[]
-    runs=_runs(frames)
-    for source,gap,target in zip(runs,runs[1:],runs[2:]):
-        if source[2] is None or gap[2] is not None or target[2] is None:
+        owner = _owner(frame)
+        point = _point(frame['possession'].get('minimap_xy_m')) if owner is not None else None
+        frame['pass_event'] = None
+        frame['ball_minimap_estimate'] = (
+            dict(xy_m=point, source='estimated_handler_floor_position') if point is not None else None)
+
+    hold = math.floor(config.endpoint_hold_s * fps + 1e-9)
+    handlers = [run for run in _runs(frames) if run[2] is not None]
+    for first, last, _ in handlers:
+        anchors = (index for index in range(first, last + 1) if frames[index]['ball_minimap_estimate'])
+        for left, right in pairwise(anchors):
+            if right - left > 1 and _same_scene(frames, left, right):
+                start = frames[left]['ball_minimap_estimate']['xy_m']
+                end = frames[right]['ball_minimap_estimate']['xy_m']
+                _interpolate_marker(frames, left, right, start, end, 'interpolated_same_handler_gap')
+
+    events = []
+    for source, target in pairwise(handlers):
+        source_last, receive = source[1], target[0]
+        changed_handler = source[2] != target[2]
+        source_index, start, source_quality = _resolve_endpoint(
+            frames, source, fps, config, reverse=True)
+        target_index, end, target_quality = _resolve_endpoint(frames, target, fps, config)
+        drawable = start is not None and end is not None
+        same_scene = _same_scene(frames, source_last, receive)
+        if drawable and same_scene:
+            marker_source = 'interpolated_handler_change' if changed_handler else 'interpolated_same_handler_gap'
+            _interpolate_marker(frames, source_last, receive, start, end, marker_source)
+        if not changed_handler:
             continue
-        if source[2] == target[2]:
-            continue
-        decision=dict(source_player_id=source[2],target_player_id=target[2],
-                      release_frame=gap[0],receive_frame=target[0],accepted=False)
-        shot = next((event for index in range(gap[0], target[0]+1)
-                     if (event := frames[index].get('shot_event')) and event['contact_frame'] == index), None)
-        if shot is not None:
-            decision.update(reason='possible_basket_contact_in_pass_interval',
-                            reasons=['possible_basket_contact_in_pass_interval'], shot_event_id=shot['event_id'])
-            decisions.append(decision)
-            continue
-        source_count=source[1]-source[0]+1;target_count=target[1]-target[0]+1
-        flight_count=gap[1]-gap[0]+1
-        violations=[]
-        if source_count < minimum_control or target_count < minimum_control:
-            violations.append('unstable_control_endpoint')
-        if not minimum_flight <= flight_count <= maximum_flight:
-            violations.append('flight_duration_out_of_range')
-        shots={frames[index].get('calibration',{}).get('shot')
-               for index in range(source[1],target[0]+1)}
-        if len(shots) != 1 or None in shots:
-            violations.append('scene_changed_or_unknown')
-        source_team=_owner_team(frames,source);target_team=_owner_team(frames,target)
-        decision.update(source_team=source_team,target_team=target_team)
-        if source_team is None or target_team is None:
-            violations.append('unknown_team')
-        elif source_team != target_team:
-            violations.append('different_team')
-        source_position_frame,start,source_position_quality=_endpoint(frames,source,reverse=True)
-        target_position_frame,end,target_position_quality=_endpoint(frames,target)
-        if start is None:
-            start,source_position_quality=_interpolated_endpoint(
-                frames,source[1],source[2],fps,config.maximum_endpoint_interpolation_s)
-            source_position_frame=source[1] if start is not None else None
-        if end is None:
-            end,target_position_quality=_interpolated_endpoint(
-                frames,target[0],target[2],fps,config.maximum_endpoint_interpolation_s)
-            target_position_frame=target[0] if end is not None else None
-        decision.update(source_position_frame=source_position_frame,
-                        target_position_frame=target_position_frame,
-                        source_position_quality=source_position_quality,
-                        target_position_quality=target_position_quality)
-        distance=math.dist(start,end) if start is not None and end is not None else None
-        decision['court_distance_m']=distance
-        if distance is None or distance < config.minimum_court_distance_m:
-            violations.append('missing_or_too_close_court_endpoints')
-        ball_states=[frames[index]['ball_temporal'].get('state','none')
-                     for index in range(gap[0],target[0]+1)]
-        measured=sum(state == 'detected' for state in ball_states)/len(ball_states)
-        visible=sum(state != 'none' for state in ball_states)/len(ball_states)
-        decision.update(measured_ball_fraction=measured,visible_ball_fraction=visible)
-        if (measured < config.minimum_measured_ball_fraction or
-                visible < config.minimum_visible_ball_fraction):
-            violations.append('insufficient_ball_evidence')
-        # User-requested recall tier: include every candidate with an unstable
-        # endpoint, plus candidates where exactly one/both automatic team labels
-        # are unavailable. Known opposing-team changes remain rejected.
-        tentative=('unstable_control_endpoint' in violations or 'unknown_team' in violations)
-        drawable=start is not None and end is not None
-        if violations and not (tentative and drawable):
-            decision.update(reason=violations[0],reasons=violations)
-            decisions.append(decision);continue
-        interpolated_endpoint=any(quality is not None and
-            quality.get('source')=='bounded_same_identity_interpolation'
-            for quality in (source_position_quality,target_position_quality))
-        event_warnings=list(violations)
-        if interpolated_endpoint:
-            event_warnings.append('interpolated_endpoint')
-        confidence='tentative' if event_warnings else 'conservative'
-        event_id=f"pass-{len(events)+1:04d}"
-        display_end=min(len(frames)-1,target[0]+hold)
-        event=dict(event_id=event_id,source_player_id=source[2],target_player_id=target[2],
-                   team_id=source_team or target_team,release_frame=gap[0],receive_frame=target[0],
-                   display_end_frame=display_end,start_xy_m=start,end_xy_m=end,
-                   source_position_frame=source_position_frame,
-                   target_position_frame=target_position_frame,
-                   source_position_quality=source_position_quality,
-                   target_position_quality=target_position_quality,
-                   court_distance_m=distance,measured_ball_fraction=measured,
-                   visible_ball_fraction=visible,
-                   method='offline_controller_change_endpoint_interpolation',
-                   confidence=confidence,relaxed_reasons=event_warnings,
-                   true_airborne_trajectory_known=False)
-        for index in range(gap[0],display_end+1):
-            in_flight=index <= target[0]
-            progress=(min(index,target[0])-gap[0])/max(1,target[0]-gap[0])
-            frames[index]['pass_event']=dict(event,progress=float(progress),
-                phase='inferred_in_flight' if in_flight else 'confirmed_endpoint_hold')
+
+        release = source_last + 1
+        display_start = release if same_scene else receive
+        display_end = min(len(frames) - 1, receive + hold)
+        event = dict(
+            event_id=f'pass-{len(events) + 1:04d}',
+            source_player_id=source[2], target_player_id=target[2],
+            release_frame=release, receive_frame=receive,
+            display_start_frame=display_start if drawable else None,
+            display_end_frame=display_end if drawable else None,
+            start_xy_m=start, end_xy_m=end,
+            source_position_frame=source_index, target_position_frame=target_index,
+            source_position_quality=source_quality, target_position_quality=target_quality,
+            drawable=drawable, same_scene=same_scene,
+            method='offline_handler_change_endpoint_interpolation',
+            true_airborne_trajectory_known=False,
+        )
         events.append(event)
-        decision.update(accepted=True,confidence=confidence,reasons=event_warnings,
-                        reason=('user_requested_relaxed_candidate' if event_warnings else
-                                'same_team_stable_controller_change'))
-        decisions.append(decision)
-    return dict(configuration=asdict(config),events=events,decisions=decisions,
-                accepted_events=len(events),airborne_ball_depth_estimated=False,
-                conservative_events=sum(e['confidence']=='conservative' for e in events),
-                tentative_events=sum(e['confidence']=='tentative' for e in events),
-                tentative_policy=['unstable_control_endpoint','unknown_team','interpolated_endpoint'],
-                offline_future_frames_used=True)
+
+    for index, event in enumerate(events):
+        if not event['drawable']:
+            continue
+        if index + 1 < len(events):
+            event['display_end_frame'] = min(
+                event['display_end_frame'], events[index + 1]['release_frame'] - 1)
+        source_last = event['release_frame'] - 1
+        receive = event['receive_frame']
+        for frame_index in range(event['display_start_frame'], event['display_end_frame'] + 1):
+            progress = (min(frame_index, receive) - source_last) / (receive - source_last)
+            frames[frame_index]['pass_event'] = dict(
+                event, progress=progress,
+                phase='interpolated_between_handlers' if frame_index < receive else 'endpoint_hold')
+    return dict(configuration=asdict(config), events=events, accepted_events=len(events),
+                drawable_events=sum(event['drawable'] for event in events),
+                airborne_ball_depth_estimated=False, offline_future_frames_used=True)

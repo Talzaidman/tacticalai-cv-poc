@@ -35,7 +35,7 @@ def inputs(states, rows=None):
 
 
 class FusionTests(unittest.TestCase):
-    def test_same_team_controller_change_creates_endpoint_pass_not_ball_projection(self):
+    def test_handler_change_interpolates_a_display_marker_between_endpoints(self):
         frames=[]
         owners=['a']*5+[None]*5+['b']*5
         for index,owner in enumerate(owners):
@@ -49,44 +49,55 @@ class FusionTests(unittest.TestCase):
         audit=infer_pass_events(frames,25,PassConfig(endpoint_hold_s=0))
         self.assertEqual(audit['accepted_events'],1)
         event=audit['events'][0]
-        self.assertEqual(event['confidence'],'conservative')
         self.assertEqual((event['start_xy_m'],event['end_xy_m']),([2.,4.],[8.,7.]))
         self.assertFalse(event['true_airborne_trajectory_known'])
         self.assertIsNone(frames[4]['pass_event'])
-        self.assertEqual(frames[5]['pass_event']['progress'],0.)
+        self.assertAlmostEqual(frames[5]['pass_event']['progress'],1/6)
+        self.assertEqual(frames[7]['ball_minimap_estimate'],
+                         dict(xy_m=[5.,5.5],source='interpolated_handler_change'))
         self.assertEqual(frames[10]['pass_event']['progress'],1.)
 
-    def test_opponent_controller_change_is_not_rendered_as_pass(self):
-        frames=[]
-        owners=['a']*5+[None]*5+['b']*5
-        for index,owner in enumerate(owners):
-            team='A' if owner=='a' else 'B'
-            rows=[] if owner is None else [dict(player_id=owner,role='player',team_id=team)]
-            point={'a':[2.,4.],'b':[8.,7.]}.get(owner)
-            frames.append(dict(frame_idx=index,calibration=dict(shot=1),tracks=rows,
-                ball_temporal=dict(state='detected'),
-                possession=dict(controller_person_id=owner,minimap_xy_m=point)))
-        audit=infer_pass_events(frames,25)
-        self.assertEqual(audit['accepted_events'],0)
-        self.assertEqual(audit['decisions'][0]['reason'],'different_team')
-        self.assertTrue(all(frame['pass_event'] is None for frame in frames))
+    def test_every_change_draws_even_for_one_frame_or_different_team(self):
+        owners = ['a', 'b', 'c', None, 'c']
+        points = {'a': [2., 4.], 'b': [2.2, 4.], 'c': [7., 7.]}
+        frames = [
+            dict(calibration=dict(shot=1), tracks=[dict(player_id=owner, team_id=team)],
+                 ball_temporal=dict(state='none'),
+                 possession=dict(controller_person_id=owner, minimap_xy_m=points.get(owner)))
+            for owner, team in zip(owners, ('A', 'B', None, None, None))
+        ]
+        audit = infer_pass_events(frames, 25)
+        self.assertEqual(audit['drawable_events'], 2)
+        self.assertEqual([(e['source_player_id'], e['target_player_id']) for e in audit['events']],
+                         [('a', 'b'), ('b', 'c')])
+        self.assertEqual(frames[1]['pass_event']['event_id'], 'pass-0001')
+        self.assertEqual(frames[1]['pass_event']['progress'], 1.)
+        self.assertEqual(frames[2]['pass_event']['event_id'], 'pass-0002')
+        self.assertEqual(frames[3]['ball_minimap_estimate']['source'], 'interpolated_same_handler_gap')
 
-    def test_unstable_or_unknown_team_candidates_are_tentative(self):
-        for kind in ('unstable','unknown_team'):
-            owners=['a']*(2 if kind=='unstable' else 5)+[None]*5+['b']*5
-            frames=[]
-            for index,owner in enumerate(owners):
-                team=None if kind=='unknown_team' and owner=='b' else 'A'
-                rows=[] if owner is None else [dict(player_id=owner,role='player',team_id=team)]
-                point={'a':[2.,4.],'b':[8.,7.]}.get(owner)
-                frames.append(dict(frame_idx=index,calibration=dict(shot=1),tracks=rows,
-                    ball_temporal=dict(state='detected'),
-                    possession=dict(controller_person_id=owner,minimap_xy_m=point)))
-            audit=infer_pass_events(frames,25)
-            self.assertEqual(audit['accepted_events'],1)
-            self.assertEqual(audit['events'][0]['confidence'],'tentative')
-            self.assertIn('unstable_control_endpoint' if kind=='unstable' else 'unknown_team',
-                          audit['events'][0]['relaxed_reasons'])
+    def test_change_without_court_endpoint_remains_auditable(self):
+        frames = [
+            dict(tracks=[], possession=dict(controller_person_id=owner, minimap_xy_m=point))
+            for owner, point in [(None, None), ('a', [2., 4.]), (None, None), ('b', None), (None, None)]
+        ]
+        audit = infer_pass_events(frames, 25)
+        self.assertEqual(audit['accepted_events'], 1)
+        self.assertEqual(audit['drawable_events'], 0)
+        self.assertIsNone(audit['events'][0]['end_xy_m'])
+        self.assertTrue(all(frame['pass_event'] is None for frame in frames))
+        self.assertIsNone(frames[2]['ball_minimap_estimate'])
+        self.assertIsNone(frames[-1]['ball_minimap_estimate'])
+
+    def test_missing_map_position_within_a_handler_run_is_interpolated(self):
+        frames = [
+            dict(calibration=dict(shot=1), tracks=[],
+                 possession=dict(controller_person_id='a', minimap_xy_m=point))
+            for point in ([2., 4.], None, [4., 8.])
+        ]
+        audit = infer_pass_events(frames, 25)
+        self.assertEqual(audit['accepted_events'], 0)
+        self.assertEqual(frames[1]['ball_minimap_estimate'],
+                         dict(xy_m=[3., 6.], source='interpolated_same_handler_gap'))
 
     def test_missing_receiver_endpoint_uses_bounded_same_identity_interpolation(self):
         owners=['a']*5+[None]*5+['b']*5+[None]
@@ -109,8 +120,7 @@ class FusionTests(unittest.TestCase):
         audit=infer_pass_events(frames,25)
         self.assertEqual(audit['accepted_events'],1)
         event=audit['events'][0]
-        self.assertEqual(event['confidence'],'tentative')
-        self.assertIn('interpolated_endpoint',event['relaxed_reasons'])
+        self.assertTrue(event['drawable'])
         self.assertEqual(event['target_position_quality']['source'],
                          'bounded_same_identity_interpolation')
         self.assertEqual(event['target_position_quality']['anchor_frames'],[9,15])

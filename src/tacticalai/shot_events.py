@@ -93,7 +93,7 @@ def _shooter(frames, index, holder_index, approach_index, recent, fps, config):
 def _basket_end(frames, index, hardware, fps, width, height, court, config):
     """Match observed hardware against projections of two nominal 3D targets."""
     frame = frames[index]
-    matrix = frame.get('image_to_court_h')
+    matrix = frame.get('upstream_floor_camera', frame).get('image_to_court_h')
     if matrix is None or frame['calibration'].get('shot') is None:
         return None, 'missing_camera_at_contact', None
     camera_shot = frame['calibration']['shot']
@@ -102,8 +102,9 @@ def _basket_end(frames, index, hardware, fps, width, height, court, config):
         calibration = frames[anchor]['calibration']
         if calibration.get('shot') != camera_shot:
             return None, 'missing_recent_camera_pose', None
-        camera = (calibration.get('evidence') or {}).get('camera') or {}
-        anchor_h = frames[anchor].get('image_to_court_h')
+        upstream = frames[anchor].get('upstream_floor_camera', frames[anchor])
+        camera = (upstream['calibration'].get('evidence') or {}).get('camera') or {}
+        anchor_h = upstream.get('image_to_court_h')
         if anchor_h is not None and camera.get('rotation') is not None and camera.get('reason') is None:
             break
         if frames[anchor].get('ball_camera_cut_reset'):

@@ -40,7 +40,7 @@ def make_flight(side='left', kind='hoop'):
 
 
 class ShotEventsTests(unittest.TestCase):
-    def test_measured_approach_draws_offline_shot_and_blocks_rebound_as_pass(self):
+    def test_measured_approach_draws_offline_shot_alongside_handler_change(self):
         frames = make_flight()
         audit = infer_shot_events(frames, INFO, COURT)
         self.assertEqual(audit['contact_candidates'], 1)
@@ -62,8 +62,10 @@ class ShotEventsTests(unittest.TestCase):
             owner = frame['possession']['controller_person_id']
             if owner:
                 frame['tracks'] = [dict(player_id=owner, role='player', team_id='A')]
-        self.assertEqual(infer_pass_events(frames, INFO['fps'])['decisions'][0]['reason'],
-                         'possible_basket_contact_in_pass_interval')
+        transition, = infer_pass_events(frames, INFO['fps'])['events']
+        self.assertTrue(transition['drawable'])
+        self.assertEqual(frames[8]['pass_event']['event_id'], transition['event_id'])
+        self.assertEqual(frames[8]['shot_event']['event_id'], event['event_id'])
 
     def test_stale_holder_and_continuity_fill_leave_shooter_unknown(self):
         frames = make_flight('right', 'backboard')

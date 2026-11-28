@@ -220,6 +220,43 @@ Upload it privately to `MyDrive/TacticalAI/code/tacticalai-source.zip`. Upload t
 
 With Google's Colab VS Code extension, open the notebook and select a Colab GPU kernel. Cells run remotely; local `.py` edits do **not** automatically synchronize. Use the same staging cells or pull the private repository remotely. Browser Colab uses the same notebook. See [Google's extension announcement](https://developers.googleblog.com/en/google-colab-is-coming-to-vs-code/).
 
+### Colab CLI from Windows
+
+Install Ubuntu with `wsl --install` from administrator PowerShell and restart Windows.
+In Ubuntu, install the [official Colab CLI](https://github.com/googlecolab/google-colab-cli#installation)
+with `uv tool install google-colab-cli` (or `pip install google-colab-cli`).
+Then run this from PowerShell 7 at the repo root:
+
+```powershell
+./scripts/run_colab.ps1
+```
+
+The default is the 30-second Galil clip on an L4. Use `-Clip attack_clip2` for the
+shorter clip, and `-Gpu` to request another eligible GPU. Stage the named MP4
+under `MyDrive/TacticalAI/data/raw/` and the court models under
+`MyDrive/TacticalAI/models/kalicalib/`. The full pipeline also needs a Hugging
+Face read token with access to `facebook/sam3`. Set `HF_TOKEN` in the launching
+shell or enter it at the masked prompt. To save or replace the token, add
+`-SaveHfToken` to one run. The runner uses Windows DPAPI to encrypt it under
+`%LOCALAPPDATA%\TacticalAI\hf-token.dpapi` for the current Windows account.
+Future runs use it automatically when `HF_TOKEN` is unset. Delete that file
+to remove the saved token. Colab sign-in and Drive consent may be interactive.
+
+On a WSL installation without an OS keyring, use Google Application Default
+Credentials with `./scripts/run_colab.ps1 -Auth adc`. Install Google Cloud CLI
+in Ubuntu and authorize it once with:
+
+```powershell
+wsl.exe --exec bash -lc 'gcloud auth application-default login --no-launch-browser --disable-quota-project --scopes=openid,https://www.googleapis.com/auth/cloud-platform,https://www.googleapis.com/auth/userinfo.email,https://www.googleapis.com/auth/colaboratory'
+```
+
+The runner uploads the current source, checks its SHA-256 inside Colab, and
+starts a fresh run with a recorded clip hash, GPU, and experiment settings.
+Validated results and the execution log are retrieved under `outputs/colab-cli/`.
+Intermediate outputs persist under `MyDrive/TacticalAI/outputs/`. The runner
+attempts to release its runtime on exit. Use `-PrepareOnly` to build the private
+source archive and Python driver locally without WSL or a GPU.
+
 From a staged checkout with Python 3.10+ (3.12 recommended):
 
 ```bash

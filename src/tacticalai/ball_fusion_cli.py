@@ -314,18 +314,13 @@ def render_combined(image, frame, lines=None, player_presentation='clean'):
         # Replace the inherited ball/controller footer with the exact semantics
         # of this fusion presentation while retaining a compact team legend.
         cv2.rectangle(panel,(0,151),(303,189),(30,40,16),-1)
-        text(panel,'orange = conservative pass*',(5,158),.22,(20,160,255))
-        text(panel,'yellow dash = tentative pass*',(5,166),.22,(0,220,255))
-        text(panel,'green ring = estimated controller',(5,174),.22,(80,255,140))
+        text(panel,'orange line = handler change',(5,158),.22,(0,165,255))
+        text(panel,'orange dot = interpolated ball',(5,166),.22,(0,165,255))
+        text(panel,'green ring = estimated holder',(5,174),.22,(80,255,140))
         for x,label,color in ((8,'A',(230,155,65)),(62,'B',(70,175,245)),
                               (116,'Ref',(230,120,230)),(190,'?',(170,170,170))):
             cv2.circle(panel,(x,183),3,color,-1,cv2.LINE_AA)
             text(panel,label,(x+6,187),.25,color)
-        xy=frame['possession'].get('minimap_xy_m')
-        if xy is not None:
-            point=tuple(np.rint(np.asarray(xy)*9.6+np.array([17,29])).astype(int))
-            cv2.circle(panel,point,8,(0,0,0),4,cv2.LINE_AA)
-            cv2.circle(panel,point,7,(80,255,140),2,cv2.LINE_AA)
         event=frame.get('pass_event')
         if event is not None:
             start=np.asarray(event['start_xy_m'])*9.6+np.array([17,29])
@@ -335,18 +330,22 @@ def render_combined(image, frame, lines=None, player_presentation='clean'):
             start_point=tuple(np.rint(start).astype(int));end_point=tuple(np.rint(end).astype(int))
             current_point=tuple(np.rint(current).astype(int))
             cv2.line(panel,start_point,end_point,(70,80,90),1,cv2.LINE_AA)
-            tentative=event.get('confidence')=='tentative'
-            color=(0,220,255) if tentative else (0,165,255)
-            if tentative:
-                _dashed_line(panel,start_point,current_point,(0,0,0),4)
-                _dashed_line(panel,start_point,current_point,color,2)
-            else:
-                cv2.arrowedLine(panel,start_point,current_point,(0,0,0),4,cv2.LINE_AA,tipLength=.12)
-                cv2.arrowedLine(panel,start_point,current_point,color,2,cv2.LINE_AA,tipLength=.12)
-            cv2.circle(panel,current_point,5,(0,0,0),-1,cv2.LINE_AA)
-            cv2.circle(panel,current_point,3,color,-1,cv2.LINE_AA)
+            cv2.arrowedLine(panel,start_point,current_point,(0,0,0),4,cv2.LINE_AA,tipLength=.12)
+            cv2.arrowedLine(panel,start_point,current_point,(0,165,255),2,cv2.LINE_AA,tipLength=.12)
         if frame.get('shot_event') is not None:
             draw_shot(panel, frame['shot_event'])
+        estimate = frame.get('ball_minimap_estimate')
+        xy = frame['possession'].get('minimap_xy_m') if estimate is None else estimate['xy_m']
+        if xy is not None:
+            point = tuple(np.rint(np.asarray(xy)*9.6+np.array([17,29])).astype(int))
+            if estimate is None or estimate['source'] == 'estimated_handler_floor_position':
+                cv2.circle(panel,point,8,(0,0,0),4,cv2.LINE_AA)
+                cv2.circle(panel,point,7,(80,255,140),2,cv2.LINE_AA)
+            else:
+                cv2.circle(panel,point,5,(0,0,0),-1,cv2.LINE_AA)
+                cv2.circle(panel,point,3,(0,165,255),-1,cv2.LINE_AA)
+        else:
+            text(panel,'Ball location unknown',(5,16),.25,(190,195,190))
     else:
         out=cv2.resize(image,(1280,720))
     sx,sy=1280/image.shape[1],720/image.shape[0]
@@ -424,6 +423,7 @@ def flat_frame(frame):
     ball, control = frame['ball_temporal'], frame['possession']
     measurement = ball.get('measurement_xy') or [None,None]
     shot = frame.get('shot_event') or {}
+    minimap_ball = frame.get('ball_minimap_estimate') or {}
     return dict(frame_idx=frame['frame_idx'],timestamp_s=frame['timestamp_s'],
                 ball_state=ball['state'],ball_x=ball['x'],ball_y=ball['y'],
                 measured_x=measurement[0],measured_y=measurement[1],
@@ -436,6 +436,8 @@ def flat_frame(frame):
                 raw_controller_person_id=frame.get('possession_raw',control)['controller_person_id'],
                 owner_box_observed=control.get('current_player_box_observed',True),
                 controller_floor_xy_m=control['minimap_xy_m'],
+                ball_minimap_estimate_xy_m=minimap_ball.get('xy_m'),
+                ball_minimap_estimate_source=minimap_ball.get('source'),
                 pass_event_id=(frame.get('pass_event') or {}).get('event_id'),
                 pass_phase=(frame.get('pass_event') or {}).get('phase'),
                 pass_progress=(frame.get('pass_event') or {}).get('progress'),
@@ -448,6 +450,7 @@ def flat_frame(frame):
 
 
 def run(args):
+    refine_backboard_camera = getattr(args, 'backboard_calibration', False)
     hoop_results = getattr(args, 'hoop_results', None)
     shot_config = ShotConfig()
     if hoop_results is not None:
@@ -478,7 +481,7 @@ def run(args):
                   pose_provenance=pose_manifest,
                   control_smoothing=asdict(smoothing_config) if args.smooth_control else None,
                   presentation=dict(style='assigned_box_and_ball_trail',player_presentation=args.player_presentation,
-                                    minimap_marker='estimated controller plus inferred pass endpoints',ball_trail_s=args.ball_trail_s,
+                                    minimap_marker='estimated holder plus offline interpolation between handler positions',ball_trail_s=args.ball_trail_s,
                                     uniform_inferred_and_measured_style=True,raw_candidates_visible=False),
                   versions={p:importlib.metadata.version(p) for p in ('numpy','opencv-python','scipy','imageio-ffmpeg')},
                   limitations=[
@@ -486,9 +489,12 @@ def run(args):
                       'Only accepted ball measurements establish/change control. Brief inferred continuity is labelled separately.',
                       'Silhouette distance, relative-motion limits and temporal windows are development heuristics, not hand-contact evidence.',
                       'Incorrect accepted ball/player detections, roles and identity links can produce wrong control.',
-                      'Pass paths interpolate estimated controller endpoints. Airborne ball court coordinates remain unknown.',
+                      'Minimap passes link all estimated handler changes, including turnovers. The marker interpolates between usable handler positions.',
+                      'Interpolated minimap positions are display estimates. Airborne ball court coordinates remain unknown.',
                       'Historical Colab exports have no source-video hash; coordinate/frame alignment is checked.',
-                      'Player identities, automatic classes, segmentation and calibration are inherited unchanged.',
+                      ('Player identities, automatic classes and segmentation are inherited.'
+                       if refine_backboard_camera else
+                       'Player identities, automatic classes, segmentation and calibration are inherited unchanged.'),
                       'Player tracker/ReID/GMC are inherited from the automatic source; ball GMC/ReID are disabled.',
                       'These development clips and thresholds are not held-out accuracy evaluation.'])
     if hoop_results is not None:
@@ -501,6 +507,12 @@ def run(args):
             'Shot candidates use measured image-space box approaches. Overlap can occur without physical contact. Basket outcome remains unknown.',
             'A recent measured holder is an inferred shooter. Missed players or wrist evidence can still cause wrong attribution.',
             'Shot lines interpolate from a player floor position to the nominal basket center. Basket side is assigned using approximate camera matching.'])
+    if refine_backboard_camera:
+        from .backboard_calibration_cli import refine_people_projection
+        report['backboard_calibration'] = True
+        report['limitations'].append(
+            'Offline backboard and floor-flow refinement updates the floor projection when supported. '
+            'Camera geometry is nominal and the source camera is retained for shot-side attribution.')
     write_json(args.output/'experiment.json',report)
     try:
         clip_videos = resolve_clips(args.videos, args.clips)
@@ -512,13 +524,18 @@ def run(args):
             ball_path,ball_video=ball_result_paths(args.ball_results,args.ball_prefix,clip)
             balls=load_ball(ball_path,ball_video,info)
             poses=load_pose(args.pose_results,clip,info,ball_path,provenance) if args.pose_results else None
+            if hoop_results is not None:
+                hardware_frames, hoop_provenance = load_hoop_tracks(hoop_results/clip,video,info,ball_path)
+            if refine_backboard_camera:
+                people, camera_audit = refine_people_projection(
+                    people, video, info, hardware_frames if hoop_results is not None else [None]*len(people))
+                write_json(target/'backboard_calibration.json', camera_audit)
             frames=combine_frames(people,balls,info['fps'],config,args.association,control_config,poses)
             if args.smooth_control:
                 frames,smoothing=smooth_control_gaps(frames,info['fps'],smoothing_config)
                 write_json(target/'control_smoothing.json',smoothing)
             add_ball_trails(frames,info,args.ball_trail_s)
             if hoop_results is not None:
-                hardware_frames, hoop_provenance = load_hoop_tracks(hoop_results/clip,video,info,ball_path)
                 for frame, hardware in zip(frames,hardware_frames,strict=True):
                     frame['basket_hardware_sampled'] = hardware is not None
                     frame['basket_hardware'] = hardware or []
@@ -555,6 +572,9 @@ def run(args):
                 counts['hardware_frames_by_kind'] = {
                     kind: sum(any(row['kind'] == kind for row in (hardware or [])) for hardware in hardware_frames)
                     for kind in HARDWARE_COLORS}
+            if refine_backboard_camera:
+                meta['backboard_calibration'] = {key: value for key, value in camera_audit.items()
+                                                if key != 'frames'}
             write_json(target/'metadata.json',meta);report['clips'][clip]=meta
             write_json(args.output/'experiment.json',report)
             print(clip,counts,flush=True)
@@ -562,6 +582,9 @@ def run(args):
         for name in ('ball_fusion_cli.py','ball.py','ball_control.py','control_smoothing.py','pose_cache_cli.py',
                      'silhouette_presentation.py','pass_events.py','shot_events.py','court.py'):
             shutil.copyfile(Path(__file__).with_name(name),source/name)
+        if refine_backboard_camera:
+            for name in ('backboard_calibration.py', 'backboard_calibration_cli.py', 'scene_camera.py'):
+                shutil.copyfile(Path(__file__).with_name(name), source/name)
         if hoop_results is not None:
             shutil.copyfile(Path(__file__).with_name('hoop_tracking.py'),source/'hoop_tracking.py')
         report.update(status='complete',processing_s=time.perf_counter()-started,
@@ -586,6 +609,8 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--ball-results',type=Path,required=True)
     parser.add_argument('--hoop-results',type=Path,help='Full-rate or adaptive SAM 3 hardware caches by clip stem')
+    parser.add_argument('--backboard-calibration', action='store_true',
+                        help='Refine the offline court projection with SAM 3 boards and floor motion')
     parser.add_argument('--shot-max-holder-age-s',type=float,default=ShotConfig().maximum_holder_age_s,
                         help='Maximum seconds from measured control to possible basket contact')
     parser.add_argument('--ball-prefix',default=DEFAULT_BALL_PREFIX)

@@ -6,7 +6,8 @@ Original videos are copied without modification; nothing is uploaded.
 param(
     [string[]]$Videos = @('data/raw/attack_clip.mp4', 'data/raw/attack_clip2.mp4'),
     [ValidatePattern('^[a-zA-Z0-9.-]+\.zip$')]
-    [string]$ArchiveName = 'tacticalai-source.zip'
+    [string]$ArchiveName = 'tacticalai-source.zip',
+    [switch]$SourceOnly
 )
 
 $ErrorActionPreference = 'Stop'
@@ -77,6 +78,10 @@ try {
     $verification.Dispose()
 }
 Move-Item -LiteralPath $temporaryArchive -Destination $archivePath -Force
+if ($SourceOnly) {
+    Write-Output "Verified source archive: $archivePath"
+    return
+}
 New-Item -ItemType Directory -Path $codeDirectory, $videoDirectory -Force | Out-Null
 Copy-Item -LiteralPath $archivePath -Destination (Join-Path $codeDirectory $ArchiveName) -Force
 
