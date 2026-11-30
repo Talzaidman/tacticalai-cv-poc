@@ -1,5 +1,11 @@
 # TacticalAI CV POC — YOLO26 baseline
 
+**Current development:** use `main` as the integration branch; `player-reid` is
+a legacy merged branch, not the current feature scope. See the
+[current handoff](docs/PROJECT_CONTEXT.md#current-handoff--30-november-2026)
+and [Git workflow/history](docs/GIT_WORKFLOW.md). The dated results and local
+preview links below are historical and may not exist on another workstation.
+
 **Experimental ball tracking (25 October 2026):**
 Independent ball detection/tracking, conservative controller estimates and an
 orange minimap ring at the estimated controller's floor position are available.

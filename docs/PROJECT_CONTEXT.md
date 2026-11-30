@@ -6,9 +6,12 @@ This dated status supersedes older sections below where they describe a
 "current" branch, deliverable, or next step. Those sections remain useful as
 historical experiment records.
 
-- The working branch is `player-reid`, based on GitHub commit `61ca13c`.
-- The current working tree contains uncommitted changes for the full-pipeline
-  notebook's stage fingerprints, a run-comparison utility, and CPU test setup.
+- `main` is now the canonical integration branch. It was fast-forwarded to the
+  full development history previously accumulated on `player-reid`, which is
+  retained only as a legacy merged branch pending deletion approval. Existing
+  commit hashes were preserved; see [Git workflow/history](GIT_WORKFLOW.md).
+- Commit `203316c` contains the full-pipeline notebook's stage fingerprints,
+  run-comparison utility/validation, and CPU test setup.
   The fingerprint/cache and comparison code has unit coverage, but **has not
   yet been exercised in a full Colab pipeline run**.
 - The generated notebook now defines its SHA-256 helper before first use. A
@@ -16,12 +19,14 @@ historical experiment records.
 - Local `data/raw/` videos and recent full-pipeline outputs/logs were not present
   during the 30 November review. Existing local outputs were older ball-focused
   experiments; they are not a full-pipeline baseline for the current notebook.
-- `python -m pytest -q` passed 226 tests, with one PyTorch-dependent test
+- `python -m pytest -q` passed 233 tests, with one PyTorch-dependent test
   deselected by default because the local PyTorch runtime fails to load its DLLs.
   This is software validation only, not a model-quality result.
 - `scripts/compare_runs.py` generates descriptive before/after reports and
-  checks matching source-video hashes. Its metrics are not ground-truth accuracy;
-  camera jitter is explicitly not computed without fixed-landmark references.
+  checks matching source-video hashes, frame counts, frame indices, FPS and
+  timestamps, plus finite numeric inputs. Select exact result stages with
+  `--before-stage`/`--after-stage` when needed. Its metrics are not ground-truth
+  accuracy; camera jitter is not computed without fixed-landmark references.
 
 **Next session:** restore/copy the relevant videos and full-pipeline logs, run the
 current pipeline to establish a persisted baseline, then change one behavior at a
