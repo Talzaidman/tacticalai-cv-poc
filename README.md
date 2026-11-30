@@ -106,7 +106,7 @@ preserving the original 18 IDs and proposing 18→16 / 18→15 identities.
 Open `outputs/gallery-reid-final/index.html` through a local HTTP server for the
 clearer before/after review. Accuracy remains unverified.
 
-Player ReID work on branch `player-reid`: [model candidates, ready configs and
+Player ReID work (now on `main`; historical tag `checkpoint/reid-2026-10-19`): [model candidates, ready configs and
 occlusion/matching experiments](docs/PLAYER_REID.md). Dedicated encoders have
 not yet been benchmarked on our footage.
 
