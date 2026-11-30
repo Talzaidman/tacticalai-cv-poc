@@ -1,5 +1,34 @@
 # TacticalAI basketball video analysis — complete handoff context
 
+## Current handoff — 30 November 2026
+
+This dated status supersedes older sections below where they describe a
+"current" branch, deliverable, or next step. Those sections remain useful as
+historical experiment records.
+
+- The working branch is `player-reid`, based on GitHub commit `61ca13c`.
+- The current working tree contains uncommitted changes for the full-pipeline
+  notebook's stage fingerprints, a run-comparison utility, and CPU test setup.
+  The fingerprint/cache and comparison code has unit coverage, but **has not
+  yet been exercised in a full Colab pipeline run**.
+- The generated notebook now defines its SHA-256 helper before first use. A
+  regression test covers this setup order.
+- Local `data/raw/` videos and recent full-pipeline outputs/logs were not present
+  during the 30 November review. Existing local outputs were older ball-focused
+  experiments; they are not a full-pipeline baseline for the current notebook.
+- `python -m pytest -q` passed 226 tests, with one PyTorch-dependent test
+  deselected by default because the local PyTorch runtime fails to load its DLLs.
+  This is software validation only, not a model-quality result.
+- `scripts/compare_runs.py` generates descriptive before/after reports and
+  checks matching source-video hashes. Its metrics are not ground-truth accuracy;
+  camera jitter is explicitly not computed without fixed-landmark references.
+
+**Next session:** restore/copy the relevant videos and full-pipeline logs, run the
+current pipeline to establish a persisted baseline, then change one behavior at a
+time and compare on identical input/configuration. Do not claim an algorithmic
+improvement until the measured comparison supports it; use annotated ground truth
+for accuracy claims.
+
 **Colab CLI available (2026-11-28):** This Windows workstation now runs the
 official Google Colab CLI 0.8.0 in Ubuntu on WSL 2. Google Application Default
 Credentials (ADC) are configured in Ubuntu. A fresh Colab session ran a

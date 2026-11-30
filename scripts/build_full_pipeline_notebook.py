@@ -1,6 +1,7 @@
 """Build the single-video Colab driver for the automatic POC pipeline."""
 import json
 import argparse
+import hashlib
 from pathlib import Path
 
 
@@ -45,6 +46,14 @@ from pathlib import Path
 from datetime import datetime
 import hashlib, json, os, shutil, subprocess, sys, zipfile
 
+def sha256(path):
+    digest = hashlib.sha256()
+    with path.open('rb') as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b''):
+            digest.update(block)
+    return digest.hexdigest()
+
+PIPELINE_DRIVER_SHA256 = '__PIPELINE_DRIVER_SHA256__'
 cli_run = globals().get('CLI_RUN')
 if not cli_run:
     drive.mount('/content/drive')
@@ -87,15 +96,15 @@ if source_archive is None:
                        'Check that Colab mounted the Google account containing TacticalAI.')
 print('Using source archive:', source_archive.name)
 
-if cli_run:
-    def sha256(path):
-        with path.open('rb') as stream:
-            return hashlib.file_digest(stream, 'sha256').hexdigest()
+source_hash = sha256(source_archive)
+video_hash = sha256(VIDEO)
 
-    source_hash = sha256(source_archive)
+def stage_fingerprint(name, command, upstream):
+    return compute_stage_fingerprint(name, command, upstream, source_hash, video_hash)
+
+if cli_run:
     if source_hash != cli_run['source_sha256']:
         raise RuntimeError('Uploaded source archive hash mismatch')
-    video_hash = sha256(VIDEO)
     print(f'Input SHA-256: {video_hash}', flush=True)
 
 WORK = Path('/content/tacticalai')
@@ -109,6 +118,8 @@ subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'transformers==5.2
 
 import torch, ultralytics
 from ultralytics import YOLO
+from tacticalai.stage_cache import (record_stage_fingerprint, stage_complete,
+                                    stage_fingerprint as compute_stage_fingerprint)
 assert torch.cuda.is_available(), 'Select a Colab GPU runtime before Run all'
 print('GPU:', torch.cuda.get_device_name(0), '| torch', torch.__version__, '| ultralytics', ultralytics.__version__)
 MODEL_ROOT.mkdir(parents=True, exist_ok=True)
@@ -121,16 +132,6 @@ for name in ('yolo26s.pt','yolo26n-cls.pt','yolo26s-seg.pt','yolo26n-pose.pt'):
         shutil.copyfile(source, destination)
     assert destination.is_file() and destination.stat().st_size > 100_000, destination
 
-def stage_complete(path):
-    manifest = path / 'experiment.json'
-    if not manifest.is_file():
-        return False
-    try:
-        return json.loads(manifest.read_text()).get('status') == 'complete'
-    except (OSError, ValueError):
-        return False
-
-# Reuse completed person/ball stages and resume a matching hardware checkpoint.
 HOOP_STAGE = f'sam3-hoop-boxes-stride-{HOOP_STRIDE}'
 FINAL_STAGE = f'06-final-shots-boxes-stride-{HOOP_STRIDE}'
 if SHOT_MAX_HOLDER_AGE_S != 1.25:
@@ -139,11 +140,28 @@ if BACKBOARD_CALIBRATION:
     FINAL_STAGE += '-backboard-calibration'
 output_root = ROOT / 'outputs'
 output_root.mkdir(parents=True, exist_ok=True)
+run_config = dict(clip=CLIP_NAME, source_sha256=source_hash, video_sha256=video_hash,
+                  hoop_stride=HOOP_STRIDE, shot_max_holder_age_s=SHOT_MAX_HOLDER_AGE_S,
+                  backboard_calibration=BACKBOARD_CALIBRATION,
+                  pipeline_driver_sha256=PIPELINE_DRIVER_SHA256,
+                  runtime=dict(torch=torch.__version__, ultralytics=ultralytics.__version__,
+                               gpu=torch.cuda.get_device_name(0)),
+                  model_sha256s={name: sha256(MODEL_ROOT/name) for name in
+                                 ('yolo26s.pt', 'yolo26n-cls.pt', 'yolo26s-seg.pt',
+                                  'yolo26n-pose.pt')})
+run_config_hash = hashlib.sha256(json.dumps(
+    run_config, sort_keys=True, separators=(',', ':')).encode('utf-8')).hexdigest()
+
+def matching_run_config(path):
+    try:
+        return json.loads((path/'run-config.json').read_text()).get('fingerprint') == run_config_hash
+    except (OSError, ValueError):
+        return False
+
 candidates = [] if cli_run else [
     path for path in sorted(output_root.glob(f'unified-{CLIP_NAME}-*'), reverse=True)
-    if stage_complete(path/'01-foundation') and stage_complete(path/'02-segmented')]
-RUN = next((path for path in candidates if (path/HOOP_STAGE/CLIP_NAME/'experiment.json').is_file()),
-           candidates[0] if candidates else None)
+    if matching_run_config(path)]
+RUN = candidates[0] if candidates else None
 if RUN is None:
     run_id = cli_run['id'] if cli_run else datetime.now().strftime('%Y%m%d-%H%M%S')
     RUN = output_root / f'unified-{CLIP_NAME}-{run_id}'
@@ -151,6 +169,8 @@ if RUN is None:
     print('Starting persistent output:', RUN)
 else:
     print('Resuming persistent output:', RUN)
+(RUN/'run-config.json').write_text(json.dumps(
+    dict(fingerprint=run_config_hash, config=run_config), indent=2))
 
 if cli_run:
     HF_TOKEN = os.environ.get('HF_TOKEN')
@@ -189,45 +209,53 @@ def run_stage(name, cmd):
     cell("code", r"""
 # Stage 1: fresh automatic tracks, camera/court, and projection.
 foundation = RUN / '01-foundation'
-if stage_complete(foundation):
+cmd = [sys.executable, '-m', 'tacticalai.ball_cli',
+       '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--output', str(foundation),
+       '--skip-ball',
+       '--person-model', str(MODEL_ROOT/'yolo26s.pt'), '--person-tracker', 'tracktrack',
+       '--person-reid', '--reid-model', str(MODEL_ROOT/'yolo26n-cls.pt'),
+       '--person-imgsz', '640', '--person-conf', '0.20', '--person-iou', '0.70',
+       '--person-track-high-thresh', '0.35', '--person-track-low-thresh', '0.15',
+       '--person-new-track-thresh', '0.35', '--person-min-track-len', '2',
+       '--person-track-buffer', '50',
+       '--device', '0', '--imgsz', '1280', '--tiles', '--person-crops',
+       '--automatic-court', '--court-models', str(MODEL_ROOT/'kalicalib')]
+foundation_fp = stage_fingerprint('foundation', cmd, {})
+if stage_complete(foundation, foundation_fp):
     print('Reusing completed foundation stage')
 else:
-    cmd = [sys.executable, '-m', 'tacticalai.ball_cli',
-           '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--output', str(foundation),
-           '--skip-ball',
-           '--person-model', str(MODEL_ROOT/'yolo26s.pt'), '--person-tracker', 'tracktrack',
-           '--person-reid', '--reid-model', str(MODEL_ROOT/'yolo26n-cls.pt'),
-           '--person-imgsz', '640', '--person-conf', '0.20', '--person-iou', '0.70',
-           '--person-track-high-thresh', '0.35', '--person-track-low-thresh', '0.15',
-           '--person-new-track-thresh', '0.35', '--person-min-track-len', '2',
-           '--person-track-buffer', '50',
-           '--device', '0', '--imgsz', '1280', '--tiles', '--person-crops',
-           '--automatic-court', '--court-models', str(MODEL_ROOT/'kalicalib')]
     run_stage('Foundation', cmd)
+    record_stage_fingerprint(foundation, foundation_fp)
 print(json.loads((foundation/'experiment.json').read_text())['status'])
 """),
     cell("code", r"""
 # Stage 2: fresh person segmentation; one-to-one mask/track association.
 segmented = RUN / '02-segmented'
-if stage_complete(segmented):
+cmd = [sys.executable, '-m', 'tacticalai.silhouette_presentation',
+       '--source', str(foundation), '--output', str(segmented),
+       '--model', str(MODEL_ROOT/'yolo26s-seg.pt'), '--device', '0',
+       '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--cache-only']
+segmented_fp = stage_fingerprint('segmentation', cmd, {'foundation': foundation_fp})
+if stage_complete(segmented, segmented_fp):
     print('Reusing completed segmentation stage')
 else:
-    run_stage('Segmentation', [sys.executable, '-m', 'tacticalai.silhouette_presentation',
-        '--source', str(foundation), '--output', str(segmented),
-        '--model', str(MODEL_ROOT/'yolo26s-seg.pt'), '--device', '0',
-        '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--cache-only'])
+    run_stage('Segmentation', cmd)
+    record_stage_fingerprint(segmented, segmented_fp)
 print(json.loads((segmented/'experiment.json').read_text())['status'])
 """),
     cell("code", r"""
 # Stage 3: automatic generic-CLIP role hypotheses and anonymous team colors.
 roles = RUN / '03-roles-teams'
-if not stage_complete(roles):
+cmd = [sys.executable, '-m', 'tacticalai.role_team_cli',
+       '--source', str(segmented), '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME,
+       '--config', 'configs/role_team.json', '--model-cache', str(MODEL_ROOT/'role-clip'),
+       '--device', 'cuda:0', '--output', str(roles)]
+roles_fp = stage_fingerprint('roles-teams', cmd, {'segmentation': segmented_fp})
+if not stage_complete(roles, roles_fp):
     if roles.exists():
         shutil.rmtree(roles)
-    run_stage('Role/team', [sys.executable, '-m', 'tacticalai.role_team_cli',
-        '--source', str(segmented), '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME,
-        '--config', 'configs/role_team.json', '--model-cache', str(MODEL_ROOT/'role-clip'),
-        '--device', 'cuda:0', '--output', str(roles)])
+    run_stage('Role/team', cmd)
+    record_stage_fingerprint(roles, roles_fp)
 else:
     print('Reusing completed role/team stage')
 print(json.loads((roles/'experiment.json').read_text())['status'])
@@ -235,12 +263,15 @@ print(json.loads((roles/'experiment.json').read_text())['status'])
     cell("code", r"""
 # Stage 4: SAM 3 basketball detection and native video tracking.
 sam3_ball = RUN / '04-sam3-ball'
-if not stage_complete(sam3_ball):
+cmd = [sys.executable, '-m', 'tacticalai.sam3_ball_cli',
+       '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--output', str(sam3_ball),
+       '--prompt', 'basketball']
+sam3_ball_fp = stage_fingerprint('sam3-ball', cmd, {})
+if not stage_complete(sam3_ball, sam3_ball_fp):
     if sam3_ball.exists():
         shutil.rmtree(sam3_ball)
-    run_stage('SAM 3', [sys.executable, '-m', 'tacticalai.sam3_ball_cli',
-        '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--output', str(sam3_ball),
-        '--prompt', 'basketball'])
+    run_stage('SAM 3', cmd)
+    record_stage_fingerprint(sam3_ball, sam3_ball_fp)
 else:
     print('Reusing completed SAM 3 stage')
 print(json.loads((sam3_ball/'experiment.json').read_text())['status'])
@@ -248,13 +279,17 @@ print(json.loads((sam3_ball/'experiment.json').read_text())['status'])
     cell("code", r"""
 # Stage 5: pose keypoints near the ball for conservative wrist/body association.
 poses = RUN / '05-ball-poses'
-if not stage_complete(poses):
+cmd = [sys.executable, '-m', 'tacticalai.pose_cache_cli',
+       '--people-results', str(roles), '--ball-results', str(sam3_ball),
+       '--ball-prefix', 'SAM3-Native', '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME,
+       '--model', str(MODEL_ROOT/'yolo26n-pose.pt'), '--device', '0', '--output', str(poses)]
+poses_fp = stage_fingerprint('ball-poses', cmd,
+                             {'roles': roles_fp, 'sam3_ball': sam3_ball_fp})
+if not stage_complete(poses, poses_fp):
     if poses.exists():
         shutil.rmtree(poses)
-    run_stage('Pose', [sys.executable, '-m', 'tacticalai.pose_cache_cli',
-        '--people-results', str(roles), '--ball-results', str(sam3_ball),
-        '--ball-prefix', 'SAM3-Native', '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME,
-        '--model', str(MODEL_ROOT/'yolo26n-pose.pt'), '--device', '0', '--output', str(poses)])
+    run_stage('Pose', cmd)
+    record_stage_fingerprint(poses, poses_fp)
 else:
     print('Reusing completed pose stage')
 print(json.loads((poses/'experiment.json').read_text())['status'])
@@ -263,14 +298,17 @@ print(json.loads((poses/'experiment.json').read_text())['status'])
 # Detect coarse basket boxes and fill in frames around possible approaches.
 hoop_root = RUN / HOOP_STAGE
 hoop = hoop_root / CLIP_NAME
-if not stage_complete(hoop):
-    cmd = [sys.executable, '-u', '-m', 'tacticalai.sam3_hoop_cli',
-           '--source', str(VIDEO), '--output', str(hoop),
-           '--sample-stride', str(HOOP_STRIDE), '--boxes-only',
-           '--prompts', 'basketball hoop', 'basketball backboard']
-    if HOOP_STRIDE > 1:
-        cmd.extend(['--ball-results', str(sam3_ball)])
+cmd = [sys.executable, '-u', '-m', 'tacticalai.sam3_hoop_cli',
+       '--source', str(VIDEO), '--output', str(hoop),
+       '--sample-stride', str(HOOP_STRIDE), '--boxes-only',
+       '--prompts', 'basketball hoop', 'basketball backboard']
+if HOOP_STRIDE > 1:
+    cmd.extend(['--ball-results', str(sam3_ball)])
+hoop_fp = stage_fingerprint('sam3-hoop', cmd,
+                            {'sam3_ball': sam3_ball_fp} if HOOP_STRIDE > 1 else {})
+if not stage_complete(hoop, hoop_fp):
     run_stage('SAM 3 hardware detection', cmd)
+    record_stage_fingerprint(hoop, hoop_fp)
 else:
     print('Reusing completed SAM 3 hardware detection stage')
 print((hoop/'summary.json').read_text())
@@ -278,17 +316,21 @@ print((hoop/'summary.json').read_text())
     cell("code", r"""
 # Stage 6: combine people, ball, holder estimates and hardware tracks, and infer passes/shots.
 final = RUN / FINAL_STAGE
-if not stage_complete(final):
+cmd = [sys.executable, '-m', 'tacticalai.ball_fusion_cli',
+       '--people-results', str(roles), '--ball-results', str(sam3_ball),
+       '--ball-prefix', 'SAM3-Native', '--pose-results', str(poses),
+       '--hoop-results', str(hoop_root),
+       '--shot-max-holder-age-s', str(SHOT_MAX_HOLDER_AGE_S),
+       '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--output', str(final),
+       '--association', 'temporal', '--player-presentation', 'silhouettes',
+       *(['--backboard-calibration'] if BACKBOARD_CALIBRATION else [])]
+final_fp = stage_fingerprint('fusion', cmd, {'roles': roles_fp, 'sam3_ball': sam3_ball_fp,
+                                             'poses': poses_fp, 'hoop': hoop_fp})
+if not stage_complete(final, final_fp):
     if final.exists():
         shutil.rmtree(final)
-    run_stage('Fusion', [sys.executable, '-m', 'tacticalai.ball_fusion_cli',
-        '--people-results', str(roles), '--ball-results', str(sam3_ball),
-        '--ball-prefix', 'SAM3-Native', '--pose-results', str(poses),
-        '--hoop-results', str(hoop_root),
-        '--shot-max-holder-age-s', str(SHOT_MAX_HOLDER_AGE_S),
-        '--videos', str(VIDEO_ROOT), '--clips', CLIP_NAME, '--output', str(final),
-        '--association', 'temporal', '--player-presentation', 'silhouettes',
-        *(['--backboard-calibration'] if BACKBOARD_CALIBRATION else [])])
+    run_stage('Fusion', cmd)
+    record_stage_fingerprint(final, final_fp)
 else:
     print('Reusing completed fusion stage')
 print(json.loads((final/'experiment.json').read_text())['status'])
@@ -319,6 +361,15 @@ else:
     display(Video(str(clip_output/'annotated.mp4'), embed=True, width=960, html_attributes='controls'))
 """)
 ]
+
+driver_source = '\n'.join(''.join(item['source']) for item in cells
+                          if item['cell_type'] == 'code')
+driver_hash = hashlib.sha256(driver_source.replace(
+    '__PIPELINE_DRIVER_SHA256__', '').encode('utf-8')).hexdigest()
+for item in cells:
+    if item['cell_type'] == 'code':
+        source = ''.join(item['source']).replace('__PIPELINE_DRIVER_SHA256__', driver_hash)
+        item['source'] = source.splitlines(True)
 
 notebook = {"nbformat": 4, "nbformat_minor": 5,
             "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},

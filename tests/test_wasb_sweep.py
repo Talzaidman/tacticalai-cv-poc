@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 
 import numpy as np
-import torch
+import pytest
 
 
 spec = importlib.util.spec_from_file_location(
@@ -55,7 +55,10 @@ class SweepTests(unittest.TestCase):
         heatmap[144, 0] = 0.8  # horizontal padding for this 3:2 crop
         self.assertEqual(sweep.wasb_components(heatmap, 0.5, (400, 200, 600, 400)), [])
 
+    @pytest.mark.requires_torch
     def test_temporal_edges_and_thresholds_share_inference(self):
+        import torch
+
         class FakeModel:
             calls = 0
 

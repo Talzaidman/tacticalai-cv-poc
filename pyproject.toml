@@ -22,6 +22,11 @@ dependencies = {file = ["requirements.txt"]}
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+addopts = ["-m", "not requires_torch"]
+markers = ["requires_torch: exercises code that imports the PyTorch runtime"]
+
 [tool.setuptools.package-data]
 tacticalai = ["auto_review.html", "kalicalib_reference_review.html", "challenge_presentation.html", "gallery_review.html", "temporal_review.html", "identity_presentation.html", "automatic_presentation.html", "coverage_presentation.html", "id_review.html", "role_team_review.html", "role_team_schema.json"]
 

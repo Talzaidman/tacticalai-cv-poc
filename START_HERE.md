@@ -1,4 +1,11 @@
-# Codex conversation kickoff — paste the following into Codex chat in VS Code
+# Historical kickoff prompt — 15 October 2026
+
+This is the original project kickoff, retained for context; do not treat its
+requested initial baseline plan as the current project status. Read
+[`docs/PROJECT_CONTEXT.md`](docs/PROJECT_CONTEXT.md) for the latest dated
+handoff and [`AGENTS.md`](AGENTS.md) for current repository guidance.
+
+# Original kickoff prompt
 
 You are helping me develop a Computer Vision POC for TacticalAI, a possible basketball-video-analysis startup. This repository is the handoff from an earlier ChatGPT conversation; treat `docs/POC_CV.pdf` as the authoritative customer brief, `docs/PROJECT_CONTEXT.md` as the summarized technical discussion, and `AGENTS.md` as project instructions. Inspect the two videos at `data/raw/` and verify all assumptions instead of treating earlier visual impressions as measured results.
 

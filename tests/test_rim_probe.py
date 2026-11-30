@@ -1,15 +1,27 @@
 from types import SimpleNamespace
 
-import torch
-
 from tacticalai.rim_probe import detections_from_result, summarize_frames
+
+
+class FakeTensor:
+    def __init__(self, value):
+        self.value = value
+
+    def detach(self):
+        return self
+
+    def cpu(self):
+        return self
+
+    def tolist(self):
+        return self.value
 
 
 def test_detections_from_result_serializes_tensors():
     result = SimpleNamespace(boxes=SimpleNamespace(
-        xyxy=torch.tensor([[1.0, 2.0, 30.0, 40.0]]),
-        conf=torch.tensor([0.75]),
-        cls=torch.tensor([1.0]),
+        xyxy=FakeTensor([[1.0, 2.0, 30.0, 40.0]]),
+        conf=FakeTensor([0.75]),
+        cls=FakeTensor([1.0]),
     ))
 
     detections = detections_from_result(result, {1: "basketball hoop"})

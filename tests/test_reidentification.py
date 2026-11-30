@@ -83,7 +83,9 @@ class ReidentificationTests(unittest.TestCase):
                                    checkpoint=root / 'simulated.pth', threshold=0.85, margin=0.03,
                                    max_gap=45)
             args.checkpoint.write_bytes(b'simulated checkpoint')
+            fake_torch = SimpleNamespace(set_num_threads=lambda count: None)
             with patch('tacticalai.reidentify_cli.ClipReIdent', FakeEncoder), \
+                 patch.dict('sys.modules', {'torch': fake_torch}), \
                  patch('tacticalai.reidentify_cli.importlib.metadata.version', return_value='simulated'), \
                  patch('tacticalai.reidentify_cli.subprocess.check_output', return_value='simulated'):
                 run(args)
@@ -98,13 +100,15 @@ class ReidentificationTests(unittest.TestCase):
             args.output = root / 'reuse'
             args.reuse_embeddings = cached
             with patch('tacticalai.reidentify_cli.ClipReIdent', side_effect=AssertionError('must reuse')), \
+                 patch.dict('sys.modules', {'torch': fake_torch}), \
                  patch('tacticalai.reidentify_cli.importlib.metadata.version', return_value='simulated'), \
                  patch('tacticalai.reidentify_cli.subprocess.check_output', return_value='simulated'):
                 run(args)
             self.assertEqual(json.loads((args.output / 'metadata.json').read_text())['accepted_links'], 1)
             args.samples = 1
             args.output = root / 'mismatch'
-            with patch('tacticalai.reidentify_cli.importlib.metadata.version', return_value='simulated'), \
+            with patch.dict('sys.modules', {'torch': fake_torch}), \
+                 patch('tacticalai.reidentify_cli.importlib.metadata.version', return_value='simulated'), \
                  self.assertRaisesRegex(ValueError, 'different crop sampling'):
                 run(args)
 
