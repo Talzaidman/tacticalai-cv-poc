@@ -1,0 +1,39 @@
+{
+  "model": "ViT-B-32",
+  "pretrained": "openai",
+  "samples_per_identity": 8,
+  "sample_spacing_frames": 5,
+  "minimum_crop_height": 40,
+  "minimum_crop_width": 12,
+  "minimum_samples": 3,
+  "minimum_role_similarity": 0.20,
+  "minimum_role_margin": 0.012,
+  "minimum_role_agreement": 0.625,
+  "minimum_team_separation_lab": 20.0,
+  "maximum_team_distance_lab": 40.0,
+  "minimum_team_margin_lab": 8.0,
+  "minimum_team_agreement": 0.625,
+  "minimum_team_members": 2,
+  "minimum_torso_pixels": 30,
+  "torso_fraction_xyxy": [0.25, 0.20, 0.75, 0.50],
+  "role_prompts": {
+    "player": [
+      "a photo of a basketball player wearing a basketball uniform on a basketball court",
+      "a basketball athlete wearing a sleeveless jersey and shorts",
+      "a basketball player playing in a game",
+      "a person wearing a basketball team uniform"
+    ],
+    "referee": [
+      "a photo of a basketball referee officiating a basketball game",
+      "a basketball referee wearing an official referee shirt and black trousers",
+      "a basketball game official standing on the court",
+      "a referee running during a basketball match"
+    ],
+    "other_person": [
+      "a photo of a spectator watching a basketball game from the sideline",
+      "a basketball coach wearing casual clothes beside the court",
+      "a member of staff standing beside a basketball court",
+      "a person sitting in the audience at a basketball game"
+    ]
+  }
+}

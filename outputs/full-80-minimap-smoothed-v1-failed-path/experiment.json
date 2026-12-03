@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "source": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\full-80-review-source",
+  "inference_rerun": false,
+  "display_policy": "Raw detections orange, or motion-supported detections for filtered sources; predictions gray X; controller unchanged",
+  "source_manifest_sha256": "20ce6afe7f3eb49b413eb9308445f9a4569e032a91943c284e0e185c4b16e598",
+  "clips": {},
+  "error": "FileNotFoundError(\"Expected exactly one video for clip '80' in data\\\\raw; found []\")"
+}

@@ -1,0 +1,14 @@
+{
+  "attack_clip": {
+    "decoded_frames": 150,
+    "all_prior_data_unchanged": true,
+    "trail_length_and_jumps_verified": true,
+    "artifact_hashes_verified": true
+  },
+  "attack_clip2": {
+    "decoded_frames": 175,
+    "all_prior_data_unchanged": true,
+    "trail_length_and_jumps_verified": true,
+    "artifact_hashes_verified": true
+  }
+}

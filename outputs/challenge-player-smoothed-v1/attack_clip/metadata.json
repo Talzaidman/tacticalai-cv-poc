@@ -1,0 +1,1097 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 640,
+    "height": 360,
+    "fps": 25.0,
+    "frames": 150,
+    "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "tracking_frames_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1",
+  "tracking_metadata_sha256": "c9b062533d70adfa8f9c5a39dbc60772cfa8d85fc9b87288982f883b4f18fda7",
+  "frames": 150,
+  "calibrated_frames": 150,
+  "elapsed_s": 78.5159907999996,
+  "calibration_sha256": "5ed4b4397dbb9631e8066d9777aa3c463bfdbe1588d13e8cf2858597d77c415d",
+  "roles_sha256": "4b70ec240d6583eda7d242ce65e15fedca3ca27b672029278f93f93c50f42b13",
+  "prepared_frames_sha256": "c97e3b56d6c9c79d0834900c3c6212b70c55749918c0cf7d5a2f58e49da3f83f",
+  "source_calibration_sha256": "65e0309f6878fb2f41548a14833fa168a942c31dc9d13a7b91d3940e9e4d59e3",
+  "source_calibrated_frames": 150,
+  "rendering": {
+    "status": "complete",
+    "codec": "H264",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "audio": false,
+    "full_decode_verified": true,
+    "source_sha256": {
+      "challenge_presentation.py": "958e8d980f030f21e3665e6e5aa1f3175f9a9b98dfc82279ad3fc9fa2f93678e",
+      "challenge_presentation.html": "461edb4be45a8f64f85bda28c2ee7b5f92648408746957f03e3e0fbb8363bf41",
+      "auto_calibration_cli.py": "ee7911d5b07f6f187ef7c49e66be03c32068beff9fb6fc2a43cb19f25d666dc2",
+      "minimap.py": "b6a17b19b391ea64af08d3e737cef04a84f953646cc22e70d94792c9a0423c26",
+      "calibration.py": "17ff2c218f9406a0610dbcd9daff29dbcbada44c0cb9cd327fe7b7c3f5df12e5",
+      "court.py": "67f1d93c3c2dba6c9ea6d17c5f0d4ac68a678ea9cd21d246645017cb003ff2d7"
+    }
+  },
+  "counts": {
+    "frames": 150,
+    "tracked_player_observations": 969,
+    "shown_player_observations": 955,
+    "person_observations": 1358,
+    "calibrated_frames": 150,
+    "estimated_camera_frames": 0
+  },
+  "frame_stats": [
+    {
+      "frame_idx": 0,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 1,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 2,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 3,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 4,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 5,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 6,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 7,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 8,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 9,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 10,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 11,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 12,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 13,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 14,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 15,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 16,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 17,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 18,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 19,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 20,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 21,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 22,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 23,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 24,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 25,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 26,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 27,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 28,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 29,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 30,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 31,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 32,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 33,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 34,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 35,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 36,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 37,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 38,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 39,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 40,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 41,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 42,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 43,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 44,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 45,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 46,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 47,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 48,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 49,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 50,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 51,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 52,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 53,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 54,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 55,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 56,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 57,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 58,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 59,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 60,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 61,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 62,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 63,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 64,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 65,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 66,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 67,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 68,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 69,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 70,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 71,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 72,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 73,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 74,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 75,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 76,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 77,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 78,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 79,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 80,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 81,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 82,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 83,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 84,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 85,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 86,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 87,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 88,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 89,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 90,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 91,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 92,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 93,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 94,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 95,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 96,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 97,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 98,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 4,
+      "projected_players": 4
+    },
+    {
+      "frame_idx": 99,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 100,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 101,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 102,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 103,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 104,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 105,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 106,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 107,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 108,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 109,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 5,
+      "projected_players": 5
+    },
+    {
+      "frame_idx": 110,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 111,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 6,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 112,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 113,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 114,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 115,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 116,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 117,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 118,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 119,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 6
+    },
+    {
+      "frame_idx": 120,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 121,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 122,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 123,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 124,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 125,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 126,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 127,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 128,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 129,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 130,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 131,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 132,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 133,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 134,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 9,
+      "projected_players": 9
+    },
+    {
+      "frame_idx": 135,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 9,
+      "projected_players": 9
+    },
+    {
+      "frame_idx": 136,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 137,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 138,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 9,
+      "projected_players": 9
+    },
+    {
+      "frame_idx": 139,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 9,
+      "projected_players": 9
+    },
+    {
+      "frame_idx": 140,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 9,
+      "projected_players": 9
+    },
+    {
+      "frame_idx": 141,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 142,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 143,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 144,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 145,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 146,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 7,
+      "projected_players": 7
+    },
+    {
+      "frame_idx": 147,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 148,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    },
+    {
+      "frame_idx": 149,
+      "calibration_available": true,
+      "calibration_method": "kalman_rts_camera_smoothed",
+      "tracked_players": 8,
+      "projected_players": 8
+    }
+  ]
+}

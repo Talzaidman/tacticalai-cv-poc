@@ -1,0 +1,18 @@
+{
+  "simulatedDOM": true,
+  "clip1": {
+    "coachSeparate": true,
+    "playerReconnected": true,
+    "unknownInterval": true,
+    "links": 6
+  },
+  "realBrowserVisualQA": false,
+  "clip2": {
+    "links": 4,
+    "changes": 0
+  },
+  "http_status": 200,
+  "artifact_hashes_verified": true,
+  "all_gallery_images_present": true,
+  "final_page_and_data_identical_to_exercised_v3": true
+}

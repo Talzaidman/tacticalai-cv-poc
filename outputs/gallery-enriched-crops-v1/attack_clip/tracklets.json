@@ -1,0 +1,227 @@
+[
+  {
+    "segment_id": 0,
+    "source_track_id": 85,
+    "sample_frames": [
+      1,
+      17,
+      34,
+      54,
+      90,
+      108,
+      113,
+      125
+    ]
+  },
+  {
+    "segment_id": 1,
+    "source_track_id": 86,
+    "sample_frames": [
+      10,
+      37,
+      48,
+      68,
+      94,
+      111,
+      125,
+      144
+    ]
+  },
+  {
+    "segment_id": 2,
+    "source_track_id": 87,
+    "sample_frames": [
+      6,
+      19,
+      24,
+      49,
+      54,
+      66,
+      77,
+      89
+    ]
+  },
+  {
+    "segment_id": 3,
+    "source_track_id": 88,
+    "sample_frames": [
+      1,
+      7,
+      12,
+      17,
+      23
+    ]
+  },
+  {
+    "segment_id": 4,
+    "source_track_id": 89,
+    "sample_frames": [
+      0,
+      21,
+      53,
+      69,
+      82,
+      109,
+      115,
+      147
+    ]
+  },
+  {
+    "segment_id": 5,
+    "source_track_id": 90,
+    "sample_frames": [
+      29,
+      44,
+      49,
+      89,
+      102,
+      107,
+      116,
+      135
+    ]
+  },
+  {
+    "segment_id": 6,
+    "source_track_id": 91,
+    "sample_frames": [
+      11,
+      21,
+      64,
+      77,
+      84,
+      115,
+      132,
+      142
+    ]
+  },
+  {
+    "segment_id": 7,
+    "source_track_id": 94,
+    "sample_frames": [
+      24,
+      29,
+      34,
+      39,
+      51
+    ]
+  },
+  {
+    "segment_id": 8,
+    "source_track_id": 95,
+    "sample_frames": [
+      36,
+      41,
+      49,
+      65,
+      75,
+      89,
+      103,
+      115
+    ]
+  },
+  {
+    "segment_id": 9,
+    "source_track_id": 96,
+    "sample_frames": [
+      40,
+      46,
+      71,
+      81,
+      103,
+      109,
+      134,
+      143
+    ]
+  },
+  {
+    "segment_id": 10,
+    "source_track_id": 97,
+    "sample_frames": [
+      35,
+      46,
+      52,
+      66,
+      71,
+      80,
+      87,
+      97
+    ]
+  },
+  {
+    "segment_id": 11,
+    "source_track_id": 100,
+    "sample_frames": [
+      69,
+      75,
+      80
+    ]
+  },
+  {
+    "segment_id": 12,
+    "source_track_id": 101,
+    "sample_frames": [
+      69,
+      85,
+      90,
+      109,
+      114,
+      129,
+      138,
+      146
+    ]
+  },
+  {
+    "segment_id": 13,
+    "source_track_id": 102,
+    "sample_frames": [
+      111,
+      119,
+      124,
+      129,
+      134,
+      139,
+      144,
+      149
+    ]
+  },
+  {
+    "segment_id": 14,
+    "source_track_id": 103,
+    "sample_frames": [
+      116,
+      122,
+      127,
+      132,
+      137,
+      142
+    ]
+  },
+  {
+    "segment_id": 15,
+    "source_track_id": 104,
+    "sample_frames": [
+      116,
+      121,
+      128,
+      133,
+      141,
+      147
+    ]
+  },
+  {
+    "segment_id": 16,
+    "source_track_id": 105,
+    "sample_frames": [
+      134,
+      139,
+      145
+    ]
+  },
+  {
+    "segment_id": 17,
+    "source_track_id": 106,
+    "sample_frames": [
+      147
+    ]
+  }
+]

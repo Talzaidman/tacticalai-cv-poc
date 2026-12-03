@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "clips": {
+    "attack_clip": {
+      "frames": 150,
+      "rows": 3254,
+      "added_unlinked": 1896
+    },
+    "attack_clip2": {
+      "frames": 175,
+      "rows": 5449,
+      "added_unlinked": 3555
+    }
+  },
+  "real_detection_sources_verified": true,
+  "null_identity_role_team_position_verified": true,
+  "csv_nulls_verified": true,
+  "hashes_verified": true,
+  "software_checks_are_not_accuracy": true
+}

@@ -1,0 +1,56 @@
+{
+  "artifact_checks_passed": true,
+  "runs": [
+    {
+      "run": "attack_clip/botsort",
+      "frames": 150,
+      "detections": 3856,
+      "tracks": 2399,
+      "unique_ids": 37,
+      "frames_without_tracks": 0,
+      "processing_s": 9.397298310999986,
+      "pipeline_fps": 15.962034516284096,
+      "with_reid": false,
+      "gmc": "sparseOptFlow"
+    },
+    {
+      "run": "attack_clip/tracktrack",
+      "frames": 150,
+      "detections": 3856,
+      "tracks": 1267,
+      "unique_ids": 26,
+      "frames_without_tracks": 0,
+      "processing_s": 8.009559494999962,
+      "pipeline_fps": 18.727621674280442,
+      "with_reid": false,
+      "gmc": "sparseOptFlow"
+    },
+    {
+      "run": "attack_clip2/botsort",
+      "frames": 175,
+      "detections": 6187,
+      "tracks": 2751,
+      "unique_ids": 64,
+      "frames_without_tracks": 0,
+      "processing_s": 22.972051103000013,
+      "pipeline_fps": 7.617952755518032,
+      "with_reid": false,
+      "gmc": "sparseOptFlow"
+    },
+    {
+      "run": "attack_clip2/tracktrack",
+      "frames": 175,
+      "detections": 6187,
+      "tracks": 1848,
+      "unique_ids": 27,
+      "frames_without_tracks": 0,
+      "processing_s": 20.317280571000083,
+      "pipeline_fps": 8.613357451478356,
+      "with_reid": false,
+      "gmc": "sparseOptFlow"
+    }
+  ],
+  "issues": [],
+  "accuracy_metrics": null,
+  "note": "Counts are diagnostics, not player accuracy or ID switches. MP4 existence checked here; runner verifies decoded frame count. Visual review and labeled ground truth still required."
+}

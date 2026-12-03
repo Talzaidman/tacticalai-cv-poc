@@ -1,0 +1,37 @@
+{
+  "status": "complete",
+  "model": "yolo26s-seg.pt",
+  "model_sha256": "3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+  "imgsz": 1280,
+  "conf": 0.1,
+  "iou": 0.7,
+  "classes": [
+    0
+  ],
+  "retina_masks": true,
+  "device": "cpu",
+  "clips": {
+    "attack_clip": {
+      "video_sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11",
+      "frames": 150,
+      "model_s": 89.7303185000028,
+      "model_fps": 1.6716757781261562,
+      "processing_s": 90.0995898000001,
+      "masks_sha256": "2efc81ecba6b55fcb32ffdbcbe226d15d5a5db0f5b541594e4773950962374e2"
+    },
+    "attack_clip2": {
+      "video_sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96",
+      "frames": 175,
+      "model_s": 144.73138429999926,
+      "model_fps": 1.2091365037817916,
+      "processing_s": 147.7632861000002,
+      "masks_sha256": "5ad69a3661b2c813c8859111095471182e323cc0a9d07fc0b834a40f35bf7946"
+    }
+  },
+  "versions": {
+    "ultralytics": "8.4.158",
+    "torch": "2.12.1",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6"
+  }
+}

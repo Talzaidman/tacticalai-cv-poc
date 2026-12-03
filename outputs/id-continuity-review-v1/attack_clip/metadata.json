@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "frames": 150,
+  "roles_used": false,
+  "networks_rerun": false,
+  "sources_sha256": {
+    "updated_frames": "7447c27abb385cd2052f3e99e8d7cd0e458bed17648103a986dc476be51b259e",
+    "linked_frames": "89952d90a173f05bcce9772b49501014de0675916099f407bc62eeeba60ae6fd",
+    "video": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "tracking_reid_enabled": true,
+  "artifacts_sha256": {
+    "clean.mp4": "e794d716a273971af660a6c8041691cbcf4af1c93e61e0140610d2d5015f7b56",
+    "linked-000.jpg": "92f7d1421dbb185c1b0e85b87698eeec0f152edc83956bad470c13221ac42be9",
+    "linked-055.jpg": "e62dfbfddbf3c32ed5d52b3bbe52bf9e6fe0622ee7080a7f01bb97ab8840ed5b",
+    "linked-104.jpg": "489bbcbd50f965e6e320643c28e06ec4759aa65c3e9673a0c8bbca073e385393",
+    "linked-131.jpg": "2a6db4b5d9d896f089fbf2b848a9e1b1b86549581b237846ca804acb50278a69",
+    "linked-clean.mp4": "cab700fad69eeb0c3131740cbc2d0f03e8c1a1e696b542e530e397bc13f55978",
+    "review-data.json": "d248698c3017b3f781854a3175bfc576800b5539bb8b9c69517c0bf72dfc0fd7",
+    "updated-000.jpg": "0f26d46e505aed0d76a8f5e00d72888aad8c6fae12d171db7355eb4b5820be80",
+    "updated-055.jpg": "c166f61245f2c86c5c815396232bf26befa6c092e824e1f9f6f67f1ddd4d987b",
+    "updated-104.jpg": "50fe5a6b4b268053e24adb5765bef6f929d21a92105909ffdd5234dd0375ea7a",
+    "updated-131.jpg": "dcb4a7ab6e92da8586e474394a820272c23dcc2c176a429ecbc62a632db0c5df",
+    "updated-clean.mp4": "3f1ee3249c907917e66f7130e5a428813dde5301a368b51495e79cf896d18751"
+  }
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "before": 212,
+    "after": 227,
+    "gap_frames": 19,
+    "score": 0.9501463174819946,
+    "accepted": false,
+    "outgoing_margin": -0.03156542778015137,
+    "incoming_margin": -0.03371375799179077,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 212,
+    "after": 228,
+    "gap_frames": 83,
+    "score": 0.981711745262146,
+    "accepted": false,
+    "outgoing_margin": 0.02747708559036255,
+    "incoming_margin": -0.001645207405090332,
+    "reason": "ambiguous"
+  },
+  {
+    "before": 212,
+    "after": 229,
+    "gap_frames": 91,
+    "score": 0.9542346596717834,
+    "accepted": false,
+    "outgoing_margin": -0.02747708559036255,
+    "incoming_margin": -0.03341430425643921,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 214,
+    "after": 228,
+    "gap_frames": 15,
+    "score": 0.9565247297286987,
+    "accepted": false,
+    "outgoing_margin": -0.031124234199523926,
+    "incoming_margin": -0.026832222938537598,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 214,
+    "after": 229,
+    "gap_frames": 23,
+    "score": 0.9876489639282227,
+    "accepted": true,
+    "outgoing_margin": 0.031124234199523926,
+    "incoming_margin": 0.007495284080505371,
+    "reason": "gallery_temporal_hypothesis"
+  },
+  {
+    "before": 218,
+    "after": 225,
+    "gap_frames": 15,
+    "score": 0.9870200157165527,
+    "accepted": true,
+    "outgoing_margin": 0.006866335868835449,
+    "incoming_margin": null,
+    "reason": "gallery_temporal_hypothesis"
+  },
+  {
+    "before": 218,
+    "after": 226,
+    "gap_frames": 18,
+    "score": 0.9563666582107544,
+    "accepted": false,
+    "outgoing_margin": -0.03065335750579834,
+    "incoming_margin": null,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 218,
+    "after": 227,
+    "gap_frames": 51,
+    "score": 0.9603348970413208,
+    "accepted": false,
+    "outgoing_margin": -0.026685118675231934,
+    "incoming_margin": -0.0235251784324646,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 218,
+    "after": 228,
+    "gap_frames": 115,
+    "score": 0.9546514749526978,
+    "accepted": false,
+    "outgoing_margin": -0.03236854076385498,
+    "incoming_margin": -0.028705477714538574,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 218,
+    "after": 229,
+    "gap_frames": 123,
+    "score": 0.9801536798477173,
+    "accepted": false,
+    "outgoing_margin": -0.006866335868835449,
+    "incoming_margin": -0.007495284080505371,
+    "reason": "ambiguous"
+  },
+  {
+    "before": 219,
+    "after": 227,
+    "gap_frames": 24,
+    "score": 0.9533496499061584,
+    "accepted": false,
+    "outgoing_margin": -0.03000730276107788,
+    "incoming_margin": -0.030510425567626953,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 219,
+    "after": 228,
+    "gap_frames": 88,
+    "score": 0.9833569526672363,
+    "accepted": false,
+    "outgoing_margin": 0.027249813079833984,
+    "incoming_margin": 0.001645207405090332,
+    "reason": "ambiguous"
+  },
+  {
+    "before": 219,
+    "after": 229,
+    "gap_frames": 96,
+    "score": 0.9561071395874023,
+    "accepted": false,
+    "outgoing_margin": -0.027249813079833984,
+    "incoming_margin": -0.03154182434082031,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 222,
+    "after": 227,
+    "gap_frames": 31,
+    "score": 0.9838600754737854,
+    "accepted": true,
+    "outgoing_margin": 0.022451162338256836,
+    "incoming_margin": 0.0235251784324646,
+    "reason": "gallery_temporal_hypothesis"
+  },
+  {
+    "before": 222,
+    "after": 228,
+    "gap_frames": 95,
+    "score": 0.9506570100784302,
+    "accepted": false,
+    "outgoing_margin": -0.033203065395355225,
+    "incoming_margin": -0.03269994258880615,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 222,
+    "after": 229,
+    "gap_frames": 103,
+    "score": 0.9614089131355286,
+    "accepted": false,
+    "outgoing_margin": -0.022451162338256836,
+    "incoming_margin": -0.026240050792694092,
+    "reason": "below_threshold"
+  },
+  {
+    "before": 227,
+    "after": 229,
+    "gap_frames": 6,
+    "score": 0.9588298797607422,
+    "accepted": false,
+    "outgoing_margin": null,
+    "incoming_margin": -0.02881908416748047,
+    "reason": "below_threshold"
+  }
+]

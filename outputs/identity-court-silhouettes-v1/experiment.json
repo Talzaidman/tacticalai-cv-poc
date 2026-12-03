@@ -1,0 +1,125 @@
+{
+  "status": "complete",
+  "clips": {
+    "attack_clip": {
+      "video": {
+        "width": 640,
+        "height": 360,
+        "fps": 25.0,
+        "frames": 150,
+        "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+      },
+      "summary": {
+        "raw_ids": 18,
+        "person_hypotheses": 16,
+        "unique_player_hypotheses": 12,
+        "unknown_identity_rows": 30,
+        "source_rows": 1358,
+        "player_rows": 969,
+        "map_rows": 955,
+        "estimated_camera_frames": 0,
+        "rendered_frames": 150
+      },
+      "id_independence_check_passed": true,
+      "silhouettes": {
+        "matched_masks": 1305,
+        "observed_tracks": 1358,
+        "missing_masks": 53,
+        "decoded_frames": 150,
+        "segmentation_inference_s": 43.70710450000047,
+        "segmentation_inference_fps": 3.4319363342863034,
+        "processing_s": 56.62417819999996,
+        "coverage_is_not_accuracy": true
+      }
+    },
+    "attack_clip2": {
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 25.0,
+        "frames": 175,
+        "sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96"
+      },
+      "summary": {
+        "raw_ids": 18,
+        "person_hypotheses": 14,
+        "unique_player_hypotheses": 10,
+        "unknown_identity_rows": 0,
+        "source_rows": 1894,
+        "player_rows": 1484,
+        "map_rows": 1484,
+        "estimated_camera_frames": 15,
+        "rendered_frames": 175
+      },
+      "id_independence_check_passed": true,
+      "silhouettes": {
+        "matched_masks": 1839,
+        "observed_tracks": 1894,
+        "missing_masks": 55,
+        "decoded_frames": 175,
+        "segmentation_inference_s": 48.12559940000085,
+        "segmentation_inference_fps": 3.636318345782451,
+        "processing_s": 69.54292469999996,
+        "coverage_is_not_accuracy": true
+      }
+    }
+  },
+  "accuracy_metrics": null,
+  "detector_tracker_reid_calibration_rerun": false,
+  "identity_logic": "Generic temporal appearance consistency + tracking corroboration + segment gallery assignment",
+  "role_filter": "Existing manually reviewed role intervals, display only",
+  "court": {
+    "length_m": 28.0,
+    "width_m": 15.0,
+    "key_depth_m": 5.8,
+    "key_width_m": 4.9,
+    "three_point_corner_offset_m": 0.9,
+    "assumption": "Nominal FIBA dimensions, not venue survey"
+  },
+  "labels_used_for_identity_inference": false,
+  "generalization": "Thresholds developed on these clips; no independent identity accuracy benchmark",
+  "source_sha256": {
+    "calibration.py": "17ff2c218f9406a0610dbcd9daff29dbcbada44c0cb9cd327fe7b7c3f5df12e5",
+    "court.py": "67f1d93c3c2dba6c9ea6d17c5f0d4ac68a678ea9cd21d246645017cb003ff2d7",
+    "identity_presentation.html": "acd37a47b8cc690db0b50d313658199fd8ba0eafe145814f1a66e93ab24e6403",
+    "identity_presentation.py": "cf84e4a03f125339e081d9abb9ea9c3ac69f8fa223af91d5865aae5ba63dd017",
+    "silhouette_presentation.py": "4954260c5b10137bce824525decba9a113237064f58dc85989117bc2eeff084b",
+    "temporal_projection.py": "5a601572d1d660042ffd299adc8e717093682833b83fa6a853cad4d05e0496c1"
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "opencv-python": "4.12.0.88",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "seconds": 15.181035599999632,
+  "source_presentation": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\identity-court-complete-final",
+  "source_experiment_sha256": "2af3f17f924e2638ca651f1b6fa08f92246cfc42737af4c4d762f80ba3d389e9",
+  "silhouettes": {
+    "model": "models\\yolo26s-seg.pt",
+    "model_sha256": "3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+    "device": "cpu",
+    "imgsz": 640,
+    "conf": 0.2,
+    "iou": 0.7,
+    "classes": [
+      0
+    ],
+    "retina_masks": true,
+    "association": "one-to-one maximum box IoU",
+    "minimum_association_iou": 0.3,
+    "alpha": 0.4,
+    "missing_mask_policy": "null; label only",
+    "role_source": "existing manual review",
+    "tracking_identity_projection_rerun": false,
+    "accuracy_metrics": null,
+    "versions": {
+      "ultralytics": "8.4.158",
+      "torch": "2.12.1",
+      "opencv-python": "4.12.0.88",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1"
+    }
+  },
+  "silhouette_processing_s": 131.05943430000002
+}

@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "scope": "sampled open-vocabulary detector probe; not validated rim tracking",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "source": "data\\raw\\attack_clip.mp4",
+  "source_sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11",
+  "video": {
+    "fps": 25.0,
+    "width": 640,
+    "height": 360,
+    "frames": 150
+  },
+  "configuration": {
+    "model": "yolov8s-worldv2.pt",
+    "prompts": [
+      "basketball rim",
+      "basketball hoop",
+      "basketball backboard"
+    ],
+    "sample_stride": 10,
+    "imgsz": 960,
+    "conf": 0.05,
+    "device": "cpu"
+  },
+  "packages": {
+    "ultralytics": "8.4.158",
+    "torch": "2.12.1",
+    "torchvision": "0.27.1",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6"
+  },
+  "python": "3.12.10",
+  "elapsed_s": 571.4180794000058,
+  "summary": {
+    "sampled_frames": 15,
+    "frames_with_any_detection": 2,
+    "detection_counts_by_prompt": {
+      "basketball hoop": 2
+    },
+    "note": "Detection frequency is not precision, recall, or verified rim accuracy."
+  },
+  "artifacts_sha256": {
+    "annotated_samples.mp4": "86e35f2d30300733eae77bfc4272aeec76f317929d48647ba50cf49ee592dff3",
+    "detections.jsonl": "e2d88e86d922c9e6da9ece45ab421970e069c2c10a4b8c16d014afcdb40ae149",
+    "summary.json": "7a6d192e24255397235a51a04e44943068c5e447e373097094d45183bf93462b"
+  },
+  "model_checkpoint": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\yolov8s-worldv2.pt",
+  "model_sha256": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792"
+}

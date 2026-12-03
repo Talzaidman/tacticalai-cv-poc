@@ -1,0 +1,604 @@
+{
+  "configuration": {
+    "endpoint_hold_s": 0.35,
+    "maximum_endpoint_interpolation_s": 0.5
+  },
+  "events": [
+    {
+      "event_id": "pass-0001",
+      "source_player_id": "10:S1-T4",
+      "target_player_id": "10:S1-T9",
+      "release_frame": 65,
+      "receive_frame": 70,
+      "display_start_frame": 65,
+      "display_end_frame": 70,
+      "start_xy_m": [
+        22.450272344312125,
+        1.102922196492241
+      ],
+      "end_xy_m": [
+        23.878879437525413,
+        1.9779482958388894
+      ],
+      "source_position_frame": 64,
+      "target_position_frame": 70,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          64
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          70
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0002",
+      "source_player_id": "10:S1-T9",
+      "target_player_id": "10:S1-T1",
+      "release_frame": 71,
+      "receive_frame": 79,
+      "display_start_frame": 71,
+      "display_end_frame": 96,
+      "start_xy_m": [
+        23.878879437525413,
+        1.9779482958388894
+      ],
+      "end_xy_m": [
+        24.288477840495542,
+        7.950332204586955
+      ],
+      "source_position_frame": 70,
+      "target_position_frame": 79,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          70
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          79
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0003",
+      "source_player_id": "10:S1-T1",
+      "target_player_id": "10:S1-T12",
+      "release_frame": 100,
+      "receive_frame": 170,
+      "display_start_frame": 100,
+      "display_end_frame": 183,
+      "start_xy_m": [
+        25.341970216288644,
+        7.039957239590108
+      ],
+      "end_xy_m": [
+        25.869802263859043,
+        7.106850196727863
+      ],
+      "source_position_frame": 99,
+      "target_position_frame": 170,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          99
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          170
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0004",
+      "source_player_id": "10:S1-T12",
+      "target_player_id": "10:S1-T26",
+      "release_frame": 184,
+      "receive_frame": 191,
+      "display_start_frame": 184,
+      "display_end_frame": 195,
+      "start_xy_m": [
+        26.811921780980093,
+        6.831320696234527
+      ],
+      "end_xy_m": [
+        27.94963863465013,
+        6.401309170942035
+      ],
+      "source_position_frame": 183,
+      "target_position_frame": 192,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          183
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          192
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0005",
+      "source_player_id": "10:S1-T26",
+      "target_player_id": "10:S1-T3",
+      "release_frame": 196,
+      "receive_frame": 207,
+      "display_start_frame": 196,
+      "display_end_frame": 224,
+      "start_xy_m": [
+        27.61313488410775,
+        6.644089968577321
+      ],
+      "end_xy_m": [
+        25.96907268999375,
+        8.683443594660682
+      ],
+      "source_position_frame": 195,
+      "target_position_frame": 207,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          195
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          207
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0006",
+      "source_player_id": "10:S1-T3",
+      "target_player_id": "10:S1-T12",
+      "release_frame": 234,
+      "receive_frame": 234,
+      "display_start_frame": 234,
+      "display_end_frame": 234,
+      "start_xy_m": [
+        25.808036666995257,
+        7.534940380904364
+      ],
+      "end_xy_m": [
+        26.30962639092535,
+        4.819629475039589
+      ],
+      "source_position_frame": 233,
+      "target_position_frame": 234,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          233
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          234
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0007",
+      "source_player_id": "10:S1-T12",
+      "target_player_id": "10:S1-T3",
+      "release_frame": 235,
+      "receive_frame": 236,
+      "display_start_frame": 235,
+      "display_end_frame": 253,
+      "start_xy_m": [
+        26.30962639092535,
+        4.819629475039589
+      ],
+      "end_xy_m": [
+        25.458287538895053,
+        7.439185382229587
+      ],
+      "source_position_frame": 234,
+      "target_position_frame": 236,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          234
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          236
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0008",
+      "source_player_id": "10:S1-T3",
+      "target_player_id": "10:S1-T5",
+      "release_frame": 313,
+      "receive_frame": 330,
+      "display_start_frame": 313,
+      "display_end_frame": 330,
+      "start_xy_m": [
+        17.938630201110072,
+        5.5696051768872366
+      ],
+      "end_xy_m": [
+        14.314448455619665,
+        5.784120942974968
+      ],
+      "source_position_frame": 312,
+      "target_position_frame": 330,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          312
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          330
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0009",
+      "source_player_id": "10:S1-T5",
+      "target_player_id": "10:S1-T4",
+      "release_frame": 331,
+      "receive_frame": 333,
+      "display_start_frame": 331,
+      "display_end_frame": 336,
+      "start_xy_m": [
+        14.314448455619665,
+        5.784120942974968
+      ],
+      "end_xy_m": [
+        13.321819709830441,
+        4.8180496018917625
+      ],
+      "source_position_frame": 330,
+      "target_position_frame": 333,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          330
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          333
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0010",
+      "source_player_id": "10:S1-T4",
+      "target_player_id": "10:S1-T5",
+      "release_frame": 337,
+      "receive_frame": 349,
+      "display_start_frame": 337,
+      "display_end_frame": 355,
+      "start_xy_m": [
+        13.054732329544194,
+        4.156129070469846
+      ],
+      "end_xy_m": [
+        12.338241329223056,
+        5.880416147300093
+      ],
+      "source_position_frame": 336,
+      "target_position_frame": 349,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          336
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          349
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0011",
+      "source_player_id": "10:S1-T5",
+      "target_player_id": "10:S1-T9",
+      "release_frame": 356,
+      "receive_frame": 356,
+      "display_start_frame": 356,
+      "display_end_frame": 364,
+      "start_xy_m": [
+        11.800923254654647,
+        5.7524318431799495
+      ],
+      "end_xy_m": [
+        12.332954945617942,
+        2.406748626732587
+      ],
+      "source_position_frame": 355,
+      "target_position_frame": 356,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          355
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          356
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0012",
+      "source_player_id": "10:S1-T9",
+      "target_player_id": "10:S1-T5",
+      "release_frame": 365,
+      "receive_frame": 370,
+      "display_start_frame": 365,
+      "display_end_frame": 370,
+      "start_xy_m": [
+        11.369427397196278,
+        2.2260209299377953
+      ],
+      "end_xy_m": [
+        10.518083671336884,
+        5.191339567387849
+      ],
+      "source_position_frame": 364,
+      "target_position_frame": 370,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          364
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          370
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0013",
+      "source_player_id": "10:S1-T5",
+      "target_player_id": "10:S1-T9",
+      "release_frame": 371,
+      "receive_frame": 371,
+      "display_start_frame": 371,
+      "display_end_frame": 388,
+      "start_xy_m": [
+        10.518083671336884,
+        5.191339567387849
+      ],
+      "end_xy_m": [
+        10.53943447491131,
+        1.8905430438737862
+      ],
+      "source_position_frame": 370,
+      "target_position_frame": 371,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          370
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          371
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0014",
+      "source_player_id": "10:S1-T9",
+      "target_player_id": "10:S1-T3",
+      "release_frame": 411,
+      "receive_frame": 412,
+      "display_start_frame": 411,
+      "display_end_frame": 429,
+      "start_xy_m": [
+        6.7365876278517565,
+        1.8701355030131612
+      ],
+      "end_xy_m": [
+        6.387073663515084,
+        5.0014003682553225
+      ],
+      "source_position_frame": 410,
+      "target_position_frame": 412,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          410
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          412
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0015",
+      "source_player_id": "10:S1-T3",
+      "target_player_id": "10:S1-T1",
+      "release_frame": 489,
+      "receive_frame": 489,
+      "display_start_frame": 489,
+      "display_end_frame": 498,
+      "start_xy_m": [
+        2.7302391011153677,
+        6.160065517710669
+      ],
+      "end_xy_m": [
+        3.5767740026093304,
+        7.282777076458918
+      ],
+      "source_position_frame": 488,
+      "target_position_frame": 489,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          488
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          489
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0016",
+      "source_player_id": "10:S1-T1",
+      "target_player_id": "10:S1-T4",
+      "release_frame": 499,
+      "receive_frame": 547,
+      "display_start_frame": 499,
+      "display_end_frame": 564,
+      "start_xy_m": [
+        2.969580033472546,
+        7.567371109982465
+      ],
+      "end_xy_m": [
+        2.03256420371186,
+        7.354358092518323
+      ],
+      "source_position_frame": 498,
+      "target_position_frame": 547,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          498
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          547
+        ],
+        "offline_future_frames_used": false
+      },
+      "drawable": true,
+      "same_scene": true,
+      "method": "offline_handler_change_endpoint_interpolation",
+      "true_airborne_trajectory_known": false
+    }
+  ],
+  "accepted_events": 16,
+  "drawable_events": 16,
+  "airborne_ball_depth_estimated": false,
+  "offline_future_frames_used": true
+}

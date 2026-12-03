@@ -1,0 +1,198 @@
+{
+  "status": "complete",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "neural_inference_rerun": false,
+  "source": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\galil-30s-main-cache\\06-final",
+  "source_url": "https://drive.google.com/drive/folders/1qW8oBLIcpt4mDUiCCP3eYr6zhGLd3Y4s",
+  "source_experiment_sha256": "a45b4a8ca7e534dc8c6a1be5533a596347be1bf741742178bfcea9b2a2dd853c",
+  "clips": {
+    "galil_elion_offense_30s": {
+      "status": "complete",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 50.0,
+        "frames": 1500,
+        "sha256": "914eb7fd601d1124bd673567440c135bd3b7859ed4a9376262f01b78d611f6d3"
+      },
+      "source": {
+        "frames": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\galil-30s-main-cache\\06-final\\galil_elion_offense_30s\\frames.jsonl",
+        "frames_sha256": "7e19e1ceac62f6a9e87fed749073fab8840fbce3d46197d752fe0413a26a31a2",
+        "metadata_sha256": "dbc5396a72fc99a423e71185284992bd94bc71300341b45841f313d2f2194377"
+      },
+      "minimap_smoothing": {
+        "method": "robust Kalman/RTS",
+        "display_only": true,
+        "raw_court_xy_preserved": true,
+        "gaps_filled": false,
+        "offline_future_frames_used": true,
+        "diagnostics": {
+          "observed_smoothed_rows": 13069,
+          "matched_observed_triples": 12514,
+          "raw_median_second_difference_m": 0.06466493798598394,
+          "smoothed_median_second_difference_m": 0.0016561679678991767,
+          "median_roughness_reduction_percent": 97.43884704836778,
+          "metric_is_smoothness_not_accuracy": true
+        }
+      },
+      "ball_minimap_projection": {
+        "enabled": false,
+        "reason": "airborne ball depth is not observable from one broadcast view"
+      },
+      "pass_visualization": {
+        "method": "offline controller-change endpoint interpolation",
+        "accepted_events": 9,
+        "conservative_events": 2,
+        "tentative_events": 7,
+        "tentative_policy": [
+          "unstable_control_endpoint",
+          "unknown_team",
+          "interpolated_endpoint"
+        ],
+        "styles": {
+          "conservative": "solid orange",
+          "tentative": "dashed yellow"
+        },
+        "true_airborne_trajectory_known": false,
+        "same_automatic_team_required": true,
+        "audit_artifact": "pass_events.json"
+      },
+      "inherited_counts": {
+        "ball_states": {
+          "none": 305,
+          "detected": 1160,
+          "predicted": 35
+        },
+        "control_states": {
+          "unknown": 1109,
+          "estimated_control": 316,
+          "estimated_control_continuity": 75
+        },
+        "unknown_reasons": {
+          "ball_unavailable": 305,
+          "no_contact_or_relative_motion": 718,
+          "pending_temporal_support": 54,
+          "ambiguous_people": 12,
+          "continuity_expired": 9,
+          "no_supported_controller": 11
+        },
+        "controller_frames": {
+          "galil_elion_offense_30s:S2-T7": 102,
+          "galil_elion_offense_30s:S2-T4": 14,
+          "galil_elion_offense_30s:S2-T22": 16,
+          "galil_elion_offense_30s:S2-T5": 16,
+          "galil_elion_offense_30s:S2-T6": 21,
+          "galil_elion_offense_30s:S2-T2": 68,
+          "galil_elion_offense_30s:S2-T40": 66,
+          "galil_elion_offense_30s:S3-T2": 22,
+          "galil_elion_offense_30s:S3-T3": 30,
+          "galil_elion_offense_30s:S3-T1": 7,
+          "galil_elion_offense_30s:S3-T4": 16,
+          "galil_elion_offense_30s:S3-T36": 5,
+          "galil_elion_offense_30s:S4-T4": 8
+        }
+      },
+      "annotated_frames_decoded": 1500,
+      "accuracy_metrics": null,
+      "artifacts_sha256": {
+        "annotated.mp4": "8042edc671d6b22ff18fbc855cfe63159a535e7d490b3a875d89d2f83e3faaf0",
+        "ball_possession.csv": "e5c239d675cdc111b73f34c5086d5f016ebcbf3cf9063b9cc5727ca15464a852",
+        "frame-0000.jpg": "b697d40f9dd40e45cb8222a3086371d20c759144098da5b498d485069ce82d9d",
+        "frame-0116.jpg": "36689ed7326d0d3cbf51d3606d1d7ecc31d7fad8a2c4e3cb4e99d22c6b98c811",
+        "frame-0128.jpg": "e298eb7e403931f27950b15471e1326a05c97870dfc69a5a5fcb21be31e12297",
+        "frame-0157.jpg": "526fe291f25066669ceefe595335de8211a8b9fbde0e10abbc9bf03d9f8381d9",
+        "frame-0177.jpg": "995ef2e4141494ab8fbfe6bb981b56321147477415f33648c8b518d0be583fae",
+        "frame-0184.jpg": "f4c0c39d1783d47040956ba51e85d87dabad152b9e85f96274e3a30c6818ce3b",
+        "frame-0194.jpg": "8ba8a6dad764e57f73a0f106ba0910056ba3ec0b1b5d61cc4417f0d755e05788",
+        "frame-0213.jpg": "61e99c036ad601f41f18d68ab1ea86b276c179845d3edb1cfa3067346accde48",
+        "frame-0220.jpg": "6afed3637cfd8048f444f3893f2b376da31af808dd1a6a9191c16e7f086352d8",
+        "frame-0224.jpg": "b2941670bf0a9eafa6da371f9986e03c6942e68a8ee85d95d45ed28504d0d100",
+        "frame-0230.jpg": "56cc77797c04dc61b736cd7130262834bf10f3085f7cb3728f6bf75609afa98d",
+        "frame-0242.jpg": "e1f28af41276ad1de275b6281d682f3b6672068f8dc443e44502f69329c6feec",
+        "frame-0244.jpg": "b49bf9407d75cfbb5d3022a6bab5fbb5276fd608d84591e22a45956f5d673b1d",
+        "frame-0290.jpg": "0cd856e40e2520ec5afec2b0695035633b1d486d725db327602d4ee7af2eb1e6",
+        "frame-0322.jpg": "c12148a019bd4142c8914a57a07e0f371d968321ef20ada4db0a621c42f619e5",
+        "frame-0325.jpg": "e7eee07d982a1e09c46790579626a02e8df38e8dc1231961ae1c7d0be3db18e0",
+        "frame-0434.jpg": "341e67f3af9c1cf9f695b9fc7e7038ed78b7a626b362f1871d4a2e8c6693151c",
+        "frame-0441.jpg": "34e72ed9e016be8fbf4a530d8c7ca591d87e2626f4e9d52e4b41c0311fcdbfaa",
+        "frame-0446.jpg": "612df9b479d8b86550173be48f29804428cc27654807da3faabc404ae8702775",
+        "frame-0471.jpg": "b86093d7961df072f473d57a71329d775d33cad7ac670efc810feee661a118eb",
+        "frame-0500.jpg": "ffa558f363513b5b1bc57dbc5b3573ae2b90ae4f6e06eb72b8ee3211c46ef90b",
+        "frame-0502.jpg": "db427ebe7293fcaa870c2d1dc7f881f0659cd81cd7a357e85e2d9508069bdceb",
+        "frame-0505.jpg": "ab3264605667467e1671da37274538b98a32b5ce3a6e6f0a5c3a1632da95eb7c",
+        "frame-0517.jpg": "81a1979f162edd889d7c01266281babbea06c4a7e1233fe9d06a9df93fb05d13",
+        "frame-0524.jpg": "4f8d5f521233f9974310ef81037141233898c9b967ec1e3758871cff0d17409d",
+        "frame-0526.jpg": "b690bcdfdf1fad37fe3d08908e7b29a035c3c413b2dad8a9c7a17c8210317e6a",
+        "frame-0539.jpg": "0d0fa9504e774de76a32f1cb143937935b87011f7c9454f3e2fe0483b609e9a4",
+        "frame-0609.jpg": "9294a07a6b39ddde79838fdef4d90953ddb1359f46eb7c1072cde6bed85f2832",
+        "frame-0619.jpg": "5598030f1956b4e6fbf031c8455263293016f9b16ddfcaaa22f29fff91e0a6ca",
+        "frame-0643.jpg": "91ea5317f359d5d9570bbfd0e568be028bd4d666d55fa8bd41e35bd85b73f798",
+        "frame-0650.jpg": "04e803270d8faba8ee462f86c83537545c4ab1f522fea6804d723c74591fdfaf",
+        "frame-0653.jpg": "5d58da934e464aa15163630c2a67c885c9464dd8f155bdc540faf7b697b42992",
+        "frame-0667.jpg": "7fa771abb0465bb8bb26be7924ce7fb974ac43e0a14299ebe76e37d7d740fc0b",
+        "frame-0674.jpg": "93361fa2e6389f8276b3621006d6e35b228facd8eb39f09a11908faf631e3fa8",
+        "frame-0678.jpg": "8fd61599c7ba5e80cf9bcf89f91c13d52a49a8b7e0ccfa11f4632511a0993631",
+        "frame-0682.jpg": "fe4627ad49eb0c3f7c2e5fb0e60c1440a55bb7736d322eb6ed0e4acae50f8e6b",
+        "frame-0723.jpg": "edce8da2d286c3a5f5553b8cdcbc8009614414236f859fcf7cb2060d2705a401",
+        "frame-0916.jpg": "d8617daeadff516e872d06ff7a68dfc394d187e9a77ec6b82a61d26076409c81",
+        "frame-0919.jpg": "50cf92e712bb45ea25fa8f96d81a4495087a304e8211a0e9d9180dc2db4b5e69",
+        "frame-1000.jpg": "b22879212c20d32916766ebe06d060b5dd6a3e894f8996afd4635c8068668e34",
+        "frame-1020.jpg": "dfd84bcc8072f9c09fb839612adf0ba7ca1adb2abb3c4a79377888f57530d850",
+        "frame-1023.jpg": "1c0d4733b97ef5819aed70ce6d7168e4e94e78bb6c0224311b78aff463521c63",
+        "frame-1029.jpg": "bef019c88c4aae59700c959a07906bd0a8c0dced9e9eb6868de13ebf838f90ff",
+        "frame-1037.jpg": "6ee4fe9fdb098e224fab363ed8e3b4b4e03cf6cec2467d3abf7c9f0c56dd87ac",
+        "frame-1070.jpg": "b9a4ace5320f8c585ed1f257ce6a43aea0d5d683eb27455372d9c2c7fd36decf",
+        "frame-1082.jpg": "3d5a5f7525bb42443402c8a68182a6a1504352a7f186e208a859fca262416fff",
+        "frame-1087.jpg": "2e518dad0dc2272365e4f8f8e77e70943e56843cebb58fc71c9bfa919dd32173",
+        "frame-1111.jpg": "18e9c2d6482f915fe8af742aa5a983aa66a24f01c4a82c52048c99f2bfaed2d7",
+        "frame-1193.jpg": "f508e22a931a29f480e36b1df4129c3d9883a1b84d9e806ede393f0670094428",
+        "frame-1197.jpg": "d68218c76b21363876a173addd369e38f8b62c2098afdb32040e2b374a58662e",
+        "frame-1226.jpg": "2582b3f188f9d053d37a211dd5fb31c28000b5eb47e1d60f9e3a2ea8c35b0e0a",
+        "frame-1240.jpg": "ea21ddb64d80d404a8296e3d9509bcfdc2e83ed74dad0759d9d9e8d7ebf4363e",
+        "frame-1295.jpg": "da33afcf8b6f49fa59c2a6f55c1275fb0464d3a0a15ccd25fa0aff81bdacd160",
+        "frame-1492.jpg": "6f5fd837176d658faa204abe1250dc5d7505601408b46e161e54eb484fe6597e",
+        "frame-1496.jpg": "dbd4e8fe638811d99dc485d0521df8c799d3b1876a628db4cf81c5006f2755c8",
+        "frame-1498.jpg": "8096705691465ed0f53bc36c2598b2c6afbccf7098d684dfc86fc3c48d9772c9",
+        "frame-1499.jpg": "8542743dcee15f8c8fd7d3e33caf59af2f7d6ff59647c828d10faf2f2850f18f",
+        "frames.jsonl": "29f64e8712335ca178699f9079b8aa2d586377746c204c0dd2f6c80cf2794231",
+        "pass_events.json": "7ece6e7939832770358fbbff4e12ff33b7cf5dab58bbd4eaf651a3f196c64ada"
+      }
+    }
+  },
+  "presentation": {
+    "player_colors": "anonymous automatic team groups",
+    "team_palette_bgr": {
+      "A": [
+        230,
+        155,
+        65
+      ],
+      "B": [
+        70,
+        175,
+        245
+      ]
+    },
+    "minimap_smoothing": "robust Kalman/RTS over observed identity segments",
+    "raw_court_xy_preserved": true,
+    "gaps_filled": false,
+    "offline_future_frames_used": true
+  },
+  "limitations": [
+    "Smoothness is not court-position accuracy; calibration may be smoothly wrong.",
+    "Team A/B are automatic anonymous clip-local groups, not roster identities.",
+    "Missing player observations remain missing; no off-screen position is invented.",
+    "Ball/controller evidence is inherited unchanged from the completed source run.",
+    "Pass paths are endpoint interpolations, not reconstructed airborne trajectories."
+  ],
+  "processing_s": 123.5679414000042,
+  "source_sha256": {
+    "ball_cli.py": "57b7d09171f56b5e8ee4d2b430f5e65d6d72ec94b813b55cf1db693ecf519675",
+    "ball_fusion_cli.py": "c084f0e75b74c7d55bbecb212d56c28c0c67be765a115d7ecf799990b5450c0c",
+    "minimap_rerender_cli.py": "2df98baa2c4cbf15de53bf8615579167f8a567bb159c78b8c16334b5032f3f2b",
+    "pass_events.py": "cd36ba5c75b99f0a8f21c58755f8bd81a500f3c62cfab04e419c0e01dd9f60b6",
+    "silhouette_presentation.py": "52424d4bb4792d447f43b1f29a56abc113d9fac9a93d18110ae38917a26ceefb",
+    "temporal_projection.py": "b9c47f93fc8081bfa4140d5487cecc3a2deb5684b2f5ae26f1afc33edc7a72af"
+  }
+}

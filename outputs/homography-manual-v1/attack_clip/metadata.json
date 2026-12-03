@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 640,
+    "height": 360,
+    "fps": 25.0,
+    "frames": 150,
+    "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "calibration_sha256": "6832e304d8ad05bf686d2720086f996d3eeca438a67b21836a883ce3b0e6d64f",
+  "tracking_frames_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1",
+  "tracking_metadata_sha256": "c9b062533d70adfa8f9c5a39dbc60772cfa8d85fc9b87288982f883b4f18fda7",
+  "versions": {
+    "opencv": "4.12.0",
+    "numpy": "2.2.6"
+  },
+  "source_sha256": {
+    "court.py": "67f1d93c3c2dba6c9ea6d17c5f0d4ac68a678ea9cd21d246645017cb003ff2d7",
+    "calibration.py": "17ff2c218f9406a0610dbcd9daff29dbcbada44c0cb9cd327fe7b7c3f5df12e5",
+    "calibration_cli.py": "180eecc6b816ca3a4b899d14696f34b11e0981efc9dce29bb1f71a3b09b63576"
+  },
+  "accuracy_metrics": null,
+  "annotations_status": "draft",
+  "keyframe_diagnostics": {
+    "149": {
+      "fit_anchors": 4,
+      "inliers": 4,
+      "inlier_names": [
+        "left_key_free_far",
+        "left_key_free_near",
+        "left_key_base_near",
+        "left_three_base_near"
+      ],
+      "support_polygon_image_xy": [
+        [
+          638.0,
+          329.0
+        ],
+        [
+          285.0,
+          288.0
+        ],
+        [
+          239.0,
+          234.0
+        ],
+        [
+          544.0,
+          271.0
+        ]
+      ],
+      "fit_rmse_px": 8.93682665584446e-06,
+      "checks": [
+        {
+          "name": "left_key_base_far",
+          "error_px": 1.752630707501393,
+          "error_m": 0.16545866803668247
+        }
+      ],
+      "accuracy_metrics": null
+    }
+  },
+  "notes": "All confirmed person tracks retained; roles and ground contact unverified. No off-screen inference. Fit residuals are not player accuracy.",
+  "counts": {
+    "frames": 150,
+    "calibrated_frames": 1,
+    "track_observations": 1358,
+    "projected_observations": 9
+  },
+  "elapsed_s": 4.631199800000104
+}

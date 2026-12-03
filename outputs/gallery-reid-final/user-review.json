@@ -1,0 +1,83 @@
+{
+  "split": "development",
+  "reviewed_pairs": 7,
+  "counts": {
+    "correct_merge": 4,
+    "false_merge": 1,
+    "missed_connection": 1,
+    "correct_rejection": 1
+  },
+  "pairs": [
+    {
+      "clip": "attack_clip",
+      "track_ids": [
+        85,
+        106
+      ],
+      "same_person": false,
+      "model_same_identity": true,
+      "outcome": "false_merge"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        219,
+        228
+      ],
+      "same_person": true,
+      "model_same_identity": false,
+      "outcome": "missed_connection"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        212,
+        228
+      ],
+      "same_person": false,
+      "model_same_identity": false,
+      "outcome": "correct_rejection"
+    },
+    {
+      "clip": "attack_clip",
+      "track_ids": [
+        88,
+        101
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        214,
+        229
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        218,
+        225
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        222,
+        227
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    }
+  ],
+  "note": "User-reviewed development subset, not held-out whole-video accuracy. Model mappings unchanged."
+}

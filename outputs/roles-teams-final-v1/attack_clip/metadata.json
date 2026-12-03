@@ -1,0 +1,137 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 640,
+    "height": 360,
+    "fps": 25.0,
+    "frames": 150,
+    "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "source_frames_sha256": "9fbcf5fc6f4e48806e1f1af0f32fbebf35d298d5c7dd9ae2042ce52b7e40f7e2",
+  "source_metadata_sha256": "4fbec93671e63fe1329f5b6428828b8c82b9d10effb0e7e90350a426c558976f",
+  "timings": {
+    "decoded_frames": 0,
+    "sampled_crops": 117,
+    "role_encoding_s": 0.0,
+    "cached_role_encoding_s": 143.07634009999856,
+    "role_encoding_reused": true,
+    "new_clip_processing_s": 11.7347606000003,
+    "annotated_frames_decoded": 150
+  },
+  "historical_stages": {
+    "tracking": {
+      "hardware": "Tesla T4",
+      "timing": {
+        "setup_and_processing_s": 11.58274551400001,
+        "frame_loop_s": 11.238580125999931,
+        "model_calls_including_warmup_s": 10.300591791000386,
+        "export_and_overlay_s": 0.8297095169997419,
+        "pipeline_fps": 13.34688175181329,
+        "model_call_fps": 14.562270114524372
+      },
+      "scope": "Model calls include preprocessing, association and first-call warmup. Loop includes decode, export and encoding; excludes setup and final video verification. Unique IDs are diagnostics, not identity accuracy.",
+      "tracker_config": {
+        "tracker_type": "tracktrack",
+        "track_high_thresh": 0.6,
+        "track_low_thresh": 0.25,
+        "new_track_thresh": 0.7,
+        "track_buffer": 30,
+        "match_thresh": 0.7,
+        "lost_match_thr": 0.0,
+        "iou_weight": 0.5,
+        "reid_weight": 0.5,
+        "conf_weight": 0.1,
+        "angle_weight": 0.05,
+        "penalty_p": 0.2,
+        "penalty_q": 0.4,
+        "reduce_step": 0.05,
+        "tai_thr": 0.55,
+        "min_track_len": 3,
+        "gmc_method": "sparseOptFlow",
+        "with_reid": true,
+        "model": "yolo26n-cls.pt"
+      },
+      "detector_config": {
+        "model": "yolo26s.pt",
+        "conf": 0.1,
+        "iou": 0.7,
+        "imgsz": 1280,
+        "max_det": 100,
+        "device": "0",
+        "half": false,
+        "seed": 0,
+        "trackers": [
+          "botsort",
+          "tracktrack"
+        ],
+        "with_reid": true,
+        "gmc_method": "sparseOptFlow",
+        "track_buffer": 30,
+        "reid_model": "yolo26n-cls.pt"
+      },
+      "versions": {
+        "ultralytics": "8.4.158",
+        "torch": "2.11.0+cu130",
+        "torchvision": "0.26.0+cu130",
+        "opencv-python": "4.12.0.88",
+        "numpy": "2.2.6",
+        "lap": "0.5.12",
+        "PyYAML": "6.0.2"
+      }
+    },
+    "segmentation": {
+      "inference_s": 43.70710450000047,
+      "hardware": "CPU",
+      "scope": "historical segmentation inference only; reused in this run"
+    },
+    "other_stages": {
+      "benchmark_s": null,
+      "reason": "No unified end-to-end execution in this run"
+    },
+    "identity_feature_extraction": {
+      "metadata_sha256": "381064d2a8bc87a51c2393f590f2053629770d73d55cf3d8001e897de9f089de",
+      "seconds": 317.3009509000003,
+      "device": "cpu",
+      "new_crops": 266,
+      "reused_crops": 217,
+      "scope": "Historical temporal appearance extraction, including cache reuse; not complete identity pipeline"
+    },
+    "camera_presentation_stage": {
+      "metadata_sha256": "1bccc37a5ad6827f1ce868b9bd6bfd3f8a6a9062de14f4a3a8bb00c4a909c46a",
+      "seconds": 78.5159907999996,
+      "scope": "Historical camera/presentation stage elapsed field; includes its recorded scope, not an isolated calibration benchmark"
+    }
+  },
+  "counts": {
+    "observations": 1358,
+    "person_hypotheses": 16,
+    "unknown_identity_observations": 30,
+    "role_observations": {
+      "player": 765,
+      "unknown": 204,
+      "referee": 288,
+      "other_person": 101
+    },
+    "team_observations": {
+      "B": 509,
+      "unknown": 593,
+      "A": 256
+    },
+    "projected_observations": 1287,
+    "counts_are_predictions_not_ground_truth": true
+  },
+  "source_measurements_preserved": true,
+  "artifacts_sha256": {
+    "annotated.mp4": "d3be4653323c21432081b5f11a68c38b046194ca02f7dc0210db31bf59cf409f",
+    "baseline-provenance.json": "4fbec93671e63fe1329f5b6428828b8c82b9d10effb0e7e90350a426c558976f",
+    "classification-evidence.json": "2c691e00aa6c55113ab8f0c98e16c3122ed9543211c383d5e653efa64dcadcf9",
+    "clean.mp4": "e794d716a273971af660a6c8041691cbcf4af1c93e61e0140610d2d5015f7b56",
+    "frame-0000.jpg": "758f3fcb01e7cc979273dfd19b0ed9745234fbdbd738d88cfc1bd5e2ef1db0d4",
+    "frame-0055.jpg": "50f0af88b1e9a39c37639705f4e560a77fe770d97174ea95931bbb34324cb1a8",
+    "frame-0112.jpg": "39daf6503d6b54efac5a84d940bf625cffe2bb713f552735794f8a7cb19fc673",
+    "frames.jsonl": "b33333a4377346d776ba65bdf0bfb64e0030f921aaa7a7b6d07adde88ec97bb3",
+    "observations.csv": "245131615d5cd28a647e868c130d87aecaadb130b62e06cde05361651062e4be",
+    "persons.json": "82844fa22cdc13905a240ddd39cbea30790cf82872cd649d32cd7fb9ced66fa7",
+    "review-data.json": "e89327a2871ecfd76b8abf9cd6f0f868557ced9197f5a0aa4ea9eff7f68b4562"
+  }
+}

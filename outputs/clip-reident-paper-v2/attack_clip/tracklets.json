@@ -1,0 +1,588 @@
+[
+  {
+    "segment_id": 0,
+    "source_track_id": 85,
+    "start": 0,
+    "end": 60,
+    "observations": 61,
+    "sample_frames": [
+      0,
+      30,
+      60
+    ],
+    "player_id": 1,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 1,
+    "source_track_id": 86,
+    "start": 0,
+    "end": 135,
+    "observations": 136,
+    "sample_frames": [
+      0,
+      68,
+      135
+    ],
+    "player_id": 2,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 2,
+    "source_track_id": 87,
+    "start": 0,
+    "end": 41,
+    "observations": 42,
+    "sample_frames": [
+      0,
+      20,
+      41
+    ],
+    "player_id": 3,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 3,
+    "source_track_id": 88,
+    "start": 0,
+    "end": 21,
+    "observations": 22,
+    "sample_frames": [
+      0,
+      10,
+      21
+    ],
+    "player_id": 4,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 4,
+    "source_track_id": 89,
+    "start": 0,
+    "end": 12,
+    "observations": 13,
+    "sample_frames": [
+      0,
+      6,
+      12
+    ],
+    "player_id": 5,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 5,
+    "source_track_id": 90,
+    "start": 3,
+    "end": 141,
+    "observations": 139,
+    "sample_frames": [
+      3,
+      72,
+      141
+    ],
+    "player_id": 6,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 6,
+    "source_track_id": 91,
+    "start": 8,
+    "end": 25,
+    "observations": 18,
+    "sample_frames": [
+      8,
+      16,
+      25
+    ],
+    "player_id": 7,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 7,
+    "source_track_id": 89,
+    "start": 16,
+    "end": 72,
+    "observations": 57,
+    "sample_frames": [
+      16,
+      44,
+      72
+    ],
+    "player_id": 8,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 8,
+    "source_track_id": 88,
+    "start": 23,
+    "end": 27,
+    "observations": 5,
+    "sample_frames": [
+      23,
+      25,
+      27
+    ],
+    "player_id": 9,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 9,
+    "source_track_id": 94,
+    "start": 24,
+    "end": 29,
+    "observations": 6,
+    "sample_frames": [
+      24,
+      26,
+      29
+    ],
+    "player_id": 10,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 10,
+    "source_track_id": 95,
+    "start": 26,
+    "end": 50,
+    "observations": 25,
+    "sample_frames": [
+      26,
+      38,
+      50
+    ],
+    "player_id": 11,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 11,
+    "source_track_id": 96,
+    "start": 29,
+    "end": 96,
+    "observations": 68,
+    "sample_frames": [
+      29,
+      63,
+      96
+    ],
+    "player_id": 12,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 12,
+    "source_track_id": 91,
+    "start": 31,
+    "end": 36,
+    "observations": 6,
+    "sample_frames": [
+      31,
+      33,
+      36
+    ],
+    "player_id": 13,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 13,
+    "source_track_id": 94,
+    "start": 31,
+    "end": 35,
+    "observations": 5,
+    "sample_frames": [
+      31,
+      33,
+      35
+    ],
+    "player_id": 10,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 14,
+    "source_track_id": 97,
+    "start": 35,
+    "end": 149,
+    "observations": 115,
+    "sample_frames": [
+      35,
+      92,
+      149
+    ],
+    "player_id": 15,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 15,
+    "source_track_id": 94,
+    "start": 37,
+    "end": 43,
+    "observations": 7,
+    "sample_frames": [
+      37,
+      40,
+      43
+    ],
+    "player_id": 10,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 16,
+    "source_track_id": 91,
+    "start": 39,
+    "end": 39,
+    "observations": 1,
+    "sample_frames": [],
+    "player_id": 17,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 17,
+    "source_track_id": 87,
+    "start": 43,
+    "end": 89,
+    "observations": 47,
+    "sample_frames": [
+      43,
+      66,
+      89
+    ],
+    "player_id": 3,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 18,
+    "source_track_id": 91,
+    "start": 51,
+    "end": 67,
+    "observations": 17,
+    "sample_frames": [
+      51,
+      59,
+      67
+    ],
+    "player_id": 19,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 19,
+    "source_track_id": 94,
+    "start": 51,
+    "end": 52,
+    "observations": 2,
+    "sample_frames": [],
+    "player_id": 20,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 20,
+    "source_track_id": 95,
+    "start": 54,
+    "end": 130,
+    "observations": 77,
+    "sample_frames": [
+      54,
+      92,
+      130
+    ],
+    "player_id": 11,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 21,
+    "source_track_id": 85,
+    "start": 63,
+    "end": 65,
+    "observations": 3,
+    "sample_frames": [
+      63,
+      64,
+      65
+    ],
+    "player_id": 22,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 22,
+    "source_track_id": 85,
+    "start": 67,
+    "end": 67,
+    "observations": 1,
+    "sample_frames": [],
+    "player_id": 23,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 23,
+    "source_track_id": 100,
+    "start": 68,
+    "end": 80,
+    "observations": 13,
+    "sample_frames": [
+      68,
+      74,
+      80
+    ],
+    "player_id": 24,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 24,
+    "source_track_id": 101,
+    "start": 68,
+    "end": 94,
+    "observations": 27,
+    "sample_frames": [
+      68,
+      81,
+      94
+    ],
+    "player_id": 25,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 25,
+    "source_track_id": 91,
+    "start": 69,
+    "end": 73,
+    "observations": 5,
+    "sample_frames": [
+      69,
+      71,
+      73
+    ],
+    "player_id": 26,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 26,
+    "source_track_id": 85,
+    "start": 74,
+    "end": 97,
+    "observations": 24,
+    "sample_frames": [
+      74,
+      86,
+      97
+    ],
+    "player_id": 27,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 27,
+    "source_track_id": 91,
+    "start": 75,
+    "end": 93,
+    "observations": 19,
+    "sample_frames": [
+      75,
+      84,
+      93
+    ],
+    "player_id": 28,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 28,
+    "source_track_id": 89,
+    "start": 82,
+    "end": 136,
+    "observations": 55,
+    "sample_frames": [
+      82,
+      109,
+      136
+    ],
+    "player_id": 29,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 29,
+    "source_track_id": 87,
+    "start": 91,
+    "end": 97,
+    "observations": 7,
+    "sample_frames": [
+      91,
+      94,
+      97
+    ],
+    "player_id": 3,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 30,
+    "source_track_id": 101,
+    "start": 96,
+    "end": 149,
+    "observations": 54,
+    "sample_frames": [
+      96,
+      122,
+      149
+    ],
+    "player_id": 31,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 31,
+    "source_track_id": 96,
+    "start": 98,
+    "end": 149,
+    "observations": 52,
+    "sample_frames": [
+      98,
+      124,
+      149
+    ],
+    "player_id": 12,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 32,
+    "source_track_id": 85,
+    "start": 99,
+    "end": 140,
+    "observations": 42,
+    "sample_frames": [
+      99,
+      119,
+      140
+    ],
+    "player_id": 33,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 33,
+    "source_track_id": 87,
+    "start": 104,
+    "end": 104,
+    "observations": 1,
+    "sample_frames": [],
+    "player_id": 34,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 34,
+    "source_track_id": 102,
+    "start": 110,
+    "end": 149,
+    "observations": 40,
+    "sample_frames": [
+      110,
+      130,
+      149
+    ],
+    "player_id": 35,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 35,
+    "source_track_id": 91,
+    "start": 112,
+    "end": 149,
+    "observations": 38,
+    "sample_frames": [
+      112,
+      130,
+      149
+    ],
+    "player_id": 8,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 36,
+    "source_track_id": 103,
+    "start": 113,
+    "end": 117,
+    "observations": 5,
+    "sample_frames": [
+      113,
+      115,
+      117
+    ],
+    "player_id": 37,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 37,
+    "source_track_id": 104,
+    "start": 116,
+    "end": 149,
+    "observations": 34,
+    "sample_frames": [
+      116,
+      132,
+      149
+    ],
+    "player_id": 38,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 38,
+    "source_track_id": 103,
+    "start": 120,
+    "end": 144,
+    "observations": 25,
+    "sample_frames": [
+      120,
+      132,
+      144
+    ],
+    "player_id": 37,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 39,
+    "source_track_id": 105,
+    "start": 134,
+    "end": 149,
+    "observations": 16,
+    "sample_frames": [
+      134,
+      142,
+      149
+    ],
+    "player_id": 40,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 40,
+    "source_track_id": 86,
+    "start": 137,
+    "end": 149,
+    "observations": 13,
+    "sample_frames": [
+      137,
+      143,
+      149
+    ],
+    "player_id": 2,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 41,
+    "source_track_id": 89,
+    "start": 138,
+    "end": 149,
+    "observations": 12,
+    "sample_frames": [
+      138,
+      144,
+      149
+    ],
+    "player_id": 29,
+    "identity_status": "hypothesis"
+  },
+  {
+    "segment_id": 42,
+    "source_track_id": 106,
+    "start": 147,
+    "end": 149,
+    "observations": 3,
+    "sample_frames": [
+      147,
+      148,
+      149
+    ],
+    "player_id": 43,
+    "identity_status": "hypothesis"
+  }
+]

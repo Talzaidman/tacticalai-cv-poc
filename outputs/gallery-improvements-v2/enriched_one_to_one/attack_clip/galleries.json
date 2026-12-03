@@ -1,0 +1,857 @@
+{
+  "85": [
+    {
+      "frame": 1,
+      "image": "gallery/85-f1.jpg",
+      "quality": 61.822817885369524,
+      "overlap": 0.0,
+      "sharpness": 3512.26418951878
+    },
+    {
+      "frame": 17,
+      "image": "gallery/85-f17.jpg",
+      "quality": 51.85375941852173,
+      "overlap": 0.0,
+      "sharpness": 3126.06765432141
+    },
+    {
+      "frame": 34,
+      "image": "gallery/85-f34.jpg",
+      "quality": 38.29399578886861,
+      "overlap": 0.0,
+      "sharpness": 4576.932998673605
+    },
+    {
+      "frame": 54,
+      "image": "gallery/85-f54.jpg",
+      "quality": 45.12809846143441,
+      "overlap": 0.0,
+      "sharpness": 5461.061284199095
+    },
+    {
+      "frame": 90,
+      "image": "gallery/85-f90.jpg",
+      "quality": 42.68032859896373,
+      "overlap": 0.0,
+      "sharpness": 3442.9366616177726
+    },
+    {
+      "frame": 108,
+      "image": "gallery/85-f108.jpg",
+      "quality": 47.268908984695294,
+      "overlap": 0.0,
+      "sharpness": 3301.6945449394993
+    },
+    {
+      "frame": 113,
+      "image": "gallery/85-f113.jpg",
+      "quality": 46.550165398829016,
+      "overlap": 0.0,
+      "sharpness": 2023.6946219135802
+    },
+    {
+      "frame": 125,
+      "image": "gallery/85-f125.jpg",
+      "quality": 45.306366556090694,
+      "overlap": 0.0,
+      "sharpness": 2469.088805709159
+    }
+  ],
+  "86": [
+    {
+      "frame": 10,
+      "image": "gallery/86-f10.jpg",
+      "quality": 58.82332456860268,
+      "overlap": 0.0,
+      "sharpness": 2917.0964689165116
+    },
+    {
+      "frame": 37,
+      "image": "gallery/86-f37.jpg",
+      "quality": 54.84873821768145,
+      "overlap": 0.015249346012395327,
+      "sharpness": 2028.7139897514255
+    },
+    {
+      "frame": 48,
+      "image": "gallery/86-f48.jpg",
+      "quality": 57.448720051059446,
+      "overlap": 0.0,
+      "sharpness": 3110.556262053057
+    },
+    {
+      "frame": 68,
+      "image": "gallery/86-f68.jpg",
+      "quality": 55.30078764300635,
+      "overlap": 0.0,
+      "sharpness": 3535.4552355247315
+    },
+    {
+      "frame": 94,
+      "image": "gallery/86-f94.jpg",
+      "quality": 49.8558250412235,
+      "overlap": 0.0,
+      "sharpness": 4663.779813220589
+    },
+    {
+      "frame": 111,
+      "image": "gallery/86-f111.jpg",
+      "quality": 54.987129487732666,
+      "overlap": 0.0,
+      "sharpness": 3657.906485768175
+    },
+    {
+      "frame": 125,
+      "image": "gallery/86-f125.jpg",
+      "quality": 48.81934744450743,
+      "overlap": 0.10129937944774704,
+      "sharpness": 2727.2613738330165
+    },
+    {
+      "frame": 144,
+      "image": "gallery/86-f144.jpg",
+      "quality": 41.63742433414588,
+      "overlap": 0.04688035383123094,
+      "sharpness": 2631.7495201930533
+    }
+  ],
+  "87": [
+    {
+      "frame": 6,
+      "image": "gallery/87-f6.jpg",
+      "quality": 55.56555968189597,
+      "overlap": 0.0,
+      "sharpness": 2082.8913411338103
+    },
+    {
+      "frame": 19,
+      "image": "gallery/87-f19.jpg",
+      "quality": 56.19107211839731,
+      "overlap": 0.0,
+      "sharpness": 2148.3984236611836
+    },
+    {
+      "frame": 24,
+      "image": "gallery/87-f24.jpg",
+      "quality": 54.216197453794955,
+      "overlap": 0.0,
+      "sharpness": 2275.645744210187
+    },
+    {
+      "frame": 49,
+      "image": "gallery/87-f49.jpg",
+      "quality": 48.654095012274034,
+      "overlap": 0.0,
+      "sharpness": 2707.233914651566
+    },
+    {
+      "frame": 54,
+      "image": "gallery/87-f54.jpg",
+      "quality": 37.75957502488184,
+      "overlap": 0.0,
+      "sharpness": 2509.5961273871526
+    },
+    {
+      "frame": 66,
+      "image": "gallery/87-f66.jpg",
+      "quality": 39.80984568394857,
+      "overlap": 0.028763612349474974,
+      "sharpness": 2746.331409621699
+    },
+    {
+      "frame": 77,
+      "image": "gallery/87-f77.jpg",
+      "quality": 32.90429068179166,
+      "overlap": 0.13316753185982183,
+      "sharpness": 3589.8198561569257
+    },
+    {
+      "frame": 89,
+      "image": "gallery/87-f89.jpg",
+      "quality": 22.00094340885752,
+      "overlap": 0.24687716657192416,
+      "sharpness": 4766.443158376061
+    }
+  ],
+  "88": [
+    {
+      "frame": 1,
+      "image": "gallery/88-f1.jpg",
+      "quality": 46.191307826718464,
+      "overlap": 0.0,
+      "sharpness": 5668.364584054738
+    },
+    {
+      "frame": 7,
+      "image": "gallery/88-f7.jpg",
+      "quality": 48.280345087419114,
+      "overlap": 0.0,
+      "sharpness": 4940.582899758411
+    },
+    {
+      "frame": 12,
+      "image": "gallery/88-f12.jpg",
+      "quality": 55.218810775070935,
+      "overlap": 0.0,
+      "sharpness": 3964.050679991108
+    },
+    {
+      "frame": 17,
+      "image": "gallery/88-f17.jpg",
+      "quality": 40.85088556975541,
+      "overlap": 0.0,
+      "sharpness": 3764.2802887387643
+    },
+    {
+      "frame": 23,
+      "image": "gallery/88-f23.jpg",
+      "quality": 37.24030360665597,
+      "overlap": 0.0,
+      "sharpness": 4563.981646871785
+    }
+  ],
+  "89": [
+    {
+      "frame": 0,
+      "image": "gallery/89-f0.jpg",
+      "quality": 30.053529097147997,
+      "overlap": 0.0,
+      "sharpness": 7309.527871195346
+    },
+    {
+      "frame": 21,
+      "image": "gallery/89-f21.jpg",
+      "quality": 26.073062977433448,
+      "overlap": 0.0715569412063764,
+      "sharpness": 7437.161774030958
+    },
+    {
+      "frame": 53,
+      "image": "gallery/89-f53.jpg",
+      "quality": 37.605912878812184,
+      "overlap": 0.04765997150592951,
+      "sharpness": 8139.284811379506
+    },
+    {
+      "frame": 69,
+      "image": "gallery/89-f69.jpg",
+      "quality": 37.198330619209315,
+      "overlap": 0.007800596118711312,
+      "sharpness": 4105.753595051192
+    },
+    {
+      "frame": 82,
+      "image": "gallery/89-f82.jpg",
+      "quality": 28.622480568921553,
+      "overlap": 0.0,
+      "sharpness": 5272.146513135229
+    },
+    {
+      "frame": 109,
+      "image": "gallery/89-f109.jpg",
+      "quality": 31.99074837636257,
+      "overlap": 0.0,
+      "sharpness": 7106.085613940025
+    },
+    {
+      "frame": 115,
+      "image": "gallery/89-f115.jpg",
+      "quality": 30.057940645056263,
+      "overlap": 0.0,
+      "sharpness": 7500.310633729766
+    },
+    {
+      "frame": 147,
+      "image": "gallery/89-f147.jpg",
+      "quality": 43.58619472167856,
+      "overlap": 0.0,
+      "sharpness": 3639.9414125602602
+    }
+  ],
+  "90": [
+    {
+      "frame": 29,
+      "image": "gallery/90-f29.jpg",
+      "quality": 39.95712371028721,
+      "overlap": 0.0,
+      "sharpness": 3417.932468059246
+    },
+    {
+      "frame": 44,
+      "image": "gallery/90-f44.jpg",
+      "quality": 41.489322221732046,
+      "overlap": 0.0,
+      "sharpness": 5141.686619222377
+    },
+    {
+      "frame": 49,
+      "image": "gallery/90-f49.jpg",
+      "quality": 40.436337101804476,
+      "overlap": 0.0,
+      "sharpness": 4717.165630930758
+    },
+    {
+      "frame": 89,
+      "image": "gallery/90-f89.jpg",
+      "quality": 43.958411032966644,
+      "overlap": 0.0023954086457387744,
+      "sharpness": 5732.698247704661
+    },
+    {
+      "frame": 102,
+      "image": "gallery/90-f102.jpg",
+      "quality": 26.6188911922761,
+      "overlap": 0.05702480273768575,
+      "sharpness": 6211.957121120129
+    },
+    {
+      "frame": 107,
+      "image": "gallery/90-f107.jpg",
+      "quality": 30.874833304832283,
+      "overlap": 0.030440179663469014,
+      "sharpness": 4597.230261809996
+    },
+    {
+      "frame": 116,
+      "image": "gallery/90-f116.jpg",
+      "quality": 26.661742069912098,
+      "overlap": 0.0,
+      "sharpness": 5220.538018391928
+    },
+    {
+      "frame": 135,
+      "image": "gallery/90-f135.jpg",
+      "quality": 26.018883863134068,
+      "overlap": 0.0,
+      "sharpness": 6514.804182548476
+    }
+  ],
+  "91": [
+    {
+      "frame": 11,
+      "image": "gallery/91-f11.jpg",
+      "quality": 40.352539297151516,
+      "overlap": 0.0,
+      "sharpness": 7343.315431490632
+    },
+    {
+      "frame": 21,
+      "image": "gallery/91-f21.jpg",
+      "quality": 23.216481250554335,
+      "overlap": 0.2788381410938813,
+      "sharpness": 6411.099490638508
+    },
+    {
+      "frame": 64,
+      "image": "gallery/91-f64.jpg",
+      "quality": 24.415934001548973,
+      "overlap": 0.15031327565632452,
+      "sharpness": 4093.1137200927733
+    },
+    {
+      "frame": 77,
+      "image": "gallery/91-f77.jpg",
+      "quality": 31.700815168796133,
+      "overlap": 0.12237265298015026,
+      "sharpness": 5628.129386481798
+    },
+    {
+      "frame": 84,
+      "image": "gallery/91-f84.jpg",
+      "quality": 19.279034128683694,
+      "overlap": 0.3433331792376671,
+      "sharpness": 4671.455174568152
+    },
+    {
+      "frame": 115,
+      "image": "gallery/91-f115.jpg",
+      "quality": 31.431624487332417,
+      "overlap": 0.09144172856313107,
+      "sharpness": 4455.467225487455
+    },
+    {
+      "frame": 132,
+      "image": "gallery/91-f132.jpg",
+      "quality": 52.04855260505875,
+      "overlap": 0.0,
+      "sharpness": 4361.9044828934175
+    },
+    {
+      "frame": 142,
+      "image": "gallery/91-f142.jpg",
+      "quality": 58.922179826734514,
+      "overlap": 0.0,
+      "sharpness": 5234.007334996407
+    }
+  ],
+  "94": [
+    {
+      "frame": 24,
+      "image": "gallery/94-f24.jpg",
+      "quality": 57.20026168980482,
+      "overlap": 0.02571872171317216,
+      "sharpness": 2330.077586433699
+    },
+    {
+      "frame": 29,
+      "image": "gallery/94-f29.jpg",
+      "quality": 57.693948967551805,
+      "overlap": 0.0,
+      "sharpness": 2938.949342892497
+    },
+    {
+      "frame": 34,
+      "image": "gallery/94-f34.jpg",
+      "quality": 34.48107183556376,
+      "overlap": 0.0,
+      "sharpness": 4503.764476952239
+    },
+    {
+      "frame": 39,
+      "image": "gallery/94-f39.jpg",
+      "quality": 32.52094093190996,
+      "overlap": 0.36192123043779884,
+      "sharpness": 2772.222703993056
+    },
+    {
+      "frame": 51,
+      "image": "gallery/94-f51.jpg",
+      "quality": 47.975279846980435,
+      "overlap": 0.13461342239977556,
+      "sharpness": 4195.625211278246
+    }
+  ],
+  "95": [
+    {
+      "frame": 36,
+      "image": "gallery/95-f36.jpg",
+      "quality": 41.1017212200723,
+      "overlap": 0.0,
+      "sharpness": 1849.3619400502614
+    },
+    {
+      "frame": 41,
+      "image": "gallery/95-f41.jpg",
+      "quality": 45.85209156408087,
+      "overlap": 0.00023073169348890578,
+      "sharpness": 1582.7676756702222
+    },
+    {
+      "frame": 49,
+      "image": "gallery/95-f49.jpg",
+      "quality": 38.0405683097374,
+      "overlap": 0.08356949918566195,
+      "sharpness": 2601.4016601275302
+    },
+    {
+      "frame": 65,
+      "image": "gallery/95-f65.jpg",
+      "quality": 43.509522340269505,
+      "overlap": 0.008267263897897037,
+      "sharpness": 3726.05070449827
+    },
+    {
+      "frame": 75,
+      "image": "gallery/95-f75.jpg",
+      "quality": 39.64874824074629,
+      "overlap": 0.07397947045232714,
+      "sharpness": 2200.1137447321375
+    },
+    {
+      "frame": 89,
+      "image": "gallery/95-f89.jpg",
+      "quality": 46.39425817748091,
+      "overlap": 0.0024233893066341115,
+      "sharpness": 1803.5740141717417
+    },
+    {
+      "frame": 103,
+      "image": "gallery/95-f103.jpg",
+      "quality": 36.704184004090855,
+      "overlap": 0.04331820459417723,
+      "sharpness": 1549.5639154121316
+    },
+    {
+      "frame": 115,
+      "image": "gallery/95-f115.jpg",
+      "quality": 42.92392173964819,
+      "overlap": 0.0,
+      "sharpness": 1871.9597384980002
+    }
+  ],
+  "96": [
+    {
+      "frame": 40,
+      "image": "gallery/96-f40.jpg",
+      "quality": 31.63608455330257,
+      "overlap": 0.024824399986841102,
+      "sharpness": 4387.196631429703
+    },
+    {
+      "frame": 46,
+      "image": "gallery/96-f46.jpg",
+      "quality": 31.558514866209162,
+      "overlap": 0.012561921239409942,
+      "sharpness": 4497.449614478431
+    },
+    {
+      "frame": 71,
+      "image": "gallery/96-f71.jpg",
+      "quality": 29.519345729254812,
+      "overlap": 0.09471077315883922,
+      "sharpness": 3565.438297783616
+    },
+    {
+      "frame": 81,
+      "image": "gallery/96-f81.jpg",
+      "quality": 31.628360427523045,
+      "overlap": 0.02908851373092748,
+      "sharpness": 3836.0260021245017
+    },
+    {
+      "frame": 103,
+      "image": "gallery/96-f103.jpg",
+      "quality": 27.93169156457392,
+      "overlap": 0.0,
+      "sharpness": 4063.2941723533245
+    },
+    {
+      "frame": 109,
+      "image": "gallery/96-f109.jpg",
+      "quality": 27.75304939553947,
+      "overlap": 0.0,
+      "sharpness": 4337.562022733444
+    },
+    {
+      "frame": 134,
+      "image": "gallery/96-f134.jpg",
+      "quality": 36.69734576136266,
+      "overlap": 0.10123534390932552,
+      "sharpness": 2774.67397006237
+    },
+    {
+      "frame": 143,
+      "image": "gallery/96-f143.jpg",
+      "quality": 46.766425999908336,
+      "overlap": 0.0,
+      "sharpness": 3909.6489192708336
+    }
+  ],
+  "97": [
+    {
+      "frame": 35,
+      "image": "gallery/97-f35.jpg",
+      "quality": 32.63527184898672,
+      "overlap": 0.0003948217123565345,
+      "sharpness": 1684.6641572873575
+    },
+    {
+      "frame": 46,
+      "image": "gallery/97-f46.jpg",
+      "quality": 31.032207315873958,
+      "overlap": 0.0,
+      "sharpness": 2083.222600692042
+    },
+    {
+      "frame": 52,
+      "image": "gallery/97-f52.jpg",
+      "quality": 32.23140708648858,
+      "overlap": 0.0,
+      "sharpness": 2123.031215224949
+    },
+    {
+      "frame": 66,
+      "image": "gallery/97-f66.jpg",
+      "quality": 32.490346305520774,
+      "overlap": 0.0,
+      "sharpness": 1796.5913675274032
+    },
+    {
+      "frame": 71,
+      "image": "gallery/97-f71.jpg",
+      "quality": 33.37508666291275,
+      "overlap": 0.0,
+      "sharpness": 1817.3928215510205
+    },
+    {
+      "frame": 80,
+      "image": "gallery/97-f80.jpg",
+      "quality": 33.82689917287605,
+      "overlap": 0.0,
+      "sharpness": 1711.9319476392993
+    },
+    {
+      "frame": 87,
+      "image": "gallery/97-f87.jpg",
+      "quality": 32.54231753373727,
+      "overlap": 0.0,
+      "sharpness": 2052.649649791258
+    },
+    {
+      "frame": 97,
+      "image": "gallery/97-f97.jpg",
+      "quality": 51.222671126876435,
+      "overlap": 0.0,
+      "sharpness": 2189.1850737871737
+    }
+  ],
+  "100": [
+    {
+      "frame": 69,
+      "image": "gallery/100-f69.jpg",
+      "quality": 43.035506431894284,
+      "overlap": 0.14367590861507346,
+      "sharpness": 3327.153171505884
+    },
+    {
+      "frame": 75,
+      "image": "gallery/100-f75.jpg",
+      "quality": 42.4008131665009,
+      "overlap": 0.06757078913024145,
+      "sharpness": 4614.6027271713265
+    },
+    {
+      "frame": 80,
+      "image": "gallery/100-f80.jpg",
+      "quality": 17.080332329409828,
+      "overlap": 0.20175914137269438,
+      "sharpness": 2238.8798444444446
+    }
+  ],
+  "101": [
+    {
+      "frame": 69,
+      "image": "gallery/101-f69.jpg",
+      "quality": 39.57056784396077,
+      "overlap": 0.1362065368221681,
+      "sharpness": 3778.4036236888396
+    },
+    {
+      "frame": 85,
+      "image": "gallery/101-f85.jpg",
+      "quality": 40.86092735998244,
+      "overlap": 0.21128193599971704,
+      "sharpness": 5224.3967170522155
+    },
+    {
+      "frame": 90,
+      "image": "gallery/101-f90.jpg",
+      "quality": 34.47233900756888,
+      "overlap": 0.0,
+      "sharpness": 5413.937330009252
+    },
+    {
+      "frame": 109,
+      "image": "gallery/101-f109.jpg",
+      "quality": 55.091044719547355,
+      "overlap": 0.0,
+      "sharpness": 3928.486284274699
+    },
+    {
+      "frame": 114,
+      "image": "gallery/101-f114.jpg",
+      "quality": 51.70746275389598,
+      "overlap": 0.0,
+      "sharpness": 4267.509410064496
+    },
+    {
+      "frame": 129,
+      "image": "gallery/101-f129.jpg",
+      "quality": 51.4746597462413,
+      "overlap": 0.0,
+      "sharpness": 4596.84424893866
+    },
+    {
+      "frame": 138,
+      "image": "gallery/101-f138.jpg",
+      "quality": 63.139668634584474,
+      "overlap": 0.0,
+      "sharpness": 3564.655528257649
+    },
+    {
+      "frame": 146,
+      "image": "gallery/101-f146.jpg",
+      "quality": 54.385041711152155,
+      "overlap": 0.0,
+      "sharpness": 3445.4293267531607
+    }
+  ],
+  "102": [
+    {
+      "frame": 111,
+      "image": "gallery/102-f111.jpg",
+      "quality": 25.744872560630693,
+      "overlap": 0.0,
+      "sharpness": 5548.855933984376
+    },
+    {
+      "frame": 119,
+      "image": "gallery/102-f119.jpg",
+      "quality": 28.316620038266862,
+      "overlap": 0.0,
+      "sharpness": 5824.1510327258475
+    },
+    {
+      "frame": 124,
+      "image": "gallery/102-f124.jpg",
+      "quality": 27.46474016674469,
+      "overlap": 0.0,
+      "sharpness": 6573.959625485742
+    },
+    {
+      "frame": 129,
+      "image": "gallery/102-f129.jpg",
+      "quality": 29.058385814768663,
+      "overlap": 0.0,
+      "sharpness": 6949.8866597636725
+    },
+    {
+      "frame": 134,
+      "image": "gallery/102-f134.jpg",
+      "quality": 30.570070186851275,
+      "overlap": 0.0,
+      "sharpness": 7361.567441835599
+    },
+    {
+      "frame": 139,
+      "image": "gallery/102-f139.jpg",
+      "quality": 22.092554092865267,
+      "overlap": 0.10843822284659788,
+      "sharpness": 6518.08296273892
+    },
+    {
+      "frame": 144,
+      "image": "gallery/102-f144.jpg",
+      "quality": 26.175623981035645,
+      "overlap": 0.1705657540944106,
+      "sharpness": 5829.190687633703
+    },
+    {
+      "frame": 149,
+      "image": "gallery/102-f149.jpg",
+      "quality": 24.95214315558308,
+      "overlap": 0.24792980653824448,
+      "sharpness": 5669.572258950618
+    }
+  ],
+  "103": [
+    {
+      "frame": 116,
+      "image": "gallery/103-f116.jpg",
+      "quality": 38.60136029094722,
+      "overlap": 0.0,
+      "sharpness": 3988.7870280511493
+    },
+    {
+      "frame": 122,
+      "image": "gallery/103-f122.jpg",
+      "quality": 14.996921595164043,
+      "overlap": 0.0,
+      "sharpness": 5685.659470224223
+    },
+    {
+      "frame": 127,
+      "image": "gallery/103-f127.jpg",
+      "quality": 39.85682348139311,
+      "overlap": 0.0,
+      "sharpness": 6018.939685039769
+    },
+    {
+      "frame": 132,
+      "image": "gallery/103-f132.jpg",
+      "quality": 34.57016849542025,
+      "overlap": 0.0,
+      "sharpness": 7194.644378629811
+    },
+    {
+      "frame": 137,
+      "image": "gallery/103-f137.jpg",
+      "quality": 36.857770802385936,
+      "overlap": 0.0,
+      "sharpness": 6995.720536613619
+    },
+    {
+      "frame": 142,
+      "image": "gallery/103-f142.jpg",
+      "quality": 35.72113350043938,
+      "overlap": 0.13325354275642656,
+      "sharpness": 7199.995474911135
+    }
+  ],
+  "104": [
+    {
+      "frame": 116,
+      "image": "gallery/104-f116.jpg",
+      "quality": 30.96247536193631,
+      "overlap": 0.0,
+      "sharpness": 4896.15689550097
+    },
+    {
+      "frame": 121,
+      "image": "gallery/104-f121.jpg",
+      "quality": 26.868335896472374,
+      "overlap": 0.0,
+      "sharpness": 4339.808226671149
+    },
+    {
+      "frame": 128,
+      "image": "gallery/104-f128.jpg",
+      "quality": 26.96246474702176,
+      "overlap": 0.0,
+      "sharpness": 4067.0029320987655
+    },
+    {
+      "frame": 133,
+      "image": "gallery/104-f133.jpg",
+      "quality": 23.071861453064667,
+      "overlap": 0.0,
+      "sharpness": 4626.050217869896
+    },
+    {
+      "frame": 141,
+      "image": "gallery/104-f141.jpg",
+      "quality": 29.83086713214832,
+      "overlap": 0.0,
+      "sharpness": 5026.040803571428
+    },
+    {
+      "frame": 147,
+      "image": "gallery/104-f147.jpg",
+      "quality": 30.876927022537664,
+      "overlap": 0.0,
+      "sharpness": 4140.322292018581
+    }
+  ],
+  "105": [
+    {
+      "frame": 134,
+      "image": "gallery/105-f134.jpg",
+      "quality": 45.90492723456774,
+      "overlap": 0.16285778161786796,
+      "sharpness": 5150.048784567943
+    },
+    {
+      "frame": 139,
+      "image": "gallery/105-f139.jpg",
+      "quality": 38.923540025965316,
+      "overlap": 0.3258027742116544,
+      "sharpness": 4236.3443651691505
+    },
+    {
+      "frame": 145,
+      "image": "gallery/105-f145.jpg",
+      "quality": 37.811792064985404,
+      "overlap": 0.009724174076391118,
+      "sharpness": 5510.1942272251745
+    }
+  ],
+  "106": [
+    {
+      "frame": 147,
+      "image": "gallery/106-f147.jpg",
+      "quality": 38.62948816713548,
+      "overlap": 0.0,
+      "sharpness": 2870.418713919617
+    }
+  ]
+}

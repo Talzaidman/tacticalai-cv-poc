@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "clips": {
+    "attack_clip": {
+      "status": "complete",
+      "frames": 150,
+      "roles_used": false,
+      "networks_rerun": false,
+      "sources_sha256": {
+        "updated_frames": "7447c27abb385cd2052f3e99e8d7cd0e458bed17648103a986dc476be51b259e",
+        "linked_frames": "89952d90a173f05bcce9772b49501014de0675916099f407bc62eeeba60ae6fd",
+        "video": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+      },
+      "tracking_reid_enabled": true,
+      "artifacts_sha256": {
+        "clean.mp4": "e794d716a273971af660a6c8041691cbcf4af1c93e61e0140610d2d5015f7b56",
+        "linked-000.jpg": "92f7d1421dbb185c1b0e85b87698eeec0f152edc83956bad470c13221ac42be9",
+        "linked-055.jpg": "e62dfbfddbf3c32ed5d52b3bbe52bf9e6fe0622ee7080a7f01bb97ab8840ed5b",
+        "linked-104.jpg": "489bbcbd50f965e6e320643c28e06ec4759aa65c3e9673a0c8bbca073e385393",
+        "linked-131.jpg": "2a6db4b5d9d896f089fbf2b848a9e1b1b86549581b237846ca804acb50278a69",
+        "linked-clean.mp4": "cab700fad69eeb0c3131740cbc2d0f03e8c1a1e696b542e530e397bc13f55978",
+        "review-data.json": "d248698c3017b3f781854a3175bfc576800b5539bb8b9c69517c0bf72dfc0fd7",
+        "updated-000.jpg": "0f26d46e505aed0d76a8f5e00d72888aad8c6fae12d171db7355eb4b5820be80",
+        "updated-055.jpg": "c166f61245f2c86c5c815396232bf26befa6c092e824e1f9f6f67f1ddd4d987b",
+        "updated-104.jpg": "50fe5a6b4b268053e24adb5765bef6f929d21a92105909ffdd5234dd0375ea7a",
+        "updated-131.jpg": "dcb4a7ab6e92da8586e474394a820272c23dcc2c176a429ecbc62a632db0c5df",
+        "updated-clean.mp4": "3f1ee3249c907917e66f7130e5a428813dde5301a368b51495e79cf896d18751"
+      }
+    },
+    "attack_clip2": {
+      "status": "complete",
+      "frames": 175,
+      "roles_used": false,
+      "networks_rerun": false,
+      "sources_sha256": {
+        "updated_frames": "1c0d6bf5656b54f22b592724f525240d9f749c119fa27cc8c8289fc73fcc47a0",
+        "linked_frames": "cdc3e27b175ee19f54f17f97997d8a670c14e394fe3fe9ad650b021c46ea899b",
+        "video": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96"
+      },
+      "tracking_reid_enabled": true,
+      "artifacts_sha256": {
+        "clean.mp4": "d98e97ab730d2bf68386b2ca55abb31ec2240f2cfc9eddf0805c0fd0d46f7b39",
+        "linked-000.jpg": "e7d86886859933870235d0b4fc263df588d5273f7b789e7d213c247fcb784b60",
+        "linked-055.jpg": "19053039f73abbb396beaf9bc0dea6cc1d26162876b1d257b767d875761cceec",
+        "linked-104.jpg": "abc88b5567e38e0e431fe4ab99907cb17154bdfce7fc86de9c31ba6db15dbc2f",
+        "linked-131.jpg": "8b0253e3e7475ba947a20226d26590342bff98d5e9c83c088e3fce914842760d",
+        "linked-clean.mp4": "6e037976f81aeb6fcb9edf2beacba8b1c7d82e557f8de81ef0857d74d99fdb6f",
+        "review-data.json": "b417776a61c367efb93d7754ed9b57d1a01cf1b9579b44e9ff79995ebe92df6e",
+        "updated-000.jpg": "302bdd07997e0f656058412e7e31ef791b61d40d2748b99b095e268afe5a7a10",
+        "updated-055.jpg": "8851071edd0d3ba7d1c011de93b7d1c3a561c0a9aa4d95e0affff8cbeee349de",
+        "updated-104.jpg": "d4f148efe0c41623600bf47bf065c183467fd7b6eb670a8a531c325e2edf19b3",
+        "updated-131.jpg": "46046970cd815c31f24fa5a3b0b7e096933958087cc67e2e1858202363f6955f",
+        "updated-clean.mp4": "b9c05e0357f94cb62fb554d4bd4e1671944da09cda0a8141b9c07910f8272258"
+      }
+    }
+  },
+  "automatic_only": true,
+  "roles_used": false,
+  "networks_rerun": false,
+  "tracking_reid_enabled": true,
+  "tracking_reid_model": "yolo26n-cls.pt",
+  "new_tracking_gallery_identity_linking_rerun": false,
+  "defaults": {
+    "pending_detections": false,
+    "boundary_cases": false
+  },
+  "id_sources": {
+    "updated": "Updated TrackTrack + online ReID; T labels are raw tracker IDs",
+    "linked": "Earlier automatic CLIP-ReIdent temporal/gallery hypotheses; P labels use the older detection/tracking run"
+  },
+  "accuracy_claim": null,
+  "source_sha256": {
+    "court_gate.py": "ff4a310c3f4cf26259ee6ea073277d92be87780497acf6981a79da0c97da6012",
+    "coverage_presentation.py": "aab66c6bcee89956e12fc58724414f4f3c9aa693149747ca9fbfbf4d68e72ed2",
+    "id_review.html": "8eb6d02cc66f2a8e330bebc0ee22c11bcf7f84a74e03bacd5734e3162e81ad27",
+    "id_review.py": "f879e5c2dc52413341cd4d7a436d630b677c03bf543d925730a92da06d7b3616",
+    "silhouette_presentation.py": "89ce6f77655761ffc3d3fb5bd09f392d8d8a6c6b5889f47f64f418dec57adcf3"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "simulatedDOM": true,
+  "realBrowserVisualQA": false,
+  "sourceIdRenamingAudit": true,
+  "personRawLabelToggle": true,
+  "allPeopleToggle": true,
+  "manualRoleDisplayFilter": true,
+  "clipSwitch": true,
+  "estimatedCameraStatus": true,
+  "evidencePanel": true,
+  "http_assets_verified": true,
+  "all_export_hashes_verified": true,
+  "source_snapshots_verified": true,
+  "complete_decoded_frames": [
+    150,
+    175
+  ],
+  "test_suite": "59 passed"
+}

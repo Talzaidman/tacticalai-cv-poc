@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "clips": {
+    "attack_clip": {
+      "frames": 150,
+      "rows_preserved": 3254,
+      "hidden": 1181
+    },
+    "attack_clip2": {
+      "frames": 175,
+      "rows_preserved": 5449,
+      "hidden": 2598
+    }
+  },
+  "hashes_csv_and_http_ranges_verified": true
+}

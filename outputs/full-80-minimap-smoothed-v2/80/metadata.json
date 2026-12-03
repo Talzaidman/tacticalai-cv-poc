@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 50.0,
+    "frames": 229,
+    "sha256": "bd48f9a0e490b203d270b012fdfd00adb9c45e04114f66a46162ae412107bc6b"
+  },
+  "source": {
+    "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\full-80-review-source\\80\\frames.jsonl",
+    "sha256": "3f906b0490ccadc55009cf812739afad72ae146c2735b1a2df71e4a056f33bbd",
+    "metadata_sha256": "2c1a19e23ce27be2a1dd0f742ea1346097ebfd194071563d08af8068a5bfc7de",
+    "experiment_sha256": "20ce6afe7f3eb49b413eb9308445f9a4569e032a91943c284e0e185c4b16e598"
+  },
+  "minimap_smoothing": {
+    "method": "robust Kalman/RTS",
+    "display_only": true,
+    "raw_court_xy_preserved": true,
+    "gaps_filled": false,
+    "offline_future_frames_used": true,
+    "diagnostics": {
+      "observed_smoothed_rows": 1325,
+      "matched_observed_triples": 1234,
+      "raw_median_second_difference_m": 0.08543618914581119,
+      "smoothed_median_second_difference_m": 0.001893672080006389,
+      "median_roughness_reduction_percent": 97.78352464109264,
+      "metric_is_smoothness_not_accuracy": true
+    }
+  },
+  "ball_csv_source": "regenerated_from_hash_verified_frames",
+  "counts": {
+    "ball_status": {
+      "unknown": 19,
+      "tentative": 34,
+      "predicted": 105,
+      "observed": 71
+    },
+    "possession_status": {
+      "unknown": 226,
+      "estimated_control": 3
+    },
+    "minimap_marker_frames": 3,
+    "calibrated_frames": 229
+  },
+  "annotated_frames_decoded": 229,
+  "artifacts_sha256": {
+    "annotated.mp4": "85a405473fc5174f96d41d9555e4334b74d0ad215db47b5197a86afb324da90f",
+    "ball.csv": "6b9cde4cd46af5469f0cb12e444d715180622f85fd52958255b3b4b63c00eb45",
+    "frame-0000.jpg": "7b383add8b6992a90dcce48963d3ffd05f449222c22b3ce270acd1fe24fd34d1",
+    "frame-0045.jpg": "984238c6ad687468e487ecb2bb75e7e506d1f942b1d44516edb0d3e365ef8048",
+    "frame-0091.jpg": "c596788ceaf892f5fa9d42bf3cd7e52e4e527c26db8b3f94507e0a6ec30130f8",
+    "frame-0136.jpg": "d9522fc0462d63e18114bd1cca2cc26ca8444831fc2b5f8eb43e95f2659322f4",
+    "frame-0182.jpg": "0a201fd31dae8809032258e92a083296e1b12e0cfa44ae8d4986436736cb6ba4",
+    "frame-0228.jpg": "eb6e9cff189253c92c6e48c8366a556e40c8780c6cd730049604773a6b843994",
+    "frames.jsonl": "0f90ed3908a476922ac19f903c67007ad12ea631864c250a8fae0b856fb1f0f6"
+  }
+}

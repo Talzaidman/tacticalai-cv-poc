@@ -1,0 +1,48 @@
+{
+  "status": "complete",
+  "title": "Beer Sheva | Calibration pilot",
+  "source": {
+    "frames": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\backboard-calibration-pilot-v1\\10\\frames.jsonl",
+    "frames_sha256": "063eb98f4626d91150a28453fe890b0c3b50a7d2a738800dbea1002f4985e9ae",
+    "video": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\data\\Offense vs Beer Sheva\\10.mp4",
+    "video_info": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 50.0,
+      "frames": 597,
+      "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+    },
+    "experiment_sha256": "4305579743d9eb2f8585f60862ded080312fab22de0c90e1dfb08884a6e614bc",
+    "metadata_sha256": "4305579743d9eb2f8585f60862ded080312fab22de0c90e1dfb08884a6e614bc"
+  },
+  "first_source_frame": 0,
+  "last_source_frame": 596,
+  "poster_source_frame": 92,
+  "fps": 50.0,
+  "width": 1600,
+  "height": 900,
+  "decoded_frames": 597,
+  "frames_with_projected_tracks": 597,
+  "frames_with_handler_hint": 154,
+  "render_seconds": 17.61121120000007,
+  "neural_inference_rerun": false,
+  "automatic_only": true,
+  "court_m": {
+    "length_m": 28.0,
+    "width_m": 15.0,
+    "key_depth_m": 5.8,
+    "key_width_m": 4.9
+  },
+  "trail_seconds": 0.72,
+  "camera": "Illustrative perspective camera with a top-down hold",
+  "orientation": "Matches the 2D minimap: court +X right and +Y down in overhead view",
+  "coordinates": "Cached minimap floor projections, or cached court XY when absent from schema",
+  "marker_height": "Illustrative",
+  "handler_hint": "Cached estimated control when its controller has a visible map track",
+  "ball_3d": null,
+  "accuracy_metrics": null,
+  "artifacts_sha256": {
+    "replay.mp4": "544eaf12944e45bf6b20a4f60d7479c87fa42a3b6e48491f959dc3e812ebd9fc",
+    "poster.jpg": "f74c0a771a065312b1da88628eb0700901ae2ee24f4c88bc5e01258642c6a27d"
+  }
+}

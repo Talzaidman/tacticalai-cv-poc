@@ -1,0 +1,108 @@
+{
+  "source_frames": [
+    0,
+    596
+  ],
+  "source": "outputs\\beer-sheva-10-handler-passes-v2\\10\\frames.jsonl",
+  "orientation_votes_x_right_and_positive_parity": {
+    "(1, 1)": 597
+  },
+  "total_transition_opportunities": 596,
+  "floor_shift_m": {
+    "refresh": {
+      "n": 119,
+      "median": 0.1529709867139879,
+      "p90": 0.31354042990654796,
+      "max": 1.0244085892412476
+    },
+    "flow": {
+      "n": 477,
+      "median": 0.002880054674319168,
+      "p90": 0.004424872326814666,
+      "max": 0.016861247054192455
+    }
+  },
+  "largest_floor_shifts": [
+    {
+      "frame": 280,
+      "time_s": 5.6,
+      "kind": "refresh",
+      "features": 116,
+      "median_floor_shift_m": 1.0244085892412476
+    },
+    {
+      "frame": 275,
+      "time_s": 5.5,
+      "kind": "refresh",
+      "features": 107,
+      "median_floor_shift_m": 0.8563399224711687
+    },
+    {
+      "frame": 315,
+      "time_s": 6.3,
+      "kind": "refresh",
+      "features": 122,
+      "median_floor_shift_m": 0.7418454951651668
+    },
+    {
+      "frame": 530,
+      "time_s": 10.6,
+      "kind": "refresh",
+      "features": 77,
+      "median_floor_shift_m": 0.5178990419890726
+    },
+    {
+      "frame": 525,
+      "time_s": 10.5,
+      "kind": "refresh",
+      "features": 75,
+      "median_floor_shift_m": 0.4317988577689994
+    },
+    {
+      "frame": 270,
+      "time_s": 5.4,
+      "kind": "refresh",
+      "features": 77,
+      "median_floor_shift_m": 0.4040115578250169
+    },
+    {
+      "frame": 580,
+      "time_s": 11.6,
+      "kind": "refresh",
+      "features": 63,
+      "median_floor_shift_m": 0.3950125018651556
+    },
+    {
+      "frame": 460,
+      "time_s": 9.2,
+      "kind": "refresh",
+      "features": 54,
+      "median_floor_shift_m": 0.37781710939481017
+    }
+  ],
+  "player_second_difference_m": {
+    "cached_raw": {
+      "n": 4151,
+      "median": 0.09308036576266598,
+      "p90": 0.45230280570065173,
+      "max": 3.780657704366419
+    },
+    "cached_minimap": {
+      "n": 4151,
+      "median": 0.0017899824060551618,
+      "p90": 0.005111787327074589,
+      "max": 4.087344283376255
+    },
+    "single_camera_footpoint_proxy": {
+      "n": 4151,
+      "median": 0.04843837776535233,
+      "p90": 0.2416367811908004,
+      "max": 3.752276663815892
+    }
+  },
+  "methods": {
+    "floor_shift": "Median shift of stationary court feature estimates across each adjacent frame pair; corners are on the projected floor, away from tracked boxes, with forward/backward LK and 1 px motion-model consensus.",
+    "player_second_difference": "Three consecutive observed samples, same cached identity. Single-camera proxy transports neighboring image-space box feet into the middle frame using the fitted floor motion and projects all three with the middle homography. Includes real motion and track noise.",
+    "limits": "Measures temporal disagreement, without independent absolute landmark ground truth. Flow frames use a related motion method in the source pipeline."
+  }
+}

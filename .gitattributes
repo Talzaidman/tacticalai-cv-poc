@@ -2,3 +2,5 @@ outputs/colab-cli/beer-sheva-3-1128/**/frames.jsonl filter=lfs diff=lfs merge=lf
 outputs/colab-cli/beer-sheva-3-1128/**/annotated.mp4 filter=lfs diff=lfs merge=lfs -text
 data/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
 data/**/*.mov filter=lfs diff=lfs merge=lfs -text
+outputs/**/review-data.json filter=lfs diff=lfs merge=lfs -text
+outputs/**/observations.csv filter=lfs diff=lfs merge=lfs -text

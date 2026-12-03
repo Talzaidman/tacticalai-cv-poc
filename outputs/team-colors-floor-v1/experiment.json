@@ -1,0 +1,100 @@
+{
+  "status": "complete",
+  "source": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\unlinked-people-v2",
+  "source_manifest_sha256": "ec40a3d56c5516eb91ec75b2c3a5089e007b61fcb8b80c235c9d46bdd7c4ab94",
+  "color_mode": "team",
+  "colors_rgb": {
+    "A": "#419be6",
+    "B": "#f5af46",
+    "referee": "#e678e6",
+    "unknown": "#aaaaaa"
+  },
+  "inference_rerun": false,
+  "identities_roles_teams_positions_changed": false,
+  "manual_labels_used": false,
+  "offline_processing": true,
+  "floor_context": {
+    "training_inset_m": 2.0,
+    "minimum_training_pixels": 300,
+    "clusters": 3,
+    "minimum_cluster_fraction": 0.08,
+    "minimum_lightness": 35.0,
+    "color_distance_lab": 18.0,
+    "minimum_context_pixels": 35,
+    "minimum_floor_fraction": 0.12,
+    "context_width": 0.45,
+    "context_above_bottom": 0.3,
+    "context_below_bottom": 0.25
+  },
+  "notes": [
+    "Team colors use existing automatic predictions; unknown group remains gray.",
+    "Display filter fits floor appearance per frame from the calibrated court interior, excluding people.",
+    "Low local floor support hides unlinked/nonplayer rows only. Existing predicted players are retained.",
+    "This is an experimental background-context heuristic, not verified court segmentation or proof a person is outside.",
+    "Insufficient/occluded floor context is retained. Every hidden observation stays in JSONL/CSV with its reason.",
+    "Upstream automatic predictions/calibration, offline smoothing and development-clip assumptions are inherited."
+  ],
+  "clips": {
+    "attack_clip": {
+      "status": "complete",
+      "video": {
+        "width": 640,
+        "height": 360,
+        "fps": 25.0,
+        "frames": 150,
+        "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+      },
+      "source_frames_sha256": "fb056426d07967ae0305ae89e6c50259fffe768625e55f1dcda5024e7efaeb67",
+      "counts": {
+        "shown": 2073,
+        "hidden": 1181,
+        "unknown_context": 37
+      },
+      "annotated_frames_decoded": 150,
+      "original_observations_preserved": true,
+      "processing_s": 17.424512700001287,
+      "artifacts_sha256": {
+        "annotated.mp4": "92a9880879a903efea6a1eb7bf62931d1a3f88617846c767a212628ec65d60a2",
+        "frame-0000.jpg": "bb778ca8ae77315e32fe6eccb6b1be7fd1fdbc3b66950f7a08c1195612963a6f",
+        "frame-0055.jpg": "968544cb4277b1c55e572f1c1603aa6b873436b325d821100cc83e4fa3497a25",
+        "frame-0112.jpg": "de102b2b1add56052480f45a68e0ad3113607a53913cf6f67c1fe465a70b87b9",
+        "frames.jsonl": "67a3d1292699ebecb1615db8a9b59eafd7287390cfced1462759811bb05d02a3",
+        "observations.csv": "ec369b82138297b104afb8672818762b42a435817a02f3e7d3443943b5cd96a4"
+      }
+    },
+    "attack_clip2": {
+      "status": "complete",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 25.0,
+        "frames": 175,
+        "sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96"
+      },
+      "source_frames_sha256": "ec5c3e30c01d6ffc523e97f88bdbded3571023432f26b891b30cb8d45d1a5eea",
+      "counts": {
+        "shown": 2851,
+        "hidden": 2598,
+        "unknown_context": 204
+      },
+      "annotated_frames_decoded": 175,
+      "original_observations_preserved": true,
+      "processing_s": 30.34764989999894,
+      "artifacts_sha256": {
+        "annotated.mp4": "bbad29fecf95e2a489c869a84bc719f516da9a95adc104e866730a68e67eafba",
+        "frame-0000.jpg": "d51157321293e00a5a9d5df4d677379c766c51b06a5efa9da6c2fcb09e8e1eab",
+        "frame-0055.jpg": "03d66ddeae9ba0edf910ca7430e8180913b5dc8acdb05e2230b63c00acb431ab",
+        "frame-0112.jpg": "b6fcf395196255c2e91b1a50281a17e8166ee0b923ef0a4812ed8484d03f8ebb",
+        "frames.jsonl": "5155e99a17fc807e41807ce114f616ccd48a5075d49c8b6abcb327b943f98f9b",
+        "observations.csv": "34032fa95ad3b857043e7bc0f235a75ebb479a6816abe8c97c1c18994f4d1121"
+      }
+    }
+  },
+  "processing_s": 47.90589689999979,
+  "source_sha256": {
+    "floor_context.py": "08eed21138e96d055f864f290a6105cb0aca8761b4dcbfdec4b40d3dfde7f212",
+    "role_team_cli.py": "ac4fec030c64a6e51cd9750585a637abda677640bed6675bbfd39442a5899850",
+    "silhouette_presentation.py": "8584eb5b23507be911698836944b0bbabaf0103ba97b72fbf3ee22b26b94d7eb",
+    "team_video_cli.py": "67552e4e6aeb03e4758dff5efa97ccb9e9c8457f41b1bdeccf31b6ceb2f90e88"
+  }
+}

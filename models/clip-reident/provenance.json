@@ -1,0 +1,9 @@
+{
+  "upstream": "https://github.com/DeepSportradar/2022-winners-player-reidentification-challenge",
+  "upstream_commit": "e93af99ac3f7924a4b06bae4753b2f69408feea1",
+  "archive_url": "https://drive.google.com/file/d/1Gm5J19okhLdnZTQLUsjfYoI0rwrLQ09i/view",
+  "archive_sha256": "503e13aa796814099a4cf22f0a39fe0244abcbcd139b16b13ad291d287ea6267",
+  "checkpoint_member": "model/ViT-L-14_openai/Paper/weights_e4.pth",
+  "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+  "license": "Upstream code MIT; checkpoint/dataset commercial terms not independently established."
+}

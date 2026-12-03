@@ -1,0 +1,131 @@
+{
+  "status": "complete",
+  "clips": [
+    {
+      "clip": "attack_clip",
+      "raw_ids": 18,
+      "segments": 22,
+      "player_ids": 16,
+      "unknown_rows": 30,
+      "total_rows": 1358,
+      "switches": 4,
+      "links": [
+        {
+          "before": "100.0",
+          "after": "103.0",
+          "gap_frames": 32,
+          "score": 0.9811787605285645,
+          "accepted": true,
+          "outgoing_margin": 0.004248440265655518,
+          "incoming_margin": 0.0026131868362426758,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": "85.0",
+          "after": "102.0",
+          "gap_frames": 69,
+          "score": 0.9857819676399231,
+          "accepted": true,
+          "outgoing_margin": 0.007440686225891113,
+          "incoming_margin": 0.012428760528564453,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": "87.0",
+          "after": "96.1",
+          "gap_frames": 26,
+          "score": 0.9860357642173767,
+          "accepted": true,
+          "outgoing_margin": 0.012682557106018066,
+          "incoming_margin": 0.0076944828033447266,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": "88.0",
+          "after": "101.0",
+          "gap_frames": 40,
+          "score": 0.989060640335083,
+          "accepted": true,
+          "outgoing_margin": 0.012878119945526123,
+          "incoming_margin": 0.005183100700378418,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": "89.0",
+          "after": "91.1",
+          "gap_frames": 39,
+          "score": 0.9874462485313416,
+          "accepted": true,
+          "outgoing_margin": 0.013467371463775635,
+          "incoming_margin": 0.01722472906112671,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": "91.0",
+          "after": "105.0",
+          "gap_frames": 40,
+          "score": 0.9856297969818115,
+          "accepted": true,
+          "outgoing_margin": 0.01720327138900757,
+          "incoming_margin": 0.006493330001831055,
+          "reason": "gallery_temporal_hypothesis"
+        }
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "raw_ids": 18,
+      "segments": 18,
+      "player_ids": 14,
+      "unknown_rows": 0,
+      "total_rows": 1894,
+      "switches": 0,
+      "links": [
+        {
+          "before": "214.0",
+          "after": "229.0",
+          "gap_frames": 23,
+          "score": 0.989272952079773,
+          "accepted": true,
+          "outgoing_margin": 0.03354829549789429,
+          "incoming_margin": 0.01108783483505249,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": "218.0",
+          "after": "225.0",
+          "gap_frames": 15,
+          "score": 0.986731231212616,
+          "accepted": true,
+          "outgoing_margin": 0.008546113967895508,
+          "incoming_margin": null,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": "219.0",
+          "after": "228.0",
+          "gap_frames": 88,
+          "score": 0.9824998378753662,
+          "accepted": true,
+          "outgoing_margin": 0.02736639976501465,
+          "incoming_margin": 0.0027988553047180176,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": "222.0",
+          "after": "227.0",
+          "gap_frames": 31,
+          "score": 0.9824894070625305,
+          "accepted": true,
+          "outgoing_margin": 0.02141404151916504,
+          "incoming_margin": 0.02456951141357422,
+          "reason": "gallery_temporal_hypothesis"
+        }
+      ]
+    }
+  ],
+  "accuracy_metrics": null,
+  "development_experiment": true,
+  "note": "Automatic hypotheses; no user review labels read by inference. One change per raw ID maximum.",
+  "seconds": 3.5127009000007092
+}

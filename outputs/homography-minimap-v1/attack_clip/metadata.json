@@ -1,0 +1,266 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 640,
+    "height": 360,
+    "fps": 25.0,
+    "frames": 150,
+    "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "calibration_sha256": "ececb062d88e03ef8c186ee8c26dd5c85963ac841a67e8a040ff4d23a19955bd",
+  "tracking_frames_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1",
+  "tracking_metadata_sha256": "c9b062533d70adfa8f9c5a39dbc60772cfa8d85fc9b87288982f883b4f18fda7",
+  "versions": {
+    "opencv": "4.12.0",
+    "numpy": "2.2.6"
+  },
+  "source_sha256": {
+    "court.py": "67f1d93c3c2dba6c9ea6d17c5f0d4ac68a678ea9cd21d246645017cb003ff2d7",
+    "calibration.py": "17ff2c218f9406a0610dbcd9daff29dbcbada44c0cb9cd327fe7b7c3f5df12e5",
+    "calibration_cli.py": "a46ce713fd92e75a9c6ffe3f1a0511c321e142412ced83f1822dbae257edfae4",
+    "minimap.py": "b6a17b19b391ea64af08d3e737cef04a84f953646cc22e70d94792c9a0423c26"
+  },
+  "accuracy_metrics": null,
+  "annotations_status": "draft",
+  "rendering": {
+    "layout": "minimap",
+    "codec": "h264",
+    "players_only": true,
+    "map_flip_x": true,
+    "audio": false
+  },
+  "roles_sha256": "4b70ec240d6583eda7d242ce65e15fedca3ca27b672029278f93f93c50f42b13",
+  "keyframe_diagnostics": {
+    "0": {
+      "fit_anchors": 4,
+      "inliers": 4,
+      "inlier_names": [
+        "left_key_free_far",
+        "left_key_free_near",
+        "left_key_base_far",
+        "left_key_base_near"
+      ],
+      "support_polygon_image_xy": [
+        [
+          608.0,
+          257.0
+        ],
+        [
+          358.0,
+          269.0
+        ],
+        [
+          312.0,
+          217.0
+        ],
+        [
+          525.0,
+          206.0
+        ]
+      ],
+      "fit_rmse_px": 6.5357903277337486e-06,
+      "checks": [],
+      "accuracy_metrics": null
+    },
+    "25": {
+      "fit_anchors": 4,
+      "inliers": 4,
+      "inlier_names": [
+        "left_key_free_far",
+        "left_key_free_near",
+        "left_key_base_far",
+        "left_key_base_near"
+      ],
+      "support_polygon_image_xy": [
+        [
+          568.0,
+          262.0
+        ],
+        [
+          322.0,
+          276.0
+        ],
+        [
+          275.0,
+          224.0
+        ],
+        [
+          491.0,
+          212.0
+        ]
+      ],
+      "fit_rmse_px": 6.515614217217622e-06,
+      "checks": [],
+      "accuracy_metrics": null
+    },
+    "50": {
+      "fit_anchors": 4,
+      "inliers": 4,
+      "inlier_names": [
+        "left_key_free_far",
+        "left_key_free_near",
+        "left_key_base_far",
+        "left_key_base_near"
+      ],
+      "support_polygon_image_xy": [
+        [
+          560.0,
+          262.0
+        ],
+        [
+          310.0,
+          277.0
+        ],
+        [
+          264.0,
+          226.0
+        ],
+        [
+          483.0,
+          213.0
+        ]
+      ],
+      "fit_rmse_px": 6.5547958361650715e-06,
+      "checks": [],
+      "accuracy_metrics": null
+    },
+    "75": {
+      "fit_anchors": 4,
+      "inliers": 4,
+      "inlier_names": [
+        "left_key_free_far",
+        "left_key_free_near",
+        "left_key_base_far",
+        "left_key_base_near"
+      ],
+      "support_polygon_image_xy": [
+        [
+          558.0,
+          263.0
+        ],
+        [
+          307.0,
+          279.0
+        ],
+        [
+          261.0,
+          227.0
+        ],
+        [
+          480.0,
+          214.0
+        ]
+      ],
+      "fit_rmse_px": 6.673708604201912e-06,
+      "checks": [],
+      "accuracy_metrics": null
+    },
+    "100": {
+      "fit_anchors": 4,
+      "inliers": 4,
+      "inlier_names": [
+        "left_key_free_far",
+        "left_key_free_near",
+        "left_key_base_far",
+        "left_key_base_near"
+      ],
+      "support_polygon_image_xy": [
+        [
+          546.0,
+          269.0
+        ],
+        [
+          296.0,
+          283.0
+        ],
+        [
+          249.0,
+          232.0
+        ],
+        [
+          467.0,
+          219.0
+        ]
+      ],
+      "fit_rmse_px": 6.493975315038347e-06,
+      "checks": [],
+      "accuracy_metrics": null
+    },
+    "125": {
+      "fit_anchors": 4,
+      "inliers": 4,
+      "inlier_names": [
+        "left_key_free_far",
+        "left_key_free_near",
+        "left_key_base_far",
+        "left_key_base_near"
+      ],
+      "support_polygon_image_xy": [
+        [
+          541.0,
+          270.0
+        ],
+        [
+          289.0,
+          285.0
+        ],
+        [
+          242.0,
+          233.0
+        ],
+        [
+          458.0,
+          219.0
+        ]
+      ],
+      "fit_rmse_px": 6.5478969850622484e-06,
+      "checks": [],
+      "accuracy_metrics": null
+    },
+    "149": {
+      "fit_anchors": 4,
+      "inliers": 4,
+      "inlier_names": [
+        "left_key_free_far",
+        "left_key_free_near",
+        "left_key_base_far",
+        "left_key_base_near"
+      ],
+      "support_polygon_image_xy": [
+        [
+          544.0,
+          271.0
+        ],
+        [
+          285.0,
+          288.0
+        ],
+        [
+          239.0,
+          234.0
+        ],
+        [
+          463.0,
+          222.0
+        ]
+      ],
+      "fit_rmse_px": 7.0569778131396125e-06,
+      "checks": [
+        {
+          "name": "left_three_base_near",
+          "error_px": 1.6583688475607041,
+          "error_m": 0.09405703237131414
+        }
+      ],
+      "accuracy_metrics": null
+    }
+  },
+  "notes": "All confirmed person tracks retained; roles and ground contact unverified. No off-screen inference. Fit residuals are not player accuracy.",
+  "counts": {
+    "frames": 150,
+    "calibrated_frames": 150,
+    "track_observations": 1358,
+    "projected_observations": 1287
+  },
+  "elapsed_s": 6.130016499999783
+}

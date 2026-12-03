@@ -1,0 +1,74 @@
+{
+  "clips": [
+    {
+      "clip": "attack_clip",
+      "before": 18,
+      "after": 16,
+      "merges": [
+        {
+          "before": 85,
+          "after": 106,
+          "gap_frames": 6,
+          "score": 0.986890971660614,
+          "accepted": true,
+          "outgoing_margin": null,
+          "incoming_margin": 0.006577193737030029,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": 88,
+          "after": 101,
+          "gap_frames": 40,
+          "score": 0.9873149394989014,
+          "accepted": true,
+          "outgoing_margin": 0.006744503974914551,
+          "incoming_margin": 0.0035227537155151367,
+          "reason": "gallery_temporal_hypothesis"
+        }
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "before": 18,
+      "after": 15,
+      "merges": [
+        {
+          "before": 214,
+          "after": 229,
+          "gap_frames": 23,
+          "score": 0.9850955605506897,
+          "accepted": true,
+          "outgoing_margin": 0.031056582927703857,
+          "incoming_margin": 0.006346642971038818,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": 218,
+          "after": 225,
+          "gap_frames": 15,
+          "score": 0.9861586689949036,
+          "accepted": true,
+          "outgoing_margin": 0.0074097514152526855,
+          "incoming_margin": null,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": 222,
+          "after": 227,
+          "gap_frames": 31,
+          "score": 0.9815542101860046,
+          "accepted": true,
+          "outgoing_margin": 0.021155953407287598,
+          "incoming_margin": 0.01975184679031372,
+          "reason": "gallery_temporal_hypothesis"
+        }
+      ]
+    }
+  ],
+  "accuracy_metrics": null,
+  "threshold": 0.98,
+  "margin": 0.003,
+  "method": "CLIP-ReIdent galleries; symmetric median nearest-neighbor cosine; linear assignment",
+  "note": "Original IDs preserved unless merged. Cached embeddings; no new model inference. Whole-track lifetime overlap forbids merging. No ID-steal repair.",
+  "seconds": 7.286219899999651
+}

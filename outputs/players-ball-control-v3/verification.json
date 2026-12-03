@@ -1,0 +1,16 @@
+{
+  "attack_clip": {
+    "source_fields_unchanged": true,
+    "artifact_hashes_verified": true,
+    "measured_control_requires_reliable_wrists": true,
+    "inferred_control_labelled_separately": true,
+    "frames": 150
+  },
+  "attack_clip2": {
+    "source_fields_unchanged": true,
+    "artifact_hashes_verified": true,
+    "measured_control_requires_reliable_wrists": true,
+    "inferred_control_labelled_separately": true,
+    "frames": 175
+  }
+}

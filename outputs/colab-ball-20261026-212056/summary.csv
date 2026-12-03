@@ -1,0 +1,5 @@
+model,clip,frames,detector_seconds,fps_model,detector_time_origin,frames_with_any_detection,frames_ball_tracked,frames_predicted,frames_interpolated,tracker_seconds,motion_rejections,check_frames,raw_found,tracked_correct,tracked_wrong_place,check_candidates,check_off_target_candidates
+RF-DETR-tiles,attack_clip,150,37.781,4.0,cached_original_run,144,51,71,0,0.0012,0,8,3,3,1,27,24
+RF-DETR-tiles,attack_clip2,175,40.691,4.3,cached_original_run,172,133,41,0,0.002,0,11,9,9,1,32,23
+RF-DETR-tiles-Kalman,attack_clip,150,37.781,4.0,cached_original_run,144,21,15,2,0.0045,8,8,3,3,0,27,24
+RF-DETR-tiles-Kalman,attack_clip2,175,40.691,4.3,cached_original_run,172,107,20,15,0.0129,86,11,9,8,2,32,23

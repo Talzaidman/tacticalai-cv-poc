@@ -1,0 +1,43 @@
+{
+  "status": "complete",
+  "model": "models/yolo26m.pt",
+  "model_sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+  "conf": 0.03,
+  "iou": 0.7,
+  "nms": null,
+  "max_det": 300,
+  "device": "cpu",
+  "classes": [
+    0
+  ],
+  "sizes": [
+    1280,
+    1920
+  ],
+  "versions": {
+    "ultralytics": "8.4.158",
+    "torch": "2.12.1",
+    "opencv-python": "4.12.0.88"
+  },
+  "source_sha256": "bc830a4a2564704ac9ea4da46a93cd451576a2a74e98fa75812067343f01baf9",
+  "clips": {
+    "attack_clip": {
+      "video_sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11",
+      "frames": [
+        0,
+        55,
+        104,
+        131
+      ]
+    },
+    "attack_clip2": {
+      "video_sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96",
+      "frames": [
+        0,
+        55,
+        104,
+        149
+      ]
+    }
+  }
+}

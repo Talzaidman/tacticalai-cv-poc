@@ -1,0 +1,496 @@
+[
+  {
+    "person_id": "85.0",
+    "role": "player",
+    "team_id": "B",
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "automatic_torso_color_cluster",
+    "role_margin": 0.0432124137878418,
+    "role_agreement": 1.0,
+    "first_frame": 0,
+    "last_frame": 149,
+    "first_timestamp_s": 0.0,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 81,
+    "observed_duration_s": 3.24,
+    "gaps": [
+      {
+        "first_missing_frame": 41,
+        "last_missing_frame": 109,
+        "missing_frames": 69,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      85,
+      102
+    ],
+    "projected_observations": 81
+  },
+  {
+    "person_id": "86.0",
+    "role": "player",
+    "team_id": "B",
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "automatic_torso_color_cluster",
+    "role_margin": 0.03805889934301376,
+    "role_agreement": 1.0,
+    "first_frame": 0,
+    "last_frame": 149,
+    "first_timestamp_s": 0.0,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 149,
+    "observed_duration_s": 5.96,
+    "gaps": [
+      {
+        "first_missing_frame": 136,
+        "last_missing_frame": 136,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      86
+    ],
+    "projected_observations": 149
+  },
+  {
+    "person_id": "87.0",
+    "role": "player",
+    "team_id": "B",
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "automatic_torso_color_cluster",
+    "role_margin": 0.03728606551885605,
+    "role_agreement": 1.0,
+    "first_frame": 0,
+    "last_frame": 149,
+    "first_timestamp_s": 0.0,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 116,
+    "observed_duration_s": 4.64,
+    "gaps": [
+      {
+        "first_missing_frame": 42,
+        "last_missing_frame": 42,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 90,
+        "last_missing_frame": 90,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 98,
+        "last_missing_frame": 103,
+        "missing_frames": 6,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 105,
+        "last_missing_frame": 130,
+        "missing_frames": 26,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      87,
+      96
+    ],
+    "projected_observations": 116
+  },
+  {
+    "person_id": "88.0",
+    "role": null,
+    "team_id": null,
+    "role_reason": "ambiguous_role",
+    "team_reason": "role_not_player",
+    "role_margin": 0.003024488687515259,
+    "role_agreement": 0.75,
+    "first_frame": 0,
+    "last_frame": 149,
+    "first_timestamp_s": 0.0,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 108,
+    "observed_duration_s": 4.32,
+    "gaps": [
+      {
+        "first_missing_frame": 22,
+        "last_missing_frame": 22,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 28,
+        "last_missing_frame": 67,
+        "missing_frames": 40,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 95,
+        "last_missing_frame": 95,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      88,
+      101
+    ],
+    "projected_observations": 108
+  },
+  {
+    "person_id": "89.0",
+    "role": "player",
+    "team_id": "A",
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "automatic_torso_color_cluster",
+    "role_margin": 0.030151724815368652,
+    "role_agreement": 1.0,
+    "first_frame": 0,
+    "last_frame": 149,
+    "first_timestamp_s": 0.0,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 108,
+    "observed_duration_s": 4.32,
+    "gaps": [
+      {
+        "first_missing_frame": 13,
+        "last_missing_frame": 15,
+        "missing_frames": 3,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 73,
+        "last_missing_frame": 111,
+        "missing_frames": 39,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      89,
+      91
+    ],
+    "projected_observations": 108
+  },
+  {
+    "person_id": "90.0",
+    "role": "referee",
+    "team_id": null,
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "role_not_player",
+    "role_margin": 0.019411854445934296,
+    "role_agreement": 0.875,
+    "first_frame": 3,
+    "last_frame": 141,
+    "first_timestamp_s": 0.12,
+    "last_timestamp_s": 5.64,
+    "observed_frames": 139,
+    "observed_duration_s": 5.56,
+    "gaps": [],
+    "track_ids": [
+      90
+    ],
+    "projected_observations": 108
+  },
+  {
+    "person_id": "91.0",
+    "role": "player",
+    "team_id": "A",
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "automatic_torso_color_cluster",
+    "role_margin": 0.029152922332286835,
+    "role_agreement": 1.0,
+    "first_frame": 8,
+    "last_frame": 149,
+    "first_timestamp_s": 0.32,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 82,
+    "observed_duration_s": 3.28,
+    "gaps": [
+      {
+        "first_missing_frame": 26,
+        "last_missing_frame": 30,
+        "missing_frames": 5,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 37,
+        "last_missing_frame": 38,
+        "missing_frames": 2,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 40,
+        "last_missing_frame": 50,
+        "missing_frames": 11,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 68,
+        "last_missing_frame": 68,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 74,
+        "last_missing_frame": 74,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 94,
+        "last_missing_frame": 133,
+        "missing_frames": 40,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      91,
+      105
+    ],
+    "projected_observations": 82
+  },
+  {
+    "person_id": "94.0",
+    "role": null,
+    "team_id": null,
+    "role_reason": "ambiguous_role",
+    "team_reason": "role_not_player",
+    "role_margin": 0.0034018903970718384,
+    "role_agreement": 0.6,
+    "first_frame": 24,
+    "last_frame": 52,
+    "first_timestamp_s": 0.96,
+    "last_timestamp_s": 2.08,
+    "observed_frames": 20,
+    "observed_duration_s": 0.8,
+    "gaps": [
+      {
+        "first_missing_frame": 30,
+        "last_missing_frame": 30,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 36,
+        "last_missing_frame": 36,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 44,
+        "last_missing_frame": 50,
+        "missing_frames": 7,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      94
+    ],
+    "projected_observations": 20
+  },
+  {
+    "person_id": "95.0",
+    "role": "player",
+    "team_id": "B",
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "automatic_torso_color_cluster",
+    "role_margin": 0.037141136825084686,
+    "role_agreement": 0.875,
+    "first_frame": 26,
+    "last_frame": 130,
+    "first_timestamp_s": 1.04,
+    "last_timestamp_s": 5.2,
+    "observed_frames": 102,
+    "observed_duration_s": 4.08,
+    "gaps": [
+      {
+        "first_missing_frame": 51,
+        "last_missing_frame": 53,
+        "missing_frames": 3,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      95
+    ],
+    "projected_observations": 88
+  },
+  {
+    "person_id": "96.0",
+    "role": "other_person",
+    "team_id": null,
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "role_not_player",
+    "role_margin": 0.02143283188343048,
+    "role_agreement": 0.75,
+    "first_frame": 29,
+    "last_frame": 130,
+    "first_timestamp_s": 1.16,
+    "last_timestamp_s": 5.2,
+    "observed_frames": 101,
+    "observed_duration_s": 4.04,
+    "gaps": [
+      {
+        "first_missing_frame": 97,
+        "last_missing_frame": 97,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      96
+    ],
+    "projected_observations": 101
+  },
+  {
+    "person_id": "97.0",
+    "role": "referee",
+    "team_id": null,
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "role_not_player",
+    "role_margin": 0.030935674905776978,
+    "role_agreement": 1.0,
+    "first_frame": 35,
+    "last_frame": 149,
+    "first_timestamp_s": 1.4,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 115,
+    "observed_duration_s": 4.6,
+    "gaps": [],
+    "track_ids": [
+      97
+    ],
+    "projected_observations": 89
+  },
+  {
+    "person_id": "100.0",
+    "role": null,
+    "team_id": null,
+    "role_reason": "ambiguous_role",
+    "team_reason": "role_not_player",
+    "role_margin": 0.008865498006343842,
+    "role_agreement": 1.0,
+    "first_frame": 68,
+    "last_frame": 144,
+    "first_timestamp_s": 2.72,
+    "last_timestamp_s": 5.76,
+    "observed_frames": 43,
+    "observed_duration_s": 1.72,
+    "gaps": [
+      {
+        "first_missing_frame": 81,
+        "last_missing_frame": 112,
+        "missing_frames": 32,
+        "reason": "unobserved; cause_unknown"
+      },
+      {
+        "first_missing_frame": 118,
+        "last_missing_frame": 119,
+        "missing_frames": 2,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      100,
+      103
+    ],
+    "projected_observations": 43
+  },
+  {
+    "person_id": "85.1",
+    "role": "player",
+    "team_id": "B",
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "automatic_torso_color_cluster",
+    "role_margin": 0.02566300332546234,
+    "role_agreement": 1.0,
+    "first_frame": 79,
+    "last_frame": 140,
+    "first_timestamp_s": 3.16,
+    "last_timestamp_s": 5.6,
+    "observed_frames": 61,
+    "observed_duration_s": 2.44,
+    "gaps": [
+      {
+        "first_missing_frame": 98,
+        "last_missing_frame": 98,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      85
+    ],
+    "projected_observations": 61
+  },
+  {
+    "person_id": "89.1",
+    "role": "player",
+    "team_id": "A",
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "automatic_torso_color_cluster",
+    "role_margin": 0.03993464261293411,
+    "role_agreement": 1.0,
+    "first_frame": 83,
+    "last_frame": 149,
+    "first_timestamp_s": 3.32,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 66,
+    "observed_duration_s": 2.64,
+    "gaps": [
+      {
+        "first_missing_frame": 137,
+        "last_missing_frame": 137,
+        "missing_frames": 1,
+        "reason": "unobserved; cause_unknown"
+      }
+    ],
+    "track_ids": [
+      89
+    ],
+    "projected_observations": 66
+  },
+  {
+    "person_id": "104.0",
+    "role": "referee",
+    "team_id": null,
+    "role_reason": "automatic_clip_temporal_vote",
+    "team_reason": "role_not_player",
+    "role_margin": 0.04174526035785675,
+    "role_agreement": 1.0,
+    "first_frame": 116,
+    "last_frame": 149,
+    "first_timestamp_s": 4.64,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 34,
+    "observed_duration_s": 1.36,
+    "gaps": [],
+    "track_ids": [
+      104
+    ],
+    "projected_observations": 34
+  },
+  {
+    "person_id": "106.0",
+    "role": null,
+    "team_id": null,
+    "role_reason": "insufficient_samples",
+    "team_reason": "role_not_player",
+    "role_margin": 0.03481665253639221,
+    "role_agreement": 1.0,
+    "first_frame": 147,
+    "last_frame": 149,
+    "first_timestamp_s": 5.88,
+    "last_timestamp_s": 5.96,
+    "observed_frames": 3,
+    "observed_duration_s": 0.12,
+    "gaps": [],
+    "track_ids": [
+      106
+    ],
+    "projected_observations": 3
+  }
+]

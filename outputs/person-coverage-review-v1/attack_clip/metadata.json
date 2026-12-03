@@ -1,0 +1,153 @@
+{
+  "status": "complete",
+  "summary": {
+    "before": {
+      "frames": 150,
+      "observations": 1358,
+      "with_track_id": 1358,
+      "unassigned": 0,
+      "masks": 1356,
+      "outside_removed": 0
+    },
+    "after": {
+      "frames": 150,
+      "observations": 3305,
+      "with_track_id": 2529,
+      "unassigned": 776,
+      "masks": 2912,
+      "outside_removed": 551
+    }
+  },
+  "automatic_only": true,
+  "source_tracking_metadata": {
+    "before": {
+      "status": "complete",
+      "tracker_config": {
+        "tracker_type": "tracktrack",
+        "track_high_thresh": 0.6,
+        "track_low_thresh": 0.25,
+        "new_track_thresh": 0.7,
+        "track_buffer": 30,
+        "match_thresh": 0.7,
+        "lost_match_thr": 0.0,
+        "iou_weight": 0.5,
+        "reid_weight": 0.5,
+        "conf_weight": 0.1,
+        "angle_weight": 0.05,
+        "penalty_p": 0.2,
+        "penalty_q": 0.4,
+        "reduce_step": 0.05,
+        "tai_thr": 0.55,
+        "min_track_len": 3,
+        "gmc_method": "sparseOptFlow",
+        "with_reid": true,
+        "model": "yolo26n-cls.pt",
+        "device": "cpu"
+      },
+      "detector_config": {
+        "model": "yolo26s.pt",
+        "conf": 0.1,
+        "iou": 0.7,
+        "imgsz": 1280,
+        "max_det": 100,
+        "device": "0",
+        "half": false,
+        "seed": 0,
+        "trackers": [
+          "botsort",
+          "tracktrack"
+        ],
+        "with_reid": true,
+        "gmc_method": "sparseOptFlow",
+        "track_buffer": 30,
+        "reid_model": "yolo26n-cls.pt"
+      },
+      "source_frames_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1",
+      "camera_sha256": "5ed4b4397dbb9631e8066d9777aa3c463bfdbe1588d13e8cf2858597d77c415d",
+      "court_gate_enabled": false,
+      "summary": {
+        "detections": 3856,
+        "accepted_detections": 3856,
+        "confirmed_tracks": 1358,
+        "unassigned_detections": 2498,
+        "rejected_outside": 0,
+        "frames": 150
+      },
+      "frames_sha256": "dc24fb92cb0c333d3be74c4163110c1e5ed10dd6dd38d5e767dab699c5511c67"
+    },
+    "after": {
+      "status": "complete",
+      "tracker_config": {
+        "tracker_type": "tracktrack",
+        "track_high_thresh": 0.25,
+        "track_low_thresh": 0.1,
+        "new_track_thresh": 0.25,
+        "track_buffer": 30,
+        "match_thresh": 0.7,
+        "lost_match_thr": 0.0,
+        "iou_weight": 0.5,
+        "reid_weight": 0.5,
+        "conf_weight": 0.1,
+        "angle_weight": 0.05,
+        "penalty_p": 0.2,
+        "penalty_q": 0.4,
+        "reduce_step": 0.05,
+        "tai_thr": 0.55,
+        "min_track_len": 3,
+        "gmc_method": "sparseOptFlow",
+        "with_reid": true,
+        "model": "yolo26n-cls.pt",
+        "device": "cpu"
+      },
+      "detector_config": {
+        "model": "yolo26s.pt",
+        "conf": 0.1,
+        "iou": 0.7,
+        "imgsz": 1280,
+        "max_det": 100,
+        "device": "0",
+        "half": false,
+        "seed": 0,
+        "trackers": [
+          "botsort",
+          "tracktrack"
+        ],
+        "with_reid": true,
+        "gmc_method": "sparseOptFlow",
+        "track_buffer": 30,
+        "reid_model": "yolo26n-cls.pt"
+      },
+      "source_frames_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1",
+      "camera_sha256": "5ed4b4397dbb9631e8066d9777aa3c463bfdbe1588d13e8cf2858597d77c415d",
+      "court_gate_enabled": true,
+      "summary": {
+        "detections": 3856,
+        "accepted_detections": 3305,
+        "confirmed_tracks": 2529,
+        "unassigned_detections": 776,
+        "rejected_outside": 551,
+        "frames": 150
+      },
+      "frames_sha256": "979d5d47b4c83a10b62d941de386b980283dce362b127d1d47b5aebcb8a82bf1"
+    }
+  },
+  "video_sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11",
+  "masks_sha256": "2efc81ecba6b55fcb32ffdbcbe226d15d5a5db0f5b541594e4773950962374e2",
+  "artifacts_sha256": {
+    "after-000.jpg": "52d5f626122bfc9d1f3f80295a46e0d0428d024e4285454eac37064a2e5a843e",
+    "after-055.jpg": "4949bcb7ae57c1bae01a30016ddcf37dfbc117a8c2961d106b64331ceabc4717",
+    "after-104.jpg": "efca918331020541405d81e62d8b3804cea311d9146604010947b5b887a05278",
+    "after-131.jpg": "9c95842435315328a25c3c6f4c65c9e7154dfce08c2232e1423fc8d17d55e8b5",
+    "after-frames.jsonl": "7447c27abb385cd2052f3e99e8d7cd0e458bed17648103a986dc476be51b259e",
+    "after.mp4": "7f0663d9f231e50c033a885d47f308a2b5f412d7a14156aafbf76c92feeda7a6",
+    "before-000.jpg": "3fcfc630d5382312749019e0d6a5e4ac399a0f837e7897337aceb16b6f743761",
+    "before-055.jpg": "6f9ac70615aa02ecb02ebb692cbe8b8acb6697a221ed6137c30011f3c425ba6f",
+    "before-104.jpg": "1e2cd9d864c75e4c70b05c3f3266b60836499ab402a426aa1c9f9b63ff8f85bc",
+    "before-131.jpg": "9945da357a74bba8f3b612e5fac1ed6bef8d176d73f7ecb05b142302bcbd1b76",
+    "before-frames.jsonl": "c2f7bfd44d0664988ab5092c7400dacd1a0a082ec1bf4162e089410b1799a054",
+    "before.mp4": "5c850e4caeca013e919f9ab2b1f2f3a336ad666b152a62fdcbfce42ede56d6b2",
+    "clean.mp4": "e794d716a273971af660a6c8041691cbcf4af1c93e61e0140610d2d5015f7b56",
+    "observations.csv": "191b608781bfa63205a77ef9d1dee43e5be3bf3efdeb7b8b4ac647d850fee97c",
+    "review-data.json": "a45a6b553e98f8692db91227faabd849b8f7d1ea760870910933292009ed3717"
+  }
+}

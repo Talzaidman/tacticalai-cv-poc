@@ -1,0 +1,157 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "frames": 175,
+    "sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96"
+  },
+  "source": {
+    "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\team-colors-floor-v1\\attack_clip2\\frames.jsonl",
+    "sha256": "5155e99a17fc807e41807ce114f616ccd48a5075d49c8b6abcb327b943f98f9b",
+    "metadata_sha256": "25ea093a337ca644e98370ff2963723e693943749c088f4e9e09e24f02753b00",
+    "experiment_sha256": "7c2aa04900ad9317638e702fd813f53d8ac785916c9dd4d58944c1b1a0cca18d"
+  },
+  "ball_source": {
+    "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\colab-ball-20261026-212056\\RF-DETR-tiles-Kalman_attack_clip2.json",
+    "sha256": "fe8bfb5afd5c18bdeae6eed9c8f9ad6b69723d5effbd3bd4ebeb74689f576475",
+    "video_hash_verified": false,
+    "config": {
+      "model_id": "basketball-player-detection-3-ycjdo/13",
+      "architecture_handler": "InferenceModelsObjectDetectionAdapter",
+      "backend_class": "RFDetrForObjectDetectionONNX",
+      "backend_module": "inference_models.models.rfdetr.rfdetr_object_detection_onnx",
+      "execution_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "device": "cuda",
+      "cuda": "12.4",
+      "gpu": "Tesla T4",
+      "smoke_frames": 3,
+      "packages": {
+        "inference-gpu": "1.8.3",
+        "inference-models": "0.39.5",
+        "torch": "2.6.0+cu124",
+        "torchvision": "0.21.0+cu124",
+        "numpy": "2.3.5",
+        "opencv-python": "4.11.0.86",
+        "onnxruntime-gpu": "1.21.1",
+        "onnxruntime": null,
+        "nvidia-cublas-cu12": "12.4.5.8",
+        "nvidia-cudnn-cu12": "9.1.0.70",
+        "nvidia-cuda-runtime-cu12": "12.4.127"
+      },
+      "sweep": false,
+      "selected_variants": [
+        "RF-DETR-tiles"
+      ],
+      "full_frame": true,
+      "local_inference": true,
+      "timing_shared_views": true,
+      "timing": "preprocessing/inference/extraction; excludes decode/model load/tracking/export",
+      "mode": "tiles",
+      "candidate_confidence": 0.1,
+      "tracker_min_conf": 0.25,
+      "inference_confidence": 0.1,
+      "crop_fraction": 0.6,
+      "tile_grid": [
+        2,
+        2
+      ],
+      "tracker": "kalman_cv_gated_interpolation",
+      "reid": false,
+      "gmc": false,
+      "offline": true,
+      "temporal_config": {
+        "min_confidence": 0.25,
+        "confirmation_frames": 3,
+        "max_gap_s": 0.2,
+        "interpolation_gap_s": 0.16,
+        "max_speed_diagonal_s": 1.0,
+        "max_innovation_diagonal": 0.04,
+        "measurement_std_diagonal": 0.005,
+        "acceleration_std_diagonal_s2": 2.0,
+        "mahalanobis_squared_gate": 9.21
+      },
+      "source_detection_file": "/content/drive/MyDrive/TacticalAI/outputs/ball-notebook-20261026-210537/rf_raw_attack_clip2.json",
+      "source_hash_verified": false,
+      "reused_detections": true,
+      "raw_candidates_visible": false
+    },
+    "historical_stats": {
+      "frames": 175,
+      "detector_seconds": 40.691,
+      "fps_model": 4.3,
+      "detector_time_origin": "cached_original_run",
+      "frames_with_any_detection": 172,
+      "frames_ball_tracked": 107,
+      "frames_predicted": 20,
+      "frames_interpolated": 15,
+      "tracker_seconds": 0.0129,
+      "motion_rejections": 86,
+      "check_frames": 11,
+      "raw_found": 9,
+      "tracked_correct": 8,
+      "tracked_wrong_place": 2,
+      "check_candidates": 32,
+      "check_off_target_candidates": 23
+    }
+  },
+  "original_player_observations_preserved": true,
+  "annotated_frames_decoded": 175,
+  "counts": {
+    "ball_states": {
+      "none": 33,
+      "detected": 107,
+      "predicted": 20,
+      "interpolated": 15
+    },
+    "control_states": {
+      "unknown": 96,
+      "estimated_control": 42,
+      "estimated_control_continuity": 37
+    },
+    "unknown_reasons": {
+      "ball_unavailable": 33,
+      "no_contact_or_relative_motion": 26,
+      "no_supported_controller": 15,
+      "pending_temporal_support": 11,
+      "owner_not_near_ball": 1,
+      "continuity_expired": 4,
+      "ambiguous_continuity": 5,
+      "ambiguous_people": 1
+    },
+    "controller_frames": {
+      "221.0": 55,
+      "211.0": 5,
+      "210.0": 6,
+      "224.0": 13
+    }
+  },
+  "processing_s": 25.730252100000143,
+  "accuracy_metrics": null,
+  "artifacts_sha256": {
+    "annotated.mp4": "d61fbc2f9a6a812e8b578c73b1c121dc12058393bd6f89c123c63056d6f91109",
+    "ball_possession.csv": "5070184ff7e25130fc80b8c1923d37e051ff68f931db9478b5c9c3ba94a82a45",
+    "control_smoothing.json": "44b7be149f3eef6f57aa54cb0da771b5059a80b22c130418a884e811b9fdf102",
+    "frame-0000.jpg": "945a5fbe885618e972990c5d0414189fff0a49d3be1c7cadc95c357b7bb988c2",
+    "frame-0023.jpg": "88357669718f82291736f417115c05d3a6c156a44345045af0c3d2deb1aa008d",
+    "frame-0044.jpg": "588c7a7b1cbe4589f8ce5bb3d99fff72cfde2c628ea94a35865b10255e6ac7df",
+    "frame-0049.jpg": "7bf92144a8ce95e601fa6458713517bbe8a9bb71c46cc0041bbe1c9e9cc5e4fc",
+    "frame-0057.jpg": "43a2b03ead451f1e2f06b283d6ef592cc04db85ba60e9003dd18f83c00805396",
+    "frame-0058.jpg": "5395ee47eaca1dbc61ed38bd6adf159c1af6c3dc50a4f0bb6a48df6098a97409",
+    "frame-0064.jpg": "6896887316bd6ed715a0a2d7533835855ceefd9fcc955e2361d23e97d016364e",
+    "frame-0090.jpg": "2c6c4c917953984017e7b94bf949ad394787f56b99d877d9cec050062801f1a7",
+    "frame-0108.jpg": "48d93eaccc91183bbe68fe6748798901d722d00e7d51bb829ae45fc5591a037d",
+    "frame-0116.jpg": "c03a563d0ac1e04e5536e5592fa02559b77fe59f415634db6b17e34b030e7726",
+    "frame-0117.jpg": "024d6fc544ee53278e9d3f645c16d80f2db9f92e7676a555f26812c103e2c8f4",
+    "frame-0120.jpg": "628901f1481efd9a2ce134072c5080aefae9b336967a4f2803b4778a7bfbf546",
+    "frame-0148.jpg": "961c0959806b3c04f950621c0412e4af6c45d286a907ef4ed236f7fa3270e725",
+    "frame-0151.jpg": "c87ce41d5d45497829124dd2e4be8fee16175a589380df4300a277e1114743dd",
+    "frame-0157.jpg": "ee48a228a8d82b74f84a591f3fff50cff33e32b2c38b5f4d574d17d40121fb92",
+    "frame-0174.jpg": "df9e09ada7c38297a5cb8691d77c2f5fbfabea72ebf7d39c14a8d0a0bb7b3bae",
+    "frames.jsonl": "627255be6becf38081087bb859589e674fc65bd47607f94c63218d4f8c22c672"
+  }
+}

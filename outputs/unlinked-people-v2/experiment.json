@@ -1,0 +1,155 @@
+{
+  "status": "complete",
+  "automatic_only": true,
+  "inference_rerun": false,
+  "tracker_identity_role_team_changes": false,
+  "manual_labels_used": false,
+  "configuration": {
+    "detection_track_iou": 0.5,
+    "mask_iou": 0.3,
+    "duplicate_iou": 0.5,
+    "court_filter": true,
+    "court_margin_m": 3.0,
+    "minimum_body_court_overlap": 0.1,
+    "include_segmentation_detections": false,
+    "suppress_maskless_same_head_duplicates": true,
+    "duplicate_head_tolerance": 0.1
+  },
+  "configuration_sha256": "6eeb9dca5cf4d0c153b39852dc9c787339c0c3ddffe4f1821e6a1e7847cd43ef",
+  "source": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\roles-teams-final-v1",
+  "source_manifest_sha256": "85444028dece6ade3ba6c9e72f00d5cce1d53550e9925b91a4e635aa8db1773e",
+  "segmentation_cache_metadata": {
+    "status": "complete",
+    "model": "yolo26s-seg.pt",
+    "model_sha256": "3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+    "imgsz": 1280,
+    "conf": 0.1,
+    "iou": 0.7,
+    "classes": [
+      0
+    ],
+    "retina_masks": true,
+    "device": "cpu",
+    "clips": {
+      "attack_clip": {
+        "video_sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11",
+        "frames": 150,
+        "model_s": 89.7303185000028,
+        "model_fps": 1.6716757781261562,
+        "processing_s": 90.0995898000001,
+        "masks_sha256": "2efc81ecba6b55fcb32ffdbcbe226d15d5a5db0f5b541594e4773950962374e2"
+      },
+      "attack_clip2": {
+        "video_sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96",
+        "frames": 175,
+        "model_s": 144.73138429999926,
+        "model_fps": 1.2091365037817916,
+        "processing_s": 147.7632861000002,
+        "masks_sha256": "5ad69a3661b2c813c8859111095471182e323cc0a9d07fc0b834a40f35bf7946"
+      }
+    },
+    "versions": {
+      "ultralytics": "8.4.158",
+      "torch": "2.12.1",
+      "opencv-python": "4.12.0.88",
+      "numpy": "2.2.6"
+    }
+  },
+  "masks_metadata_sha256": "38a0d001c44dfddd5bd03450a0b32cdaa315bc203b91d04dfd255653fabded12",
+  "label_policy": "Unlinked = current YOLO person observation without assigned identity, role or team.",
+  "map_policy": "Unlinked observations are image measurements only; no new court positions.",
+  "court_policy": "Conservative automatic court gate for additions only; clipped/uncertain boxes remain. No role filter.",
+  "limitations": [
+    "Occluded people still require actual detector/segmenter evidence; no hidden people or masks are invented.",
+    "Geometric box matching and mask association can fail around overlapping people or duplicate boxes.",
+    "Unlinked people may include spectators/staff; no player role is assigned.",
+    "The court filter can exclude real boundary people when calibration is wrong.",
+    "No new independently validated accuracy claim. Upstream classification and geometry are development results."
+  ],
+  "clips": {
+    "attack_clip": {
+      "status": "complete",
+      "video": {
+        "width": 640,
+        "height": 360,
+        "fps": 25.0,
+        "frames": 150,
+        "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+      },
+      "source_frames_sha256": "b33333a4377346d776ba65bdf0bfb64e0030f921aaa7a7b6d07adde88ec97bb3",
+      "source_metadata_sha256": "9feaa585c9b014324b2c20afb1f98bec62e2b6622b067edfc7b5fbe7b35cfabf",
+      "masks_sha256": "2efc81ecba6b55fcb32ffdbcbe226d15d5a5db0f5b541594e4773950962374e2",
+      "counts": {
+        "original_tracks": 1358,
+        "raw_detections": 3856,
+        "represented_detections": 1358,
+        "added_unlinked": 1896,
+        "added_detector_unlinked": 1896,
+        "added_segmentation_unlinked": 0,
+        "added_unlinked_with_mask": 1555,
+        "masks_recovered_on_original": 52,
+        "fallback_boxes": 342,
+        "suppressed_duplicates": 51,
+        "rejected_outside": 551
+      },
+      "output_observations": 3254,
+      "annotated_frames_decoded": 150,
+      "packaging_processing_s": 18.78878900000018,
+      "identity_role_team_position_measurements_preserved": true,
+      "artifacts_sha256": {
+        "annotated.mp4": "317ecb48eba9399380ffeccab927169ad3bdbe0ba77af45546de70c39c3f8120",
+        "frame-0000.jpg": "c702045abce9ee97a5504d77ea632660ac0c68f875b4ba50b9c97534aa8bea47",
+        "frame-0055.jpg": "e2ac81f90b2a80830347ee25af86107df2fb93da2d20991f11de3217ee75e996",
+        "frame-0112.jpg": "e604babfa1e05ad4307cdd3c429ba3c6cf53ba495a49deec7c1070f705e0dc56",
+        "frames.jsonl": "fb056426d07967ae0305ae89e6c50259fffe768625e55f1dcda5024e7efaeb67",
+        "observations.csv": "e66a1de550c102025d7b964860f704ce893b3d7e311a901e81ee082c9503a854"
+      }
+    },
+    "attack_clip2": {
+      "status": "complete",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 25.0,
+        "frames": 175,
+        "sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96"
+      },
+      "source_frames_sha256": "42d6198c1554c66c2b4fd94531907c6b0a64d58963e996cbc4da1192158ddeb4",
+      "source_metadata_sha256": "f7aa409674a5eec1eb1f4b5f32fa8f1e0cb66b0ac4204ec61dcb92f116e82132",
+      "masks_sha256": "5ad69a3661b2c813c8859111095471182e323cc0a9d07fc0b834a40f35bf7946",
+      "counts": {
+        "original_tracks": 1894,
+        "raw_detections": 6187,
+        "represented_detections": 1894,
+        "added_unlinked": 3555,
+        "added_detector_unlinked": 3555,
+        "added_segmentation_unlinked": 0,
+        "added_unlinked_with_mask": 2754,
+        "masks_recovered_on_original": 55,
+        "fallback_boxes": 801,
+        "suppressed_duplicates": 47,
+        "rejected_outside": 691
+      },
+      "output_observations": 5449,
+      "annotated_frames_decoded": 175,
+      "packaging_processing_s": 32.99304889999985,
+      "identity_role_team_position_measurements_preserved": true,
+      "artifacts_sha256": {
+        "annotated.mp4": "06cfb746c0e9ab71427e7937386123a105aa5c967b082140e308eff0654024a6",
+        "frame-0000.jpg": "273a934f95353617dfe960a9e6be20f870c128c2eeb0c7b8694a98ec4815466f",
+        "frame-0055.jpg": "5911b65fcaf95702d17cf667514a972d122d7eb8f1e38c0d135d106b1fed3b07",
+        "frame-0112.jpg": "737c3ce9dc32f7dbd77dfa16943e34a23bf70463b0efca1e3c20e629852828e1",
+        "frames.jsonl": "ec5c3e30c01d6ffc523e97f88bdbded3571023432f26b891b30cb8d45d1a5eea",
+        "observations.csv": "7ef6c4273e49642bef3d5a3ec4bf4da303f25a42f3feb4efe3b25e7adf98730e"
+      }
+    }
+  },
+  "processing_s": 52.07267000000138,
+  "source_sha256": {
+    "court_gate.py": "ff4a310c3f4cf26259ee6ea073277d92be87780497acf6981a79da0c97da6012",
+    "role_team_cli.py": "e22188b81f4940b1d20cdd24f0a8dd4dcdfce3957f1d332c0b5524bf271603ab",
+    "silhouette_presentation.py": "49dc7c8ffd19f7fe233f76028e16162d8b48af5f9f0186101aac79038347d34a",
+    "unlinked_people.py": "3f10190dd27474f5f352744c283a4f28e5fccecdde4519f1ef8962f0f2bea9f3",
+    "unlinked_people_cli.py": "fa3008d9e7743e338ea7855ad77e6ae85760da842edc558b1cd93e25d52ef49b"
+  }
+}

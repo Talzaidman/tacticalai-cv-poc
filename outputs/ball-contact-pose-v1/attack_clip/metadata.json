@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 640,
+    "height": 360,
+    "fps": 25.0,
+    "frames": 150,
+    "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "source_people": {
+    "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\team-colors-floor-v1\\attack_clip\\frames.jsonl",
+    "sha256": "67a3d1292699ebecb1615db8a9b59eafd7287390cfced1462759811bb05d02a3",
+    "metadata_sha256": "69059bb4fe63058bfa130eb22412db6a190a4ad37fd4fd42478492890dd25781",
+    "experiment_sha256": "7c2aa04900ad9317638e702fd813f53d8ac785916c9dd4d58944c1b1a0cca18d"
+  },
+  "ball_json_sha256": "e066232b6ca39804b9e093eec9cf4f6399b9b49dbdbc74e30567c0c76bbff13a",
+  "frames": 150,
+  "roi_frames": 31,
+  "matched_people": 35,
+  "inference_s": 7.517283600000155,
+  "processing_s": 8.175330400000348,
+  "poses_sha256": "fd9daab4b5a6880df933ffa17e8e4486603db142df147cff47f1ebd7a286ba39"
+}

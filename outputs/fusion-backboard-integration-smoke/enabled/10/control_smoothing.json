@@ -1,0 +1,170 @@
+{
+  "configuration": {
+    "max_gap_s": 0.6,
+    "max_missing_player_s": 0.12,
+    "max_body_distance_heights": 0.65,
+    "max_horizontal_heights": 1.0,
+    "minimum_vertical_fraction": -0.15,
+    "maximum_vertical_fraction": 1.35,
+    "strong_rival_contact": 0.7,
+    "repeated_rival_contact": 0.35,
+    "repeated_rival_measurements": 2
+  },
+  "filled_frames": 7,
+  "decisions": [
+    {
+      "first": 49,
+      "last": 50,
+      "player_id": "10:S1-T4",
+      "accepted": false,
+      "reason": "ball_left_dribble_envelope",
+      "anchors": [
+        48,
+        51
+      ]
+    },
+    {
+      "first": 61,
+      "last": 61,
+      "player_id": "10:S1-T4",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        60,
+        62
+      ]
+    },
+    {
+      "first": 182,
+      "last": 182,
+      "player_id": "10:S1-T12",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        181,
+        183
+      ]
+    },
+    {
+      "first": 213,
+      "last": 222,
+      "player_id": "10:S1-T3",
+      "accepted": false,
+      "reason": "rival_wrist_support",
+      "anchors": [
+        212,
+        223
+      ]
+    },
+    {
+      "first": 239,
+      "last": 239,
+      "player_id": "10:S1-T3",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        238,
+        240
+      ]
+    },
+    {
+      "first": 295,
+      "last": 302,
+      "player_id": "10:S1-T3",
+      "accepted": false,
+      "reason": "rival_wrist_support",
+      "anchors": [
+        294,
+        303
+      ]
+    },
+    {
+      "first": 334,
+      "last": 334,
+      "player_id": "10:S1-T4",
+      "accepted": false,
+      "reason": "rival_wrist_support",
+      "anchors": [
+        333,
+        335
+      ]
+    },
+    {
+      "first": 353,
+      "last": 354,
+      "player_id": "10:S1-T5",
+      "accepted": false,
+      "reason": "rival_wrist_support",
+      "anchors": [
+        352,
+        355
+      ]
+    },
+    {
+      "first": 357,
+      "last": 361,
+      "player_id": "10:S1-T9",
+      "accepted": false,
+      "reason": "rival_wrist_support",
+      "anchors": [
+        356,
+        362
+      ]
+    },
+    {
+      "first": 413,
+      "last": 414,
+      "player_id": "10:S1-T3",
+      "accepted": false,
+      "reason": "rival_wrist_support",
+      "anchors": [
+        412,
+        415
+      ]
+    },
+    {
+      "first": 448,
+      "last": 449,
+      "player_id": "10:S1-T3",
+      "accepted": false,
+      "reason": "rival_wrist_support",
+      "anchors": [
+        447,
+        450
+      ]
+    },
+    {
+      "first": 490,
+      "last": 490,
+      "player_id": "10:S1-T1",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        489,
+        491
+      ]
+    },
+    {
+      "first": 492,
+      "last": 493,
+      "player_id": "10:S1-T1",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        491,
+        494
+      ]
+    },
+    {
+      "first": 495,
+      "last": 495,
+      "player_id": "10:S1-T1",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        494,
+        496
+      ]
+    }
+  ]
+}

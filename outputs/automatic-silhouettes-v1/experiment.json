@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "clips": {
+    "attack_clip": {
+      "summary": {
+        "raw_ids": 18,
+        "person_hypotheses": 16,
+        "unknown_identity_rows": 30,
+        "source_rows": 1358,
+        "rendered_frames": 150
+      }
+    },
+    "attack_clip2": {
+      "summary": {
+        "raw_ids": 18,
+        "person_hypotheses": 14,
+        "unknown_identity_rows": 0,
+        "source_rows": 1894,
+        "rendered_frames": 175
+      }
+    }
+  },
+  "automatic_flow": {
+    "roles_used": false,
+    "manual_review_labels_used": false,
+    "map_filter": "all observed persons with valid inside-court projections",
+    "position_smoothing": "all persons; identity/gap/cut boundaries; no role filtering",
+    "court_assumption": {
+      "length_m": 28.0,
+      "width_m": 15.0,
+      "key_depth_m": 5.8,
+      "key_width_m": 4.9,
+      "three_point_corner_offset_m": 0.9,
+      "assumption": "Nominal FIBA dimensions, not venue survey"
+    },
+    "offline_future_frames_used": true,
+    "identity_thresholds_developed_on_these_clips": true,
+    "independent_accuracy_metrics": null
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "opencv-python": "4.12.0.88",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "processing_s": 29.638390399999935,
+  "source_sha256": {
+    "automatic_presentation.html": "f73426925c259acbcbb87bd17f408843179b08164c1258365485c1f0c2733860",
+    "automatic_presentation.py": "3190a2433e284bcb84761d253031bee068a2bc01da9276e1651b3ec5ae6a6917",
+    "calibration.py": "17ff2c218f9406a0610dbcd9daff29dbcbada44c0cb9cd327fe7b7c3f5df12e5",
+    "court.py": "67f1d93c3c2dba6c9ea6d17c5f0d4ac68a678ea9cd21d246645017cb003ff2d7",
+    "silhouette_presentation.py": "5236467f7b123e5f657073207680718c93e8526dbb229271c84241681833b48f",
+    "temporal_projection.py": "76b1043875342aceaaf2bd5131afa6c89a7838dd55a23365beed5f7d34536120"
+  }
+}

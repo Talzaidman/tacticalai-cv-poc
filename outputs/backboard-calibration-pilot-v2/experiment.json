@@ -1,0 +1,191 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 50.0,
+    "frames": 597,
+    "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+  },
+  "source_frames_sha256": "5aff9f0a0c4e71d101fcf396ccd1d3acde2d665c92ccd868ec392fd0ada00d0b",
+  "source_root": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\beer-sheva-10-handler-passes-v2",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "offline_processing": true,
+  "exported_variant": "floor_backboard_flow",
+  "window_frames": 16,
+  "board_geometry": "nominal FIBA-style, venue dimensions unverified",
+  "board_keyframes_accepted": [
+    5,
+    10,
+    20,
+    25,
+    60,
+    65,
+    70,
+    75,
+    80,
+    95,
+    100,
+    130,
+    135,
+    140,
+    150,
+    155,
+    160,
+    165,
+    180,
+    200,
+    205,
+    210,
+    215,
+    220,
+    230,
+    260,
+    385,
+    445,
+    510,
+    530
+  ],
+  "board_decisions": {
+    "board_edges_unsupported": 19,
+    "not_camera_keyframe": 477,
+    "accepted": 30,
+    "joint_fit_failed_quality_gate": 30,
+    "board_missing_or_ambiguous": 41
+  },
+  "camera_metrics": {
+    "saved": {
+      "camera_frames": 597,
+      "temporal_floor_shift_m": {
+        "n": 596,
+        "median": 0.003154752218565684,
+        "p90": 0.15111924929517384,
+        "maximum": 1.0104074168021948
+      },
+      "checks": [
+        {
+          "frame": 298,
+          "landmark": "half_far",
+          "error_m": 0.4969264210895444
+        },
+        {
+          "frame": 92,
+          "landmark": "right_key_free_far",
+          "error_m": 0.26454420424641495
+        },
+        {
+          "frame": 92,
+          "landmark": "right_key_free_near",
+          "error_m": 0.2689402009115625
+        },
+        {
+          "frame": 495,
+          "landmark": "left_key_free_far",
+          "error_m": 0.4381953369261335
+        },
+        {
+          "frame": 495,
+          "landmark": "left_key_free_near",
+          "error_m": 0.4013167207480471
+        }
+      ],
+      "landmark_error_m": {
+        "n": 5,
+        "median": 0.4013167207480471,
+        "p90": 0.47343398742418,
+        "maximum": 0.4969264210895444
+      }
+    },
+    "floor_flow": {
+      "camera_frames": 597,
+      "temporal_floor_shift_m": {
+        "n": 596,
+        "median": 0.007522543720822415,
+        "p90": 0.019361870528945974,
+        "maximum": 0.057698001145996713
+      },
+      "checks": [
+        {
+          "frame": 298,
+          "landmark": "half_far",
+          "error_m": 0.4391587980246185
+        },
+        {
+          "frame": 92,
+          "landmark": "right_key_free_far",
+          "error_m": 0.32658389637662943
+        },
+        {
+          "frame": 92,
+          "landmark": "right_key_free_near",
+          "error_m": 0.2260851072247386
+        },
+        {
+          "frame": 495,
+          "landmark": "left_key_free_far",
+          "error_m": 0.37472929183599224
+        },
+        {
+          "frame": 495,
+          "landmark": "left_key_free_near",
+          "error_m": 0.2907243702715011
+        }
+      ],
+      "landmark_error_m": {
+        "n": 5,
+        "median": 0.32658389637662943,
+        "p90": 0.413386995549168,
+        "maximum": 0.4391587980246185
+      }
+    },
+    "floor_backboard_flow": {
+      "camera_frames": 597,
+      "temporal_floor_shift_m": {
+        "n": 596,
+        "median": 0.007645198140179854,
+        "p90": 0.019325491537901737,
+        "maximum": 0.05767807689040872
+      },
+      "checks": [
+        {
+          "frame": 298,
+          "landmark": "half_far",
+          "error_m": 0.4391587980246185
+        },
+        {
+          "frame": 92,
+          "landmark": "right_key_free_far",
+          "error_m": 0.2882877700436422
+        },
+        {
+          "frame": 92,
+          "landmark": "right_key_free_near",
+          "error_m": 0.2113184060936704
+        },
+        {
+          "frame": 495,
+          "landmark": "left_key_free_far",
+          "error_m": 0.37764832679594235
+        },
+        {
+          "frame": 495,
+          "landmark": "left_key_free_near",
+          "error_m": 0.291879106016538
+        }
+      ],
+      "landmark_error_m": {
+        "n": 5,
+        "median": 0.291879106016538,
+        "p90": 0.41455460953314804,
+        "maximum": 0.4391587980246185
+      }
+    }
+  },
+  "check_points_used_for_fit": false,
+  "accuracy_metrics": null,
+  "artifacts_sha256": {
+    "camera.jsonl": "dadf249c6bba599afe4170d8e2939fe93f35c74022bb0e218ad7a0b5d2b39ef7",
+    "frames.jsonl": "3bb041ba50f0ebf844c05645e0708eb938a3c8061858246ffeefbab2938b3fa4"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 50.0,
+    "frames": 1500,
+    "sha256": "914eb7fd601d1124bd673567440c135bd3b7859ed4a9376262f01b78d611f6d3"
+  },
+  "source": {
+    "frames": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\galil-30s-main-cache\\06-final\\galil_elion_offense_30s\\frames.jsonl",
+    "frames_sha256": "7e19e1ceac62f6a9e87fed749073fab8840fbce3d46197d752fe0413a26a31a2",
+    "metadata_sha256": "dbc5396a72fc99a423e71185284992bd94bc71300341b45841f313d2f2194377"
+  },
+  "minimap_smoothing": {
+    "method": "robust Kalman/RTS",
+    "display_only": true,
+    "raw_court_xy_preserved": true,
+    "gaps_filled": false,
+    "offline_future_frames_used": true,
+    "diagnostics": {
+      "observed_smoothed_rows": 13069,
+      "matched_observed_triples": 12514,
+      "raw_median_second_difference_m": 0.06466493798598394,
+      "smoothed_median_second_difference_m": 0.0016561679678991767,
+      "median_roughness_reduction_percent": 97.43884704836778,
+      "metric_is_smoothness_not_accuracy": true
+    }
+  },
+  "ball_minimap_projection": {
+    "enabled": false,
+    "reason": "airborne ball depth is not observable from one broadcast view"
+  },
+  "pass_visualization": {
+    "method": "offline controller-change endpoint interpolation",
+    "accepted_events": 2,
+    "true_airborne_trajectory_known": false,
+    "same_automatic_team_required": true,
+    "audit_artifact": "pass_events.json"
+  },
+  "inherited_counts": {
+    "ball_states": {
+      "none": 305,
+      "detected": 1160,
+      "predicted": 35
+    },
+    "control_states": {
+      "unknown": 1109,
+      "estimated_control": 316,
+      "estimated_control_continuity": 75
+    },
+    "unknown_reasons": {
+      "ball_unavailable": 305,
+      "no_contact_or_relative_motion": 718,
+      "pending_temporal_support": 54,
+      "ambiguous_people": 12,
+      "continuity_expired": 9,
+      "no_supported_controller": 11
+    },
+    "controller_frames": {
+      "galil_elion_offense_30s:S2-T7": 102,
+      "galil_elion_offense_30s:S2-T4": 14,
+      "galil_elion_offense_30s:S2-T22": 16,
+      "galil_elion_offense_30s:S2-T5": 16,
+      "galil_elion_offense_30s:S2-T6": 21,
+      "galil_elion_offense_30s:S2-T2": 68,
+      "galil_elion_offense_30s:S2-T40": 66,
+      "galil_elion_offense_30s:S3-T2": 22,
+      "galil_elion_offense_30s:S3-T3": 30,
+      "galil_elion_offense_30s:S3-T1": 7,
+      "galil_elion_offense_30s:S3-T4": 16,
+      "galil_elion_offense_30s:S3-T36": 5,
+      "galil_elion_offense_30s:S4-T4": 8
+    }
+  },
+  "annotated_frames_decoded": 1500,
+  "accuracy_metrics": null,
+  "artifacts_sha256": {
+    "annotated.mp4": "9a256b5ea58388fee3e98066481adf82deb59833ab9d9824eeb154d3c8dec9bf",
+    "ball_possession.csv": "a7c2d09e873aae973ba19d416db7ea3650a9f985f3078d1a283bff40ac9cafc0",
+    "frame-0000.jpg": "5c7e178f1130325cee77982dea54d0bd7d370e0b748de1bbec4263358c00157b",
+    "frame-0116.jpg": "9dd95a699599e17d804837500b16da1ceae9dd973b942dae4686bef7694ee6e3",
+    "frame-0128.jpg": "1afaf5415d6ca5a2889b39bd94db613b96858fd3aa24b0bd409e766ce2a13393",
+    "frame-0157.jpg": "261cfd06fa96aecb6d0c70fddba817561808cb89d42bf3653fa952382424145f",
+    "frame-0177.jpg": "112dbe8e6b2c55d6a4675d527c7507d581d7b3ff7eb1911a6898a337a5fb0254",
+    "frame-0184.jpg": "9c6be70f7fb680818d20e5cbc699b68062d42121b2ad4be11097af85ebc7932e",
+    "frame-0194.jpg": "d956b335ec95e70ee823ebd1d552e4f6f6916ed1f68acf28dbf02c07d5d19523",
+    "frame-0213.jpg": "e3b29726bd7c4cbf1986599ab65c95eed72b3e04d026d548f257a1b4d843b8b6",
+    "frame-0220.jpg": "fabc018df5110cfbafae99863e119c2b9f191f17d03bc69311f4041e117a1fa7",
+    "frame-0224.jpg": "1b23060cae0967b2896ee7e7c38168b56e368241c9e40c5d96056c2fc68c9e31",
+    "frame-0230.jpg": "6b57cc82f55fd34d62dcd53884324b70874ce48eaed0830e08376e6673658ca1",
+    "frame-0242.jpg": "daf2cb3bf7fc4f329596039586a35a26f1f4f58d260518c9b2e888d4e960c9ad",
+    "frame-0244.jpg": "a69ea7df7eadab05f1c4ac262115da427d3147de6ba016e92956e10c768f4b92",
+    "frame-0290.jpg": "d3bbab7103da3920d8b2e7df867e32bf20fc777fad3947379ef8fce09a2dc6e7",
+    "frame-0322.jpg": "795f69799cbcb09a160a014f2426b5d9aea7898f2eecdb46c57db3910cbc8d2e",
+    "frame-0325.jpg": "129ff2fd893b89297020a1c0da49dfb0116a502d754006b0c57430186659e1cc",
+    "frame-0434.jpg": "d67f1fdafaf2cb185f0e30c411643d864461597073ca8a0002e12f2f770fd5ad",
+    "frame-0441.jpg": "7988e34375df291d140a1fa6964a5892e3ec546a2e35c8870efdcdda652ca791",
+    "frame-0446.jpg": "3e4f76d1aea8a0cfe65af43959ce88941a45cab1b7d7e71a16f182035e010aec",
+    "frame-0471.jpg": "52f9beab7380005c5b8e12a64ffe85da2e92b223642d1176667b9221e62d36df",
+    "frame-0500.jpg": "210275034bb8a966aef6cd5be2b9b28f8a836ea5bf07904000e23cd7d1080e30",
+    "frame-0502.jpg": "52dc6744fa164c1ce1a50dc1328b8715c7165d7aca65e15f8683927a541372b2",
+    "frame-0505.jpg": "c882dd409d1e089bdf4b773939c527f9e4e35597d5734f30be7711d30167550e",
+    "frame-0517.jpg": "8908741a6da04d99cad14248a744a520957a6eee2f74945a1143a7fb3f68f879",
+    "frame-0524.jpg": "8ec2f6f952f819d2ce08fff3e8096d87b770ee036ba2be28dbd537b212615488",
+    "frame-0526.jpg": "620dddaab4b83d90f0ac9c8e9824d27bda3dc1939131a5a197f6dcac1cc99299",
+    "frame-0539.jpg": "50a948e9d485e31d00aa75e11b99b34b65aca618e90b9841a3ea3439d36334d4",
+    "frame-0609.jpg": "7f1dabd7809fb1a928d20627b3bf2a946583a5724b97c50bfa9e49d2712e7b57",
+    "frame-0619.jpg": "eca33fda07a595c2860689464c8519f432cd8bb1ea50e1e9014e1083c69ba07e",
+    "frame-0643.jpg": "bb2711aabb1283d5cae3102432ccdf0c1689baaa2c2e582bfc4377fa3019b95c",
+    "frame-0650.jpg": "7b8a27b476545875b8b9b17a3b194e295750bce1fff6bc594240bb9d973dfb78",
+    "frame-0653.jpg": "72fb14e1f2913bfd7ad0ad790e82c9107a0bf7b38b6013b20b80bbf228d6749c",
+    "frame-0667.jpg": "414fcecc6e8f732a44e7a8eab980c5c1cc5a267dd54c8ef52707012ebfad68b4",
+    "frame-0674.jpg": "fd63b4465a6d267d1407c7de668d8db7cfb393415532c4867a641985513d8459",
+    "frame-0678.jpg": "c4c28271c7b8cb0e33e5d11dbec812c4af26fd3274a52013ac53890320032cbe",
+    "frame-0682.jpg": "fcbb896058a31dd54428ef3eea00d36f93b2b094d2d38ad4b4c6d55a69e353a8",
+    "frame-0723.jpg": "eac9241ff31fe9964ed5ed0ff025311eb6b202daae4213c430c850ffb73f017a",
+    "frame-0916.jpg": "6857b1a32ea41beef2f4dc59ab830a1ad2b0eb818df517ce06b965d9a7991a3c",
+    "frame-0919.jpg": "688a45f16e7dcb4cb566a4435ae0ca3eafa87d2efef833826856fc2d3b706424",
+    "frame-1000.jpg": "62cda0c476c097ad32fc25a3a0042f129da9d1e5cae0ac071102850b00ee4780",
+    "frame-1020.jpg": "9ea61f00fb94332595b944a9dbe4ba2442d0ec6bba6a6ed9c0ce1ffa96b72f0a",
+    "frame-1023.jpg": "8621f73610bbf3c933c6b2eaa6fc34d51d2b43b5bbba47a9233d69f40f24a452",
+    "frame-1029.jpg": "b1c2c209f0c280b8cc1a6963b74457ae980abfd8994ca46fce01c900a1bfd3f3",
+    "frame-1037.jpg": "dbd9445fd39ced8a66c72995d16e8aae4a2268a08c8bcb1472e3d57453cbaf6f",
+    "frame-1070.jpg": "16f350819ccb8647e65f1dfc50b488d0f21e116031d8f11fa27b4714d8812d4b",
+    "frame-1082.jpg": "85c592198e77e0f5d0dc7d961ac311172fd21ed8fe2ea8c900bdaffc032366a2",
+    "frame-1087.jpg": "174aac84e7a0f6b341d42a6cc1d0d3aa8b5b504e1578502696f125563ceee7d8",
+    "frame-1111.jpg": "9fb062d141d67230b5a4fb30cf8a690514bffced04b393cdd7261852ee75208c",
+    "frame-1193.jpg": "265433b9f5a4553396687f0be1546651709a63d87641bd3f74f96dd67a8df1e1",
+    "frame-1197.jpg": "f2712e0962f9d630b6ddcbeed812e05691390b68f1fdc4c407be239dcb6aa70e",
+    "frame-1226.jpg": "97998713834bfc71b3962cb43a32fffda3dab8503791bfe4740b9ada4b76fbd8",
+    "frame-1240.jpg": "a2c25de6202b5bcaa4dba3af1f4574e7dee6d056795d0b8ecfdc96cbdc550d89",
+    "frame-1295.jpg": "f3e1dbd7a59ccdd2706173fc39faca206b40dc3834c10adf25c043524818db54",
+    "frame-1492.jpg": "75d7c9ec7d77b4aa4e2339e7e8244be631614f93bfc1ebedc0a975d70938402d",
+    "frame-1496.jpg": "ee1132e09bba4495f0780b4332e927738135978a9df4d6f5c5ee5e8a53074ade",
+    "frame-1498.jpg": "b87f012eda920f0ab582786bacbe4c5074637118324ee6a500790b513f3b01e0",
+    "frame-1499.jpg": "78ffb4e17776f9a6cf818da9d3501d551f26acbdc4d9e873b320c4a2a998523d",
+    "frames.jsonl": "551f12712ef91c430d54171333f6e017666d3cabc625a6674dbb082c54d4eb35",
+    "pass_events.json": "dd533507d77fcb2812194dc05c6e97291f411b0b9bcd72fb5e64c29e6b4fd791"
+  }
+}

@@ -1,0 +1,801 @@
+{
+  "status": "complete",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "neural_inference_rerun": false,
+  "offline_processing": true,
+  "device": "cpu",
+  "ball_source": "/content/drive/MyDrive/TacticalAI/outputs/unified-galil_elion_offense_30s-20261124-144401/04-sam3-ball",
+  "ball_prefix": "SAM3-Native",
+  "people_source": "/content/drive/MyDrive/TacticalAI/outputs/unified-galil_elion_offense_30s-20261124-144401/03-roles-teams",
+  "people_lineage": [
+    {
+      "path": "/content/drive/MyDrive/TacticalAI/outputs/unified-galil_elion_offense_30s-20261124-144401/03-roles-teams/experiment.json",
+      "sha256": "72805ec1bdc512535e95a6e71f7f58053c9ac77ff9b26bbc837f20c69bb25d74",
+      "tracking_profile": null,
+      "identity_stage": null,
+      "manual_labels_used": false,
+      "manual_identity_corrections": null
+    },
+    {
+      "path": "/content/drive/MyDrive/TacticalAI/outputs/unified-galil_elion_offense_30s-20261124-144401/02-segmented/experiment.json",
+      "sha256": "052a49f49c6dbc99e840b5b07bbc19a0c1ac4f0c533731b9719c892d28e07a69",
+      "tracking_profile": null,
+      "identity_stage": null,
+      "manual_labels_used": false,
+      "manual_identity_corrections": null
+    }
+  ],
+  "possession_configuration": {
+    "detection_confidence": 0.15,
+    "nms_iou": 0.4,
+    "max_ball_height_fraction": 0.08,
+    "max_gap_s": 0.12,
+    "association_radius_diagonal": 0.035,
+    "max_speed_diagonal_s": 1.5,
+    "confirmation_frames": 2,
+    "candidate_margin": 0.08,
+    "possession_confirmation_s": 0.12,
+    "possession_min_score": 0.55,
+    "possession_margin": 0.12
+  },
+  "association": "temporal",
+  "temporal_control_configuration": {
+    "support_window_s": 0.24,
+    "minimum_measurements": 3,
+    "minimum_contact_score": 0.35,
+    "ambiguity_margin": 0.12,
+    "max_contact_distance_heights": 0.45,
+    "max_relative_speed_heights_s": 8.0,
+    "continuity_s": 0.16,
+    "pose_required": true,
+    "keypoint_confidence": 0.25,
+    "wrist_distance_heights": 0.25,
+    "dribble_continuity_s": 0.28
+  },
+  "clips": {
+    "galil_elion_offense_30s": {
+      "status": "complete",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 50.0,
+        "frames": 1500,
+        "sha256": "914eb7fd601d1124bd673567440c135bd3b7859ed4a9376262f01b78d611f6d3"
+      },
+      "source": {
+        "path": "/content/drive/MyDrive/TacticalAI/outputs/unified-galil_elion_offense_30s-20261124-144401/03-roles-teams/galil_elion_offense_30s/frames.jsonl",
+        "sha256": "01df1a451f6958a9abea3c8a28f10077df954113df1a9955a367e312c15fea13",
+        "metadata_sha256": "3f6fa46a8dd0e77d05333351b3f3688b502725ac99710f9d0de6392d78025ed0",
+        "experiment_sha256": "72805ec1bdc512535e95a6e71f7f58053c9ac77ff9b26bbc837f20c69bb25d74"
+      },
+      "ball_source": {
+        "path": "/content/drive/MyDrive/TacticalAI/outputs/unified-galil_elion_offense_30s-20261124-144401/04-sam3-ball/SAM3-Native_galil_elion_offense_30s.json",
+        "sha256": "d72e40899823e3adea0598caa195f3f21c92a8b1d525d94034c137121e7abf03",
+        "video_hash_verified": false,
+        "config": {
+          "model_id": "facebook/sam3",
+          "prompt": "basketball",
+          "tracker": "sam3_native_video_track",
+          "reid": false,
+          "gmc": false,
+          "offline": true,
+          "selection_config": {
+            "minimum_coverage": 0.05,
+            "maximum_radius_diagonal": 0.04,
+            "minimum_speed_diagonal_frame": 0.0015,
+            "maximum_prediction_s": 0.2
+          },
+          "selected_native_track_id": null,
+          "native_track_diagnostics": null,
+          "chunked": true,
+          "chunk_frames": 100,
+          "chunks": 15,
+          "chunk_diagnostics": [
+            {
+              "chunk_index": 0,
+              "first_frame": 0,
+              "frames": 100,
+              "selected_native_track_id": 6,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 99,
+                  "coverage": 0.99,
+                  "median_radius_px": 459.5,
+                  "mean_speed_px_frame": 17.888449201980848,
+                  "eligible": false
+                },
+                "1": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 280.5,
+                  "mean_speed_px_frame": 67.70474062435397,
+                  "eligible": false
+                },
+                "5": {
+                  "observations": 11,
+                  "coverage": 0.11,
+                  "median_radius_px": 72.5,
+                  "mean_speed_px_frame": 3.25565342624938,
+                  "eligible": false
+                },
+                "6": {
+                  "observations": 11,
+                  "coverage": 0.11,
+                  "median_radius_px": 64.5,
+                  "mean_speed_px_frame": 14.080716928390279,
+                  "eligible": true
+                },
+                "7": {
+                  "observations": 10,
+                  "coverage": 0.1,
+                  "median_radius_px": 50.0,
+                  "mean_speed_px_frame": 8.787075169285778,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 1,
+              "first_frame": 100,
+              "frames": 100,
+              "selected_native_track_id": 1,
+              "native_track_diagnostics": {
+                "1": {
+                  "observations": 96,
+                  "coverage": 0.96,
+                  "median_radius_px": 12.5,
+                  "mean_speed_px_frame": 23.350294139099773,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 2,
+              "first_frame": 200,
+              "frames": 100,
+              "selected_native_track_id": 1,
+              "native_track_diagnostics": {
+                "1": {
+                  "observations": 90,
+                  "coverage": 0.9,
+                  "median_radius_px": 16.0,
+                  "mean_speed_px_frame": 13.850313243647236,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 3,
+              "first_frame": 300,
+              "frames": 100,
+              "selected_native_track_id": 1,
+              "native_track_diagnostics": {
+                "1": {
+                  "observations": 83,
+                  "coverage": 0.83,
+                  "median_radius_px": 17.0,
+                  "mean_speed_px_frame": 12.865105211093914,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 4,
+              "first_frame": 400,
+              "frames": 100,
+              "selected_native_track_id": 0,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 16.0,
+                  "mean_speed_px_frame": 7.504179401176607,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 5,
+              "first_frame": 500,
+              "frames": 100,
+              "selected_native_track_id": 0,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 17.5,
+                  "mean_speed_px_frame": 14.78225729482647,
+                  "eligible": true
+                },
+                "1": {
+                  "observations": 56,
+                  "coverage": 0.56,
+                  "median_radius_px": 65.75,
+                  "mean_speed_px_frame": 26.080903380603562,
+                  "eligible": true
+                },
+                "2": {
+                  "observations": 7,
+                  "coverage": 0.07,
+                  "median_radius_px": 127.0,
+                  "mean_speed_px_frame": 24.555064926414573,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 6,
+              "first_frame": 600,
+              "frames": 100,
+              "selected_native_track_id": 1,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 96,
+                  "coverage": 0.96,
+                  "median_radius_px": 109.5,
+                  "mean_speed_px_frame": 10.117646734866812,
+                  "eligible": false
+                },
+                "1": {
+                  "observations": 85,
+                  "coverage": 0.85,
+                  "median_radius_px": 15.5,
+                  "mean_speed_px_frame": 32.90103421548126,
+                  "eligible": true
+                },
+                "3": {
+                  "observations": 25,
+                  "coverage": 0.25,
+                  "median_radius_px": 74.0,
+                  "mean_speed_px_frame": 96.91847410225553,
+                  "eligible": true
+                },
+                "5": {
+                  "observations": 21,
+                  "coverage": 0.21,
+                  "median_radius_px": 30.5,
+                  "mean_speed_px_frame": 3.3645187605197497,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 7,
+              "first_frame": 700,
+              "frames": 100,
+              "selected_native_track_id": 1,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 99,
+                  "coverage": 0.99,
+                  "median_radius_px": 35.0,
+                  "mean_speed_px_frame": 27.430942489734072,
+                  "eligible": true
+                },
+                "1": {
+                  "observations": 95,
+                  "coverage": 0.95,
+                  "median_radius_px": 19.5,
+                  "mean_speed_px_frame": 50.50026715598132,
+                  "eligible": true
+                },
+                "2": {
+                  "observations": 43,
+                  "coverage": 0.43,
+                  "median_radius_px": 882.0,
+                  "mean_speed_px_frame": 21.54841721881209,
+                  "eligible": false
+                },
+                "3": {
+                  "observations": 19,
+                  "coverage": 0.19,
+                  "median_radius_px": 13.5,
+                  "mean_speed_px_frame": 5.289104849614443,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 8,
+              "first_frame": 800,
+              "frames": 100,
+              "selected_native_track_id": 6,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 73.5,
+                  "mean_speed_px_frame": 29.833949911854496,
+                  "eligible": true
+                },
+                "1": {
+                  "observations": 95,
+                  "coverage": 0.95,
+                  "median_radius_px": 14.5,
+                  "mean_speed_px_frame": 6.3018458261694725,
+                  "eligible": true
+                },
+                "2": {
+                  "observations": 75,
+                  "coverage": 0.75,
+                  "median_radius_px": 12.0,
+                  "mean_speed_px_frame": 1.3489746099822564,
+                  "eligible": false
+                },
+                "3": {
+                  "observations": 18,
+                  "coverage": 0.18,
+                  "median_radius_px": 54.25,
+                  "mean_speed_px_frame": 12.978220842796148,
+                  "eligible": true
+                },
+                "4": {
+                  "observations": 13,
+                  "coverage": 0.13,
+                  "median_radius_px": 79.0,
+                  "mean_speed_px_frame": 14.179884713310214,
+                  "eligible": true
+                },
+                "6": {
+                  "observations": 8,
+                  "coverage": 0.08,
+                  "median_radius_px": 28.75,
+                  "mean_speed_px_frame": 182.40014253734677,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 9,
+              "first_frame": 900,
+              "frames": 100,
+              "selected_native_track_id": 4,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 29,
+                  "coverage": 0.29,
+                  "median_radius_px": 95.0,
+                  "mean_speed_px_frame": 9.004935908787731,
+                  "eligible": false
+                },
+                "1": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 62.0,
+                  "mean_speed_px_frame": 0.6137671565724402,
+                  "eligible": false
+                },
+                "2": {
+                  "observations": 29,
+                  "coverage": 0.29,
+                  "median_radius_px": 79.5,
+                  "mean_speed_px_frame": 7.4388143035265015,
+                  "eligible": true
+                },
+                "3": {
+                  "observations": 29,
+                  "coverage": 0.29,
+                  "median_radius_px": 50.5,
+                  "mean_speed_px_frame": 4.8749146089240325,
+                  "eligible": true
+                },
+                "4": {
+                  "observations": 87,
+                  "coverage": 0.87,
+                  "median_radius_px": 15.5,
+                  "mean_speed_px_frame": 111.1394170228868,
+                  "eligible": true
+                },
+                "5": {
+                  "observations": 67,
+                  "coverage": 0.67,
+                  "median_radius_px": 17.0,
+                  "mean_speed_px_frame": 0.3980339489499933,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 10,
+              "first_frame": 1000,
+              "frames": 100,
+              "selected_native_track_id": 1,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 56.5,
+                  "mean_speed_px_frame": 1.4735211199573413,
+                  "eligible": false
+                },
+                "1": {
+                  "observations": 81,
+                  "coverage": 0.81,
+                  "median_radius_px": 13.0,
+                  "mean_speed_px_frame": 5.96879133048027,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 11,
+              "first_frame": 1100,
+              "frames": 100,
+              "selected_native_track_id": 1,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 67.5,
+                  "mean_speed_px_frame": 17.740042970461197,
+                  "eligible": true
+                },
+                "1": {
+                  "observations": 90,
+                  "coverage": 0.9,
+                  "median_radius_px": 15.0,
+                  "mean_speed_px_frame": 11.689439686521517,
+                  "eligible": true
+                },
+                "3": {
+                  "observations": 41,
+                  "coverage": 0.41,
+                  "median_radius_px": 98.5,
+                  "mean_speed_px_frame": 20.70617733875634,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 12,
+              "first_frame": 1200,
+              "frames": 100,
+              "selected_native_track_id": 3,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 2,
+                  "coverage": 0.02,
+                  "median_radius_px": 11.5,
+                  "mean_speed_px_frame": 5.0990195135927845,
+                  "eligible": false
+                },
+                "2": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 95.5,
+                  "mean_speed_px_frame": 30.948850515093685,
+                  "eligible": false
+                },
+                "3": {
+                  "observations": 79,
+                  "coverage": 0.79,
+                  "median_radius_px": 13.0,
+                  "mean_speed_px_frame": 6.516452354625078,
+                  "eligible": true
+                },
+                "4": {
+                  "observations": 25,
+                  "coverage": 0.25,
+                  "median_radius_px": 16.5,
+                  "mean_speed_px_frame": 1.2409264443762935,
+                  "eligible": false
+                },
+                "5": {
+                  "observations": 25,
+                  "coverage": 0.25,
+                  "median_radius_px": 11.5,
+                  "mean_speed_px_frame": 1.2268318390654362,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 13,
+              "first_frame": 1300,
+              "frames": 100,
+              "selected_native_track_id": 3,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 90,
+                  "coverage": 0.9,
+                  "median_radius_px": 16.0,
+                  "mean_speed_px_frame": 16.163125221462494,
+                  "eligible": true
+                },
+                "2": {
+                  "observations": 85,
+                  "coverage": 0.85,
+                  "median_radius_px": 99.0,
+                  "mean_speed_px_frame": 42.77406979277644,
+                  "eligible": false
+                },
+                "3": {
+                  "observations": 78,
+                  "coverage": 0.78,
+                  "median_radius_px": 15.0,
+                  "mean_speed_px_frame": 81.71996175602942,
+                  "eligible": true
+                },
+                "4": {
+                  "observations": 89,
+                  "coverage": 0.89,
+                  "median_radius_px": 15.0,
+                  "mean_speed_px_frame": 32.91530854634141,
+                  "eligible": true
+                },
+                "5": {
+                  "observations": 1,
+                  "coverage": 0.01,
+                  "median_radius_px": 21.0,
+                  "mean_speed_px_frame": 0.0,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 14,
+              "first_frame": 1400,
+              "frames": 100,
+              "selected_native_track_id": 2,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 86,
+                  "coverage": 0.86,
+                  "median_radius_px": 21.0,
+                  "mean_speed_px_frame": 0.7716133733303817,
+                  "eligible": false
+                },
+                "2": {
+                  "observations": 77,
+                  "coverage": 0.77,
+                  "median_radius_px": 14.5,
+                  "mean_speed_px_frame": 6.57569257066884,
+                  "eligible": true
+                },
+                "4": {
+                  "observations": 40,
+                  "coverage": 0.4,
+                  "median_radius_px": 81.5,
+                  "mean_speed_px_frame": 0.3001822251586294,
+                  "eligible": false
+                },
+                "5": {
+                  "observations": 31,
+                  "coverage": 0.31,
+                  "median_radius_px": 17.0,
+                  "mean_speed_px_frame": 2.693771355583412,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            }
+          ],
+          "selection": "one small moving native track selected independently per bounded chunk"
+        },
+        "historical_stats": {
+          "frames": 1500,
+          "detector_seconds": 503.80313294400185,
+          "fps_model": 2.9773534579562178,
+          "frames_with_any_detection": 1160,
+          "states": {
+            "none": 305,
+            "detected": 1160,
+            "predicted": 35
+          }
+        }
+      },
+      "original_player_observations_preserved": true,
+      "annotated_frames_decoded": 1500,
+      "counts": {
+        "ball_states": {
+          "none": 305,
+          "detected": 1160,
+          "predicted": 35
+        },
+        "control_states": {
+          "unknown": 1109,
+          "estimated_control": 316,
+          "estimated_control_continuity": 75
+        },
+        "unknown_reasons": {
+          "ball_unavailable": 305,
+          "no_contact_or_relative_motion": 718,
+          "pending_temporal_support": 54,
+          "ambiguous_people": 12,
+          "continuity_expired": 9,
+          "no_supported_controller": 11
+        },
+        "controller_frames": {
+          "galil_elion_offense_30s:S2-T7": 102,
+          "galil_elion_offense_30s:S2-T4": 14,
+          "galil_elion_offense_30s:S2-T22": 16,
+          "galil_elion_offense_30s:S2-T5": 16,
+          "galil_elion_offense_30s:S2-T6": 21,
+          "galil_elion_offense_30s:S2-T2": 68,
+          "galil_elion_offense_30s:S2-T40": 66,
+          "galil_elion_offense_30s:S3-T2": 22,
+          "galil_elion_offense_30s:S3-T3": 30,
+          "galil_elion_offense_30s:S3-T1": 7,
+          "galil_elion_offense_30s:S3-T4": 16,
+          "galil_elion_offense_30s:S3-T36": 5,
+          "galil_elion_offense_30s:S4-T4": 8
+        }
+      },
+      "processing_s": 138.69675601100062,
+      "accuracy_metrics": null,
+      "artifacts_sha256": {
+        "control_smoothing.json": "98eebc51546e9ae342064c78af660a07124adedad0602fb7ab16cc8b0ce461ed",
+        "frames.jsonl": "7e19e1ceac62f6a9e87fed749073fab8840fbce3d46197d752fe0413a26a31a2",
+        "ball_possession.csv": "11613574fe0adf1824a4916fb718a9571899cc1b101bbe69366ce0e3ce0ada74",
+        "annotated.mp4": "429cdaad956ce0957d20d70efeed53280c16d86ac70abe9590c9dbf6c4f493cb",
+        "frame-0000.jpg": "c0ce517edd59f3a2428ee44e62d4c89f95f58d860e8cf2a83a401f4dc05f9942",
+        "frame-0116.jpg": "5ece0669c40599cd29558e4cceb058a95b465808c95ccc6796ccda92ebb0bdb7",
+        "frame-0128.jpg": "6cedecb0a89613aa4621c119fe38061293d32a1b58f6b2ac3afaf34b0cf83fc5",
+        "frame-0157.jpg": "44f53820e710b92cdfb000a2ab4eb2124bcd9eb8814c1cbd35b45e5b3d12e87b",
+        "frame-0177.jpg": "ccc1fb71d3710b6cbf02ee31a32ffb8c598fcfdc4ec826606373963c73fa8336",
+        "frame-0184.jpg": "66ee77f26e18a22709f70cee5389013fa971a6d84c20cea16e5ce188144358c8",
+        "frame-0194.jpg": "7c555cd8fab3b3453ab4578b0a26516e1f2a738c1950106c41b06e7ee7bd4a56",
+        "frame-0213.jpg": "7d8939654e753bf990bcfa154efa562c09a13fd6880bd281df336f075f526ff7",
+        "frame-0220.jpg": "19ef76d759e8d410815b8cd387f6364361f216ec86a4acb45c84ae2683a77646",
+        "frame-0224.jpg": "f58873aacf13c48f21f71321701e2520a382f154848e778f073f64bd79210f34",
+        "frame-0230.jpg": "5e62b7b02de918cf6610766ca3ae81e15ea90ff3ff58333a22084a3479ec784f",
+        "frame-0242.jpg": "40003c554d26fed798c1f236168243934f2e2fd1b3a132fd3ee28f363aeb0a09",
+        "frame-0244.jpg": "23afbab8cf0ff13a30d2e3dde5e547fb419a09f203631038def0141912bac4b5",
+        "frame-0290.jpg": "09680f2a138ecb379e1f97965c156a71538172db8dc675dbacc6e62b0652267b",
+        "frame-0322.jpg": "0c854ce025aa137f53c9a8636a5b0d4d9fd6782b6d8f06ed7449e0cb7b2c7073",
+        "frame-0325.jpg": "6727b9f6641872b64c166ef72a0ef059644635604b10d141d8b260affd28d94c",
+        "frame-0434.jpg": "235683a988e557163638d967f98e7a6703661b8038f97c4463196eb792453c18",
+        "frame-0441.jpg": "8dfc66e577c7d604ec6313246adedf47414d8c2ade08b5b3249e7746c8259f91",
+        "frame-0446.jpg": "08ac7c1e5b787f52eda580a1d98f9e3296516aece7f57d9df51c399f2fab5300",
+        "frame-0471.jpg": "45fcd5f4e5828e681f74eefa51236014ecfe74886bdb5420d1c0da1c688c8830",
+        "frame-0500.jpg": "b73010cd759048800fd7a426471d79e0d1cbc8912e0ca28fd712433a76ebfd0f",
+        "frame-0502.jpg": "8e31cae81f27be169bd9c669f317f4eef4aaf9a3786ac462d97bc4b7e152b89f",
+        "frame-0505.jpg": "5d830f68c59b10fa353bf837aaf6444e1f0e454edbce2b5a116ae958443f084b",
+        "frame-0517.jpg": "fbf2c9b7cd6ea9d626ae81e33a9673f73e095efc99b50e648ea2a57625b2f323",
+        "frame-0524.jpg": "c0821131ce089f750575737671bd977c3d460e134b6f5f19790c76ab75e00272",
+        "frame-0526.jpg": "a6e7bccb4c653e7201cbd60f813d543fef3e5cd001fe3d9c65dddf0798c2e2fe",
+        "frame-0539.jpg": "0da09d9c31010836b541fe47de084496185085198cb72c3313b7cd83f4306222",
+        "frame-0609.jpg": "51847c0f433314df75ffb1f6e7bc56676f1adc88e63cff735f36b48b0528d100",
+        "frame-0619.jpg": "8f9cfb9818953fc4e81b28287f9a7d0c1a715bfa8931df613d3893856bccbacc",
+        "frame-0643.jpg": "2618c1e9eb8345dffa2f024890826114062f74969d844752a27e619f638215bc",
+        "frame-0650.jpg": "09b60f2e4a3ffffdfeabb799d1d6e4ba4d3a73fa0ff3d56fd009f5dfee7bb200",
+        "frame-0653.jpg": "511146ae3d8f5e27a0d51ac47f2ac628d75a42cc90a6f907260bf0e411bde070",
+        "frame-0667.jpg": "9b37d0d9444957925001e1e362aea5b1537aa58e3425137e10e3992d7a16629c",
+        "frame-0674.jpg": "5a9fa77df5ba34643d9299c503a1336ab2ef0db7ed3a5eb51e0ae6f2cec57885",
+        "frame-0678.jpg": "a8ab5c614a58d51cad5bbd8fb05b17e752a650345ba1e1c4085998efeb1a2a0b",
+        "frame-0682.jpg": "8c6a53b379b257a9b59f442d06612900f25edee2807787e83a6ff40a38e35d95",
+        "frame-0723.jpg": "e739affa4d05956e9333e848a669ff040a6758f8abaf769267293d096f1a3a11",
+        "frame-0916.jpg": "b5b2b26713770709a38732d527aadb677cca8d84f526738eb2bd75b5184adca3",
+        "frame-0919.jpg": "51ea5c65c98d05c2099d35f14b3f82c510e391d7599df0a288703d0c309f2a73",
+        "frame-1000.jpg": "96e4b5e60280453caa5b9170b6dee99f70ff26ac5ca563d7ed1288ddf3e8debe",
+        "frame-1020.jpg": "3112b2829650c854f886a440f75f554e9f3db4e2c68a99369a8bdbf1b549602d",
+        "frame-1023.jpg": "120550eb6916f065ea383d94167180b9317692f5292b3ca084ccf134a0ce6746",
+        "frame-1029.jpg": "d98b31cb89dd4285f6e8690e13f200df1e9e8aa0eb043258a98ab83fc878b85d",
+        "frame-1037.jpg": "192fc21c6546ed76aeb3c37be59ee1178675a867e335bc5665db9781e7da0b96",
+        "frame-1070.jpg": "806bb9e2186d110e837b7f5d6c491c7dde824a7c828f3346aeb32fa10555de71",
+        "frame-1082.jpg": "31ad0b943874d25b288bd9677ddf8bd883488072b98ab005fbc3e7d777e43f3f",
+        "frame-1087.jpg": "0daca6188e106279c017739735ce5bb2229ad9636c61884220494fb98c4e1e02",
+        "frame-1111.jpg": "b3715d6d1b0c0081b0361aba2fd02e1cc2b40e58c1e9a101f88e852138b3afca",
+        "frame-1193.jpg": "bc51c4ae0bd1778dbd40ce9551b276f3d4dea1689a7a8ecd8c6877f5f188e079",
+        "frame-1197.jpg": "c7051c402e07598a58ef95d3ae550e762e0ac21018edb00095b28fb92a5304fe",
+        "frame-1226.jpg": "1b9b082ff6083f9665d1733e7be37887306dacd1117f1e2ce7bd4b4c2fcc9518",
+        "frame-1240.jpg": "a9334702e2e2838cf3d28e7db07f932b4829efcb884a073aef45372a3e0809dd",
+        "frame-1295.jpg": "3c1299fc91638c633f9332a8a45f91abd3607fcbf84b5309ceaccf4530e017da",
+        "frame-1492.jpg": "1f013aad3deaee53f8cba7df300c2adf359c4b4c3e06e6d802d18325645b1137",
+        "frame-1496.jpg": "5995253d09965858a862cc5bbf0b3330a4b2d4b1824ccfa8f1900f638a81ea8b",
+        "frame-1498.jpg": "215e60f502836eccd65da58c5d6500b8041ca0e89d7888211e09aae03b94bc5b",
+        "frame-1499.jpg": "6649b0e9ecc1fc8949feef64725349ed8b914809038a4e8a96740dfa3062bc83"
+      }
+    }
+  },
+  "accuracy_metrics": null,
+  "pose_source": "/content/drive/MyDrive/TacticalAI/outputs/unified-galil_elion_offense_30s-20261124-144401/05-ball-poses",
+  "pose_provenance": {
+    "status": "complete",
+    "device": "0",
+    "model": {
+      "path": "/content/drive/MyDrive/TacticalAI/models/yolo26n-pose.pt",
+      "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9"
+    },
+    "imgsz": 640,
+    "threads": 4,
+    "minimum_pose_box_iou": 0.35,
+    "roi_policy": "union of automatically classified players within .65 body heights of the ball silhouette distance",
+    "keypoint_order": "COCO 17: left/right wrist indices 9/10; confidence is model visibility score",
+    "versions": {
+      "torch": "2.12.1",
+      "ultralytics": "8.4.158",
+      "numpy": "2.2.6",
+      "opencv-python": "4.12.0.88",
+      "scipy": "1.18.1"
+    },
+    "clips": {
+      "galil_elion_offense_30s": {
+        "status": "complete",
+        "video": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 50.0,
+          "frames": 1500,
+          "sha256": "914eb7fd601d1124bd673567440c135bd3b7859ed4a9376262f01b78d611f6d3"
+        },
+        "source_people": {
+          "path": "/content/drive/MyDrive/TacticalAI/outputs/unified-galil_elion_offense_30s-20261124-144401/03-roles-teams/galil_elion_offense_30s/frames.jsonl",
+          "sha256": "01df1a451f6958a9abea3c8a28f10077df954113df1a9955a367e312c15fea13",
+          "metadata_sha256": "3f6fa46a8dd0e77d05333351b3f3688b502725ac99710f9d0de6392d78025ed0",
+          "experiment_sha256": "72805ec1bdc512535e95a6e71f7f58053c9ac77ff9b26bbc837f20c69bb25d74"
+        },
+        "ball_json_sha256": "d72e40899823e3adea0598caa195f3f21c92a8b1d525d94034c137121e7abf03",
+        "ball_prefix": "SAM3-Native",
+        "frames": 1500,
+        "roi_frames": 787,
+        "matched_people": 1568,
+        "inference_s": 17.088152194979557,
+        "processing_s": 29.709333832000993,
+        "poses_sha256": "d3b918be6c255e29cc3f50762ec85bc10b56b3655478685bed5371fb55febbf3"
+      }
+    },
+    "processing_s": 29.73806035400048,
+    "source_sha256": "ba76f859c87487ea90a832812e76eeec3cce49b1f7fef69ed4af3786d3ad3b18"
+  },
+  "control_smoothing": {
+    "max_gap_s": 0.6,
+    "max_missing_player_s": 0.12,
+    "max_body_distance_heights": 0.65,
+    "max_horizontal_heights": 1.0,
+    "minimum_vertical_fraction": -0.15,
+    "maximum_vertical_fraction": 1.35,
+    "strong_rival_contact": 0.7,
+    "repeated_rival_contact": 0.35,
+    "repeated_rival_measurements": 2
+  },
+  "presentation": {
+    "style": "assigned_box_and_ball_trail",
+    "player_presentation": "silhouettes",
+    "minimap_marker": "estimated_controller_floor_position_only",
+    "ball_trail_s": 0.8,
+    "uniform_inferred_and_measured_style": true,
+    "raw_candidates_visible": false
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "opencv-python": "4.12.0.88",
+    "scipy": "1.18.1",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "limitations": [
+    "Controller is repeated body proximity, not verified hand contact or tactical possession.",
+    "Only accepted ball measurements establish/change control. Brief inferred continuity is labelled separately.",
+    "Silhouette distance, relative-motion limits and temporal windows are development heuristics, not hand-contact evidence.",
+    "Incorrect accepted ball/player detections, roles and identity links can produce wrong control.",
+    "No airborne ball homography is applied; map ring is the estimated controller floor position.",
+    "Historical Colab exports have no source-video hash; coordinate/frame alignment is checked.",
+    "Player identities, automatic classes, segmentation and calibration are inherited unchanged.",
+    "Player tracker/ReID/GMC are inherited from the automatic source; ball GMC/ReID are disabled.",
+    "These development clips and thresholds are not held-out accuracy evaluation."
+  ],
+  "processing_s": 139.4710117759987,
+  "source_sha256": {
+    "ball_fusion_cli.py": "c24e8fc91597e9eb76fc1300216a6f89d502e038c2d6b117475145b87082f9df",
+    "ball.py": "db7a9c5ee6672678eec09fde4fd66e4a66601ca246e250517d22b0089f8c9444",
+    "ball_control.py": "b99bdd43d00e51eec85ffac0a6a152ff228f9b64317da2d6c584a3e119dff6fb",
+    "control_smoothing.py": "6fc5a3f534117f2dda89156815167abdaf64818cb88c652bbd27c935310cb9f8",
+    "pose_cache_cli.py": "ba76f859c87487ea90a832812e76eeec3cce49b1f7fef69ed4af3786d3ad3b18",
+    "silhouette_presentation.py": "bd3c1aa5d476d4bbbc34964a57500cb9054f2adc950c023fd7843c5388cd4a52"
+  }
+}
