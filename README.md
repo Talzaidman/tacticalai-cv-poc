@@ -6,6 +6,28 @@ a legacy merged branch, not the current feature scope. See the
 and [Git workflow/history](docs/GIT_WORKFLOW.md). The dated results and local
 preview links below are historical and may not exist on another workstation.
 
+## Move to another workstation
+
+Install Git LFS, then run these commands from your existing clone:
+
+```powershell
+git switch main
+git pull --ff-only
+git lfs pull
+```
+
+The checkout contains the source clips under `data/`, saved run metadata and
+logs under `outputs/`, and model provenance under `models/`. The saved Colab
+run at `outputs/colab-cli/beer-sheva-3-1128/` includes the annotated replay,
+per-frame records, and event exports. Older bulk replay data and intermediate
+caches can be regenerated using the corresponding experiment records and
+commands in `docs/`.
+
+For fresh runs, install the Python dependencies using the setup below. Obtain
+the model weights separately using the recorded provenance, including the
+download URLs and SHA-256 hashes in `models/court_models.json`. Colab jobs
+also need Drive access and a Hugging Face token with SAM3 access.
+
 **Experimental ball tracking (25 October 2026):**
 Independent ball detection/tracking, conservative controller estimates and an
 orange minimap ring at the estimated controller's floor position are available.

@@ -1,0 +1,177 @@
+{
+  "split": "development",
+  "clips": [
+    {
+      "clip": "attack_clip",
+      "positive_total": 2,
+      "positive_recovered": 2,
+      "negative_total": 1,
+      "negative_merged": 0,
+      "chains_total": 4,
+      "chains_recovered": 4,
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "interpretation": "Whole-ID merge is unsafe: the original player with ID 85 differs from 106; ID 85 is separately reported to change physical person. This does not label every crop pair as different people.",
+          "early_phase_same_identity": false,
+          "agrees_with_review": true
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "early_phase_same_identity": true,
+          "agrees_with_review": true
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            100,
+            103
+          ],
+          "same_person": true,
+          "early_phase_same_identity": true,
+          "agrees_with_review": true
+        }
+      ],
+      "chains": [
+        {
+          "before": "87.0",
+          "after": "96.1",
+          "description": "Original player 87 receives the reused coach label 96",
+          "recovered": true
+        },
+        {
+          "before": "85.0",
+          "after": "102.0",
+          "description": "Original player 85 later receives label 102",
+          "recovered": true
+        },
+        {
+          "before": "89.0",
+          "after": "91.1",
+          "description": "Original player 89 later receives the reused label 91",
+          "recovered": true
+        },
+        {
+          "before": "91.0",
+          "after": "105.0",
+          "description": "Original player 91 later receives label 105",
+          "recovered": true
+        }
+      ],
+      "split_checks": [
+        {
+          "track_id": 85,
+          "separate": true
+        },
+        {
+          "track_id": 91,
+          "separate": true
+        },
+        {
+          "track_id": 96,
+          "separate": true
+        }
+      ],
+      "boundary_checks": [
+        {
+          "track_id": 96,
+          "last_old_frame": 130,
+          "first_new_frame": 131,
+          "matches": true
+        }
+      ],
+      "reported_switch_ids": [
+        96,
+        91,
+        85
+      ],
+      "unreviewed_switch_ids": [
+        89
+      ],
+      "note": "Development feedback; no frame-level or held-out identity accuracy. Negative 85/106 check refers to the original early player, since 85 is mixed."
+    },
+    {
+      "clip": "attack_clip2",
+      "positive_total": 4,
+      "positive_recovered": 4,
+      "negative_total": 1,
+      "negative_merged": 0,
+      "chains_total": 0,
+      "chains_recovered": 0,
+      "pairs": [
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "early_phase_same_identity": true,
+          "agrees_with_review": true
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "early_phase_same_identity": false,
+          "agrees_with_review": true
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "early_phase_same_identity": true,
+          "agrees_with_review": true
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "early_phase_same_identity": true,
+          "agrees_with_review": true
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "early_phase_same_identity": true,
+          "agrees_with_review": true
+        }
+      ],
+      "chains": [],
+      "split_checks": [],
+      "boundary_checks": [],
+      "reported_switch_ids": [],
+      "unreviewed_switch_ids": [],
+      "note": "Development feedback; no frame-level or held-out identity accuracy. Negative 85/106 check refers to the original early player, since 85 is mixed."
+    }
+  ],
+  "prediction_files_unchanged": true,
+  "review_files_sha256": {
+    "reid_identity_reviews.json": "9de135abe5b41c1d948823d0ea2ebcd1957ff8d5041f4529c960cdbb1723ea1c",
+    "reid_temporal_checks.json": "cfee99eb29c0440ce46250b7765b4cf560407ccc41feeb94a3403509cd765a6c",
+    "reid_identity_switch_reviews.json": "0c7e22784e8cb15ea5375bbeb062a550f91255eff5736a7203e853c14f14d031"
+  }
+}

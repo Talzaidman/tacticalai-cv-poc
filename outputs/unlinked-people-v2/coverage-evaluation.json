@@ -1,0 +1,821 @@
+{
+  "counts": {
+    "total": 101,
+    "partially_visible": 25,
+    "before": 72,
+    "before_partial": 8,
+    "after": 99,
+    "after_partial": 24
+  },
+  "frames": 8,
+  "annotations_sha256": "b03bad4e79e7f566e1e73f88f8ce5354ae7b26d2163153d4e8edc1a6707a6d50",
+  "script_sha256": "769cee9e90149f6f23c1a8b857a1b1977bf2e1992558947c9e6d905ddf039219",
+  "annotations_used_for_inference": false,
+  "note": "Inspected head-point coverage on previously used development clips. Not box AP, precision, role/team/identity accuracy or held-out validation.",
+  "frames_evidence": [
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "split": "development",
+      "before": {
+        "covered": 5,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "0:track:2"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "0:track:3"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "0:track:1"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "0:track:0"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "0:track:4"
+          }
+        ]
+      },
+      "after": {
+        "covered": 12,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "0:track:2"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "0:det:21"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "0:track:3"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "0:track:1"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "0:det:9"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "0:det:14"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "0:track:0"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "0:det:6"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "0:track:4"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "0:det:5"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "0:det:15"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "0:det:11"
+          }
+        ]
+      }
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "split": "development",
+      "before": {
+        "covered": 9,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "55:track:8"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "55:track:4"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "55:track:6"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "55:track:3"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "55:track:7"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "55:track:1"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "55:track:0"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "55:track:2"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "55:track:5"
+          }
+        ]
+      },
+      "after": {
+        "covered": 11,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "55:track:8"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "55:det:11"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "55:track:6"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "55:track:3"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "55:det:10"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "55:track:7"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "55:track:1"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "55:track:0"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "55:track:2"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "55:track:5"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "55:det:7"
+          }
+        ]
+      }
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "split": "check",
+      "before": {
+        "covered": 8,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "104:track:3"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "104:track:5"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "104:track:8"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "104:track:4"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "104:track:0"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "104:track:7"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "104:track:1"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "104:track:2"
+          }
+        ]
+      },
+      "after": {
+        "covered": 13,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "104:track:3"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "104:track:5"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "104:track:8"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "104:det:16"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "104:det:3"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "104:track:4"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "104:track:0"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "104:det:22"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "104:det:13"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "104:track:7"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "104:track:1"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "104:track:2"
+          },
+          {
+            "point_index": 12,
+            "observation_id": "104:det:9"
+          }
+        ]
+      }
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "split": "check",
+      "before": {
+        "covered": 11,
+        "matches": [
+          {
+            "point_index": 1,
+            "observation_id": "131:track:5"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "131:track:7"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "131:track:0"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "131:track:6"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "131:track:4"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "131:track:10"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "131:track:3"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "131:track:8"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "131:track:1"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "131:track:2"
+          },
+          {
+            "point_index": 12,
+            "observation_id": "131:track:9"
+          }
+        ]
+      },
+      "after": {
+        "covered": 13,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "131:det:14"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "131:track:5"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "131:track:7"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "131:track:0"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "131:track:6"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "131:track:4"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "131:track:10"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "131:track:3"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "131:det:8"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "131:track:8"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "131:track:1"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "131:track:2"
+          },
+          {
+            "point_index": 12,
+            "observation_id": "131:track:9"
+          }
+        ]
+      }
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "split": "development",
+      "before": {
+        "covered": 7,
+        "matches": [
+          {
+            "point_index": 1,
+            "observation_id": "0:track:4"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "0:track:1"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "0:track:6"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "0:track:5"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "0:track:2"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "0:track:0"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "0:track:3"
+          }
+        ]
+      },
+      "after": {
+        "covered": 13,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "0:det:9"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "0:track:4"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "0:track:1"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "0:track:6"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "0:det:29"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "0:det:28"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "0:det:17"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "0:det:32"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "0:track:5"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "0:track:2"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "0:track:0"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "0:track:3"
+          },
+          {
+            "point_index": 12,
+            "observation_id": "0:det:8"
+          }
+        ]
+      }
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "split": "development",
+      "before": {
+        "covered": 11,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "55:track:5"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "55:track:2"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "55:track:3"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "55:track:1"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "55:track:9"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "55:track:4"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "55:track:6"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "55:track:8"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "55:track:10"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "55:track:0"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "55:track:7"
+          }
+        ]
+      },
+      "after": {
+        "covered": 12,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "55:track:5"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "55:track:2"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "55:track:3"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "55:track:1"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "55:track:9"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "55:track:4"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "55:det:10"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "55:track:8"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "55:track:10"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "55:track:0"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "55:track:7"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "55:det:12"
+          }
+        ]
+      }
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "split": "check",
+      "before": {
+        "covered": 11,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "104:track:10"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "104:track:4"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "104:track:7"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "104:track:3"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "104:track:9"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "104:track:8"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "104:track:2"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "104:track:1"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "104:track:6"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "104:track:5"
+          },
+          {
+            "point_index": 12,
+            "observation_id": "104:track:0"
+          }
+        ]
+      },
+      "after": {
+        "covered": 12,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "104:track:10"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "104:track:4"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "104:track:7"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "104:track:3"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "104:track:9"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "104:track:8"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "104:track:2"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "104:track:1"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "104:det:12"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "104:track:6"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "104:track:5"
+          },
+          {
+            "point_index": 12,
+            "observation_id": "104:track:0"
+          }
+        ]
+      }
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "split": "check",
+      "before": {
+        "covered": 10,
+        "matches": [
+          {
+            "point_index": 1,
+            "observation_id": "149:track:6"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "149:track:2"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "149:track:7"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "149:track:5"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "149:track:1"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "149:track:4"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "149:track:9"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "149:track:8"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "149:track:3"
+          },
+          {
+            "point_index": 12,
+            "observation_id": "149:track:0"
+          }
+        ]
+      },
+      "after": {
+        "covered": 13,
+        "matches": [
+          {
+            "point_index": 0,
+            "observation_id": "149:det:5"
+          },
+          {
+            "point_index": 1,
+            "observation_id": "149:track:6"
+          },
+          {
+            "point_index": 2,
+            "observation_id": "149:track:2"
+          },
+          {
+            "point_index": 3,
+            "observation_id": "149:track:7"
+          },
+          {
+            "point_index": 4,
+            "observation_id": "149:track:5"
+          },
+          {
+            "point_index": 5,
+            "observation_id": "149:track:1"
+          },
+          {
+            "point_index": 6,
+            "observation_id": "149:det:11"
+          },
+          {
+            "point_index": 7,
+            "observation_id": "149:track:4"
+          },
+          {
+            "point_index": 8,
+            "observation_id": "149:track:9"
+          },
+          {
+            "point_index": 9,
+            "observation_id": "149:det:27"
+          },
+          {
+            "point_index": 10,
+            "observation_id": "149:track:8"
+          },
+          {
+            "point_index": 11,
+            "observation_id": "149:track:3"
+          },
+          {
+            "point_index": 12,
+            "observation_id": "149:track:0"
+          }
+        ]
+      }
+    }
+  ]
+}

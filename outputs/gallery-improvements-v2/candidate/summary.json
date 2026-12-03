@@ -1,0 +1,86 @@
+{
+  "clips": [
+    {
+      "clip": "attack_clip",
+      "before": 18,
+      "after": 16,
+      "merges": [
+        {
+          "before": 88,
+          "after": 101,
+          "gap_frames": 40,
+          "score": 0.989060640335083,
+          "accepted": true,
+          "outgoing_margin": 0.012878119945526123,
+          "incoming_margin": 0.005183100700378418,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": 100,
+          "after": 103,
+          "gap_frames": 32,
+          "score": 0.9827978610992432,
+          "accepted": true,
+          "outgoing_margin": 0.012158513069152832,
+          "incoming_margin": 0.004232287406921387,
+          "reason": "gallery_temporal_hypothesis"
+        }
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "before": 18,
+      "after": 14,
+      "merges": [
+        {
+          "before": 214,
+          "after": 229,
+          "gap_frames": 23,
+          "score": 0.9881874918937683,
+          "accepted": true,
+          "outgoing_margin": 0.03208392858505249,
+          "incoming_margin": 0.010002374649047852,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": 218,
+          "after": 225,
+          "gap_frames": 15,
+          "score": 0.9869070649147034,
+          "accepted": true,
+          "outgoing_margin": 0.00872194766998291,
+          "incoming_margin": null,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": 219,
+          "after": 228,
+          "gap_frames": 88,
+          "score": 0.9830501079559326,
+          "accepted": true,
+          "outgoing_margin": 0.027916669845581055,
+          "incoming_margin": 0.0015267133712768555,
+          "reason": "gallery_temporal_hypothesis"
+        },
+        {
+          "before": 222,
+          "after": 227,
+          "gap_frames": 31,
+          "score": 0.9828053712844849,
+          "accepted": true,
+          "outgoing_margin": 0.02188253402709961,
+          "incoming_margin": 0.024885475635528564,
+          "reason": "gallery_temporal_hypothesis"
+        }
+      ]
+    }
+  ],
+  "accuracy_metrics": null,
+  "threshold": 0.98,
+  "margin": 0.001,
+  "method": "CLIP-ReIdent galleries; one_to_one cosine; linear assignment",
+  "min_spacing": 5,
+  "max_overlap": 1.0,
+  "note": "Original IDs preserved unless merged. Cached embeddings; no new model inference. Whole-track lifetime overlap forbids merging. No ID-steal repair.",
+  "seconds": 8.732022600000164
+}

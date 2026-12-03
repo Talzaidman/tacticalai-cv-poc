@@ -1,0 +1,8 @@
+frame_idx,timestamp_s,track_id,role,foot_x_px,foot_y_px,court_x_m,court_y_m,court_region,position_source,calibration_method,foot_contact_visibility
+0,0.0,209,unknown,883.755615234375,997.3046264648438,6.570645786668609,14.668451118998476,inside,floor_projection_approximation,manual_keyframe,unknown
+0,0.0,210,unknown,631.2333984375,741.0076904296875,2.5252777068941046,8.377827912763875,inside,floor_projection_approximation,manual_keyframe,unknown
+0,0.0,211,unknown,1781.4591064453125,743.5578002929688,13.57815364494575,5.76250996424807,inside,floor_projection_approximation,manual_keyframe,unknown
+0,0.0,212,unknown,1535.332275390625,606.860595703125,10.194471171319764,0.8000089416377453,inside,floor_projection_approximation,manual_keyframe,unknown
+0,0.0,213,unknown,559.5383148193359,652.97509765625,0.9449008009469508,5.6870684244093725,inside,floor_projection_approximation,manual_keyframe,unknown
+0,0.0,214,unknown,1357.970458984375,678.2498779296875,8.671785765684291,4.447172708896858,inside,floor_projection_approximation,manual_keyframe,unknown
+0,0.0,215,unknown,798.7122802734375,744.677978515625,3.9512515670572173,8.15108452582516,inside,floor_projection_approximation,manual_keyframe,unknown

@@ -1,0 +1,65 @@
+{
+  "run": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 50.0,
+    "frames": 597,
+    "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+  },
+  "counts": {
+    "ball_states": {
+      "detected": 423,
+      "predicted": 56,
+      "none": 118
+    },
+    "pass_events": 8,
+    "control_states": {
+      "unknown": 361,
+      "estimated_control": 154,
+      "estimated_control_continuity": 82
+    },
+    "unknown_reasons": {
+      "pending_temporal_support": 31,
+      "no_contact_or_relative_motion": 188,
+      "ball_unavailable": 118,
+      "ambiguous_people": 1,
+      "continuity_expired": 7,
+      "no_supported_controller": 14,
+      "ambiguous_continuity": 2
+    },
+    "controller_frames": {
+      "10:S1-T4": 79,
+      "10:S1-T1": 36,
+      "10:S1-T12": 4,
+      "10:S1-T26": 1,
+      "10:S1-T3": 87,
+      "10:S1-T5": 5,
+      "10:S1-T9": 24
+    },
+    "shot_contact_candidates": 4,
+    "attributed_shots": 0,
+    "hardware_sampled_frames": 341,
+    "hardware_frames_by_kind": {
+      "hoop": 267,
+      "backboard": 221
+    }
+  },
+  "processing_s": 47.181110578000016,
+  "limitations": [
+    "Controller is repeated body proximity, not verified hand contact or tactical possession.",
+    "Only accepted ball measurements establish/change control. Brief inferred continuity is labelled separately.",
+    "Silhouette distance, relative-motion limits and temporal windows are development heuristics, not hand-contact evidence.",
+    "Incorrect accepted ball/player detections, roles and identity links can produce wrong control.",
+    "Pass paths interpolate estimated controller endpoints. Airborne ball court coordinates remain unknown.",
+    "Historical Colab exports have no source-video hash; coordinate/frame alignment is checked.",
+    "Player identities, automatic classes, segmentation and calibration are inherited unchanged.",
+    "Player tracker/ReID/GMC are inherited from the automatic source; ball GMC/ReID are disabled.",
+    "These development clips and thresholds are not held-out accuracy evaluation.",
+    "SAM 3 hardware IDs link nearby same-prompt boxes. IDs can fragment or switch, and extra candidates can persist.",
+    "Adaptive hardware detection can miss shots when the cached ball or coarse basket detections miss the approach.",
+    "Shot candidates use measured image-space box approaches. Overlap can occur without physical contact. Basket outcome remains unknown.",
+    "A recent measured holder is an inferred shooter. Missed players or wrist evidence can still cause wrong attribution.",
+    "Shot lines interpolate from a player floor position to the nominal basket center. Basket side is assigned using approximate camera matching."
+  ]
+}

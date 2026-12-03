@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "primary_detector_rerun": false,
+  "reid_rerun": true,
+  "reid_model": "yolo26n-cls.pt",
+  "reid_model_sha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+  "detector_comparison": "identical saved detections for every tracker variant",
+  "recovered_pre_nms_boxes_used": false,
+  "replay_limit": "Saved post-NMS detections do not include TrackTrack loose-NMS recovery extras. Control is a local replay, not an exact reproduction of the original GPU run.",
+  "court_margin_m": 3.0,
+  "court_minimum_box_overlap": 0.1,
+  "versions": {
+    "ultralytics": "8.4.158",
+    "torch": "2.12.1",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6"
+  },
+  "clips": {
+    "attack_clip": {
+      "control": {
+        "detections": 3856,
+        "accepted_detections": 3856,
+        "confirmed_tracks": 1358,
+        "unassigned_detections": 2498,
+        "rejected_outside": 0,
+        "frames": 150
+      },
+      "lower_gates": {
+        "detections": 3856,
+        "accepted_detections": 3856,
+        "confirmed_tracks": 2618,
+        "unassigned_detections": 1238,
+        "rejected_outside": 0,
+        "frames": 150
+      },
+      "court": {
+        "detections": 3856,
+        "accepted_detections": 3305,
+        "confirmed_tracks": 2529,
+        "unassigned_detections": 776,
+        "rejected_outside": 551,
+        "frames": 150
+      },
+      "court_confirm1": {
+        "detections": 3856,
+        "accepted_detections": 3305,
+        "confirmed_tracks": 2644,
+        "unassigned_detections": 661,
+        "rejected_outside": 551,
+        "frames": 150
+      },
+      "court_overlap": {
+        "detections": 3856,
+        "accepted_detections": 3305,
+        "confirmed_tracks": 2658,
+        "unassigned_detections": 647,
+        "rejected_outside": 551,
+        "frames": 150
+      }
+    },
+    "attack_clip2": {
+      "control": {
+        "detections": 6187,
+        "accepted_detections": 6187,
+        "confirmed_tracks": 1894,
+        "unassigned_detections": 4293,
+        "rejected_outside": 0,
+        "frames": 175
+      },
+      "lower_gates": {
+        "detections": 6187,
+        "accepted_detections": 6187,
+        "confirmed_tracks": 3151,
+        "unassigned_detections": 3036,
+        "rejected_outside": 0,
+        "frames": 175
+      },
+      "court": {
+        "detections": 6187,
+        "accepted_detections": 5496,
+        "confirmed_tracks": 2987,
+        "unassigned_detections": 2509,
+        "rejected_outside": 691,
+        "frames": 175
+      },
+      "court_confirm1": {
+        "detections": 6187,
+        "accepted_detections": 5496,
+        "confirmed_tracks": 3548,
+        "unassigned_detections": 1948,
+        "rejected_outside": 691,
+        "frames": 175
+      },
+      "court_overlap": {
+        "detections": 6187,
+        "accepted_detections": 5496,
+        "confirmed_tracks": 3577,
+        "unassigned_detections": 1919,
+        "rejected_outside": 691,
+        "frames": 175
+      }
+    }
+  },
+  "seconds": 87.01430530000016
+}

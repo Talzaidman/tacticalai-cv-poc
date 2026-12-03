@@ -1,0 +1,2856 @@
+{
+  "roles": {
+    "209.0": {
+      "role": "referee",
+      "role_reason": "automatic_clip_temporal_vote",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.2775702625513077,
+        "referee": 0.29429279267787933,
+        "other_person": 0.26338352262973785
+      },
+      "role_margin": 0.016722530126571655,
+      "role_agreement": 0.875,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        30.76171875,
+        42.59375,
+        36.8046875
+      ]
+    },
+    "210.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.3096619099378586,
+        "referee": 0.3055579960346222,
+        "other_person": 0.2839232087135315
+      },
+      "role_margin": 0.004103913903236389,
+      "role_agreement": 0.5,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        62.66632080078125,
+        -6.9375,
+        50.23046875
+      ]
+    },
+    "211.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.27650630474090576,
+        "referee": 0.27177703380584717,
+        "other_person": 0.2539896070957184
+      },
+      "role_margin": 0.004729270935058594,
+      "role_agreement": 0.75,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        30.615234375,
+        5.7734375,
+        -7.265625
+      ]
+    },
+    "212.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.2575151175260544,
+        "referee": 0.2681642323732376,
+        "other_person": 0.2493223324418068
+      },
+      "role_margin": 0.010649114847183228,
+      "role_agreement": 0.875,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 7,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        30.4534912109375,
+        15.9921875,
+        -2.5859375
+      ]
+    },
+    "213.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.2931847423315048,
+        "referee": 0.28995874524116516,
+        "other_person": 0.2609436959028244
+      },
+      "role_margin": 0.0032259970903396606,
+      "role_agreement": 0.5,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        37.46337890625,
+        8.0,
+        -3.0
+      ]
+    },
+    "214.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.29253309965133667,
+        "referee": 0.2934606522321701,
+        "other_person": 0.2724422216415405
+      },
+      "role_margin": 0.0009275525808334351,
+      "role_agreement": 0.625,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        67.45147705078125,
+        -12.09375,
+        60.57421875
+      ]
+    },
+    "215.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.31145697832107544,
+        "referee": 0.3145456314086914,
+        "other_person": 0.28307947516441345
+      },
+      "role_margin": 0.003088653087615967,
+      "role_agreement": 0.625,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        31.353759765625,
+        5.046875,
+        -3.5546875
+      ]
+    },
+    "216.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.3004298806190491,
+        "referee": 0.29979054629802704,
+        "other_person": 0.26554039120674133
+      },
+      "role_margin": 0.0006393343210220337,
+      "role_agreement": 0.625,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        43.59893798828125,
+        7.47265625,
+        -4.015625
+      ]
+    },
+    "218.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.3095158487558365,
+        "referee": 0.3051000386476517,
+        "other_person": 0.28042712807655334
+      },
+      "role_margin": 0.0044158101081848145,
+      "role_agreement": 0.875,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        67.083740234375,
+        -1.8671875,
+        44.1171875
+      ]
+    },
+    "219.0": {
+      "role": "referee",
+      "role_reason": "automatic_clip_temporal_vote",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.25283123552799225,
+        "referee": 0.26601292192935944,
+        "other_person": 0.24894297868013382
+      },
+      "role_margin": 0.013181686401367188,
+      "role_agreement": 1.0,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        31.8359375,
+        16.5390625,
+        0.25390625
+      ]
+    },
+    "221.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.2926182150840759,
+        "referee": 0.29680052399635315,
+        "other_person": 0.2626657038927078
+      },
+      "role_margin": 0.004182308912277222,
+      "role_agreement": 0.5,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 7,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        55.047607421875,
+        -5.59375,
+        38.796875
+      ]
+    },
+    "222.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.28755761682987213,
+        "referee": 0.28449033200740814,
+        "other_person": 0.2615383267402649
+      },
+      "role_margin": 0.0030672848224639893,
+      "role_agreement": 0.5,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 7,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        34.0423583984375,
+        6.0078125,
+        -5.9453125
+      ]
+    },
+    "224.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.2997574508190155,
+        "referee": 0.3079967051744461,
+        "other_person": 0.2743934094905853
+      },
+      "role_margin": 0.008239254355430603,
+      "role_agreement": 0.625,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        77.923583984375,
+        -8.140625,
+        60.75390625
+      ]
+    },
+    "226.0": {
+      "role": null,
+      "role_reason": "ambiguous_role",
+      "role_samples": 8,
+      "role_scores": {
+        "player": 0.26715466380119324,
+        "referee": 0.26785653829574585,
+        "other_person": 0.256434366106987
+      },
+      "role_margin": 0.0007018744945526123,
+      "role_agreement": 0.5,
+      "team_id": null,
+      "team_reason": "role_not_player",
+      "team_samples": 8,
+      "team_distances_lab": null,
+      "team_margin_lab": null,
+      "team_agreement": null,
+      "torso_lab": [
+        38.72222900390625,
+        37.28125,
+        20.4453125
+      ]
+    }
+  },
+  "samples": {
+    "209.0": [
+      {
+        "frame_idx": 0,
+        "track_id": 209,
+        "bbox_xyxy": [
+          807.509033203125,
+          777.8908081054688,
+          960.002197265625,
+          997.3046264648438
+        ],
+        "crop": "samples/209.0-0000.jpg",
+        "crop_sha256": "8ad7b4bae97f674492021b2d920a2d996e7671da9a5f0f08c2a78a157daa3014",
+        "torso_lab": [
+          42.828369140625,
+          54.46875,
+          48.484375
+        ],
+        "role_scores": {
+          "player": 0.24334046244621277,
+          "referee": 0.3151788115501404,
+          "other_person": 0.2604866325855255
+        }
+      },
+      {
+        "frame_idx": 25,
+        "track_id": 209,
+        "bbox_xyxy": [
+          929.6982421875,
+          737.7074584960938,
+          1019.4520263671875,
+          935.1763305664062
+        ],
+        "crop": "samples/209.0-0025.jpg",
+        "crop_sha256": "23467c74f2248e1e79fd9389e6b2850aa8f65364875f38e04c3f5ab48f423106",
+        "torso_lab": [
+          40.7806396484375,
+          29.3671875,
+          17.078125
+        ],
+        "role_scores": {
+          "player": 0.28139978647232056,
+          "referee": 0.28170132637023926,
+          "other_person": 0.26394417881965637
+        }
+      },
+      {
+        "frame_idx": 50,
+        "track_id": 209,
+        "bbox_xyxy": [
+          986.03759765625,
+          713.706298828125,
+          1083.7193603515625,
+          931.8851928710938
+        ],
+        "crop": "samples/209.0-0050.jpg",
+        "crop_sha256": "8e99b212de68f7def9753febe8bc1f21add3c564c115443bca75bd4de27e9ca3",
+        "torso_lab": [
+          31.89697265625,
+          43.03125,
+          36.109375
+        ],
+        "role_scores": {
+          "player": 0.27382776141166687,
+          "referee": 0.294449120759964,
+          "other_person": 0.2573762834072113
+        }
+      },
+      {
+        "frame_idx": 75,
+        "track_id": 209,
+        "bbox_xyxy": [
+          928.6695556640625,
+          689.1441650390625,
+          1035.617919921875,
+          900.9263916015625
+        ],
+        "crop": "samples/209.0-0075.jpg",
+        "crop_sha256": "3e04090aec4cbc5d0ae2fb1e20e6005138773b46625c199e0ba56e7c576b2bc1",
+        "torso_lab": [
+          30.926513671875,
+          28.421875,
+          21.234375
+        ],
+        "role_scores": {
+          "player": 0.2599378228187561,
+          "referee": 0.2870464622974396,
+          "other_person": 0.2488720864057541
+        }
+      },
+      {
+        "frame_idx": 95,
+        "track_id": 209,
+        "bbox_xyxy": [
+          970.7451171875,
+          704.196044921875,
+          1065.2672119140625,
+          885.1552734375
+        ],
+        "crop": "samples/209.0-0095.jpg",
+        "crop_sha256": "2a2881a8fc7df1c57274cfe033e6a8a1d51d79c7895e0ca0ce68dd672d2a7f06",
+        "torso_lab": [
+          30.596923828125,
+          21.96875,
+          14.796875
+        ],
+        "role_scores": {
+          "player": 0.29054585099220276,
+          "referee": 0.2941364645957947,
+          "other_person": 0.274760365486145
+        }
+      },
+      {
+        "frame_idx": 120,
+        "track_id": 209,
+        "bbox_xyxy": [
+          889.2346801757812,
+          735.3057250976562,
+          1000.6123657226562,
+          946.0879516601562
+        ],
+        "crop": "samples/209.0-0120.jpg",
+        "crop_sha256": "dc755b8925f3158be4d999b9d032a700390a90369571798bc11e7e741c22ca6c",
+        "torso_lab": [
+          28.070068359375,
+          42.15625,
+          37.5
+        ],
+        "role_scores": {
+          "player": 0.30218052864074707,
+          "referee": 0.30175530910491943,
+          "other_person": 0.28341996669769287
+        }
+      },
+      {
+        "frame_idx": 145,
+        "track_id": 209,
+        "bbox_xyxy": [
+          825.6281127929688,
+          777.0620727539062,
+          933.8466186523438,
+          1014.6771850585938
+        ],
+        "crop": "samples/209.0-0145.jpg",
+        "crop_sha256": "c798a419991773b56b0ee13592493cbc9db110ee5a5197432d595283672cb9bc",
+        "torso_lab": [
+          28.094482421875,
+          43.140625,
+          38.28125
+        ],
+        "role_scores": {
+          "player": 0.28063639998435974,
+          "referee": 0.29967573285102844,
+          "other_person": 0.26990270614624023
+        }
+      },
+      {
+        "frame_idx": 170,
+        "track_id": 209,
+        "bbox_xyxy": [
+          889.0316772460938,
+          792.4412231445312,
+          993.1929321289062,
+          1055.6470947265625
+        ],
+        "crop": "samples/209.0-0170.jpg",
+        "crop_sha256": "d84e0455febc7776b6257b16bdaa5ab08b087d2191b5d6906ddcd0a3036d9b8d",
+        "torso_lab": [
+          28.265380859375,
+          43.9375,
+          39.296875
+        ],
+        "role_scores": {
+          "player": 0.2745041251182556,
+          "referee": 0.2938099503517151,
+          "other_person": 0.26282286643981934
+        }
+      }
+    ],
+    "210.0": [
+      {
+        "frame_idx": 0,
+        "track_id": 210,
+        "bbox_xyxy": [
+          582.0818481445312,
+          563.5562744140625,
+          680.3849487304688,
+          741.0076904296875
+        ],
+        "crop": "samples/210.0-0000.jpg",
+        "crop_sha256": "7f6300fe9055c97959f79539a1a19c459c85c1ef2c31ee66a1401afab553b783",
+        "torso_lab": [
+          61.60888671875,
+          -6.265625,
+          56.921875
+        ],
+        "role_scores": {
+          "player": 0.32827097177505493,
+          "referee": 0.31484657526016235,
+          "other_person": 0.2825646996498108
+        }
+      },
+      {
+        "frame_idx": 25,
+        "track_id": 210,
+        "bbox_xyxy": [
+          531.9678955078125,
+          548.1099243164062,
+          617.36572265625,
+          728.0879516601562
+        ],
+        "crop": "samples/210.0-0025.jpg",
+        "crop_sha256": "9d5549c9201803720aa45a8e2bd7a1df754de93489735093575f75bf990ed461",
+        "torso_lab": [
+          48.687744140625,
+          -1.53125,
+          38.546875
+        ],
+        "role_scores": {
+          "player": 0.30771759152412415,
+          "referee": 0.2965855002403259,
+          "other_person": 0.2852817177772522
+        }
+      },
+      {
+        "frame_idx": 46,
+        "track_id": 210,
+        "bbox_xyxy": [
+          524.896484375,
+          529.38232421875,
+          650.1087646484375,
+          704.55615234375
+        ],
+        "crop": "samples/210.0-0046.jpg",
+        "crop_sha256": "55ad707aef188955fb41a1aa332f80b77bc514f7b1a11c4b6936170c0fe70a4e",
+        "torso_lab": [
+          69.091796875,
+          -9.5703125,
+          47.5703125
+        ],
+        "role_scores": {
+          "player": 0.311606228351593,
+          "referee": 0.3154497444629669,
+          "other_person": 0.28796863555908203
+        }
+      },
+      {
+        "frame_idx": 71,
+        "track_id": 210,
+        "bbox_xyxy": [
+          621.6901245117188,
+          511.4920349121094,
+          679.958984375,
+          708.3021850585938
+        ],
+        "crop": "samples/210.0-0071.jpg",
+        "crop_sha256": "d28a133c25a9c79b6f91d7af0e817f82b83658c593dcf82d12a3131e19c01b93",
+        "torso_lab": [
+          49.45068359375,
+          -0.140625,
+          41.46875
+        ],
+        "role_scores": {
+          "player": 0.27036434412002563,
+          "referee": 0.2549062967300415,
+          "other_person": 0.2688136398792267
+        }
+      },
+      {
+        "frame_idx": 96,
+        "track_id": 210,
+        "bbox_xyxy": [
+          716.3986206054688,
+          523.061279296875,
+          792.7806396484375,
+          709.7743530273438
+        ],
+        "crop": "samples/210.0-0096.jpg",
+        "crop_sha256": "e037bdcafca9110b30961d102d1cfa5d3acf0c5a82375ded1e5024a26ed9f93e",
+        "torso_lab": [
+          63.7237548828125,
+          -7.609375,
+          52.890625
+        ],
+        "role_scores": {
+          "player": 0.27052372694015503,
+          "referee": 0.24858742952346802,
+          "other_person": 0.2502366900444031
+        }
+      },
+      {
+        "frame_idx": 121,
+        "track_id": 210,
+        "bbox_xyxy": [
+          906.94287109375,
+          560.7335205078125,
+          996.2059326171875,
+          754.9181518554688
+        ],
+        "crop": "samples/210.0-0121.jpg",
+        "crop_sha256": "56b1af40312ad23009c13abe21ff652331dff72f72ffb7e81af742316421ccc2",
+        "torso_lab": [
+          59.72900390625,
+          -4.203125,
+          43.375
+        ],
+        "role_scores": {
+          "player": 0.2565147876739502,
+          "referee": 0.2591417729854584,
+          "other_person": 0.2578493356704712
+        }
+      },
+      {
+        "frame_idx": 148,
+        "track_id": 210,
+        "bbox_xyxy": [
+          1143.60595703125,
+          597.3876953125,
+          1257.2261962890625,
+          814.2530517578125
+        ],
+        "crop": "samples/210.0-0148.jpg",
+        "crop_sha256": "2b4d44fcf6c86701b999266c8e22c886dcac4ede9480b1c48687286503568bd0",
+        "torso_lab": [
+          74.249267578125,
+          -12.3125,
+          68.21875
+        ],
+        "role_scores": {
+          "player": 0.33048680424690247,
+          "referee": 0.3308248817920685,
+          "other_person": 0.3009035587310791
+        }
+      },
+      {
+        "frame_idx": 173,
+        "track_id": 210,
+        "bbox_xyxy": [
+          1169.072509765625,
+          650.300537109375,
+          1287.2105712890625,
+          901.8927612304688
+        ],
+        "crop": "samples/210.0-0173.jpg",
+        "crop_sha256": "f14c255c35a48b42df555ded6ad09f00cac7e3ce16d4838195daad91336f78f9",
+        "torso_lab": [
+          82.60498046875,
+          -17.0078125,
+          79.515625
+        ],
+        "role_scores": {
+          "player": 0.31409043073654175,
+          "referee": 0.31453049182891846,
+          "other_person": 0.2871564030647278
+        }
+      }
+    ],
+    "211.0": [
+      {
+        "frame_idx": 0,
+        "track_id": 211,
+        "bbox_xyxy": [
+          1729.03271484375,
+          507.03643798828125,
+          1833.885498046875,
+          743.5578002929688
+        ],
+        "crop": "samples/211.0-0000.jpg",
+        "crop_sha256": "51b328be9dc85f7de59cb749d65acc28aee11044179649b6efb7d4590813837c",
+        "torso_lab": [
+          20.233154296875,
+          5.984375,
+          -10.96875
+        ],
+        "role_scores": {
+          "player": 0.26952648162841797,
+          "referee": 0.2683255076408386,
+          "other_person": 0.254233717918396
+        }
+      },
+      {
+        "frame_idx": 25,
+        "track_id": 211,
+        "bbox_xyxy": [
+          1526.8538818359375,
+          457.50701904296875,
+          1614.05517578125,
+          671.8540649414062
+        ],
+        "crop": "samples/211.0-0025.jpg",
+        "crop_sha256": "b7ee077d91d3c61e236d9f13195af44278af736f36e5f33ed78794888b32465f",
+        "torso_lab": [
+          20.880126953125,
+          6.6875,
+          -12.921875
+        ],
+        "role_scores": {
+          "player": 0.23238316178321838,
+          "referee": 0.23813006281852722,
+          "other_person": 0.24965783953666687
+        }
+      },
+      {
+        "frame_idx": 50,
+        "track_id": 211,
+        "bbox_xyxy": [
+          1264.4959716796875,
+          449.2731018066406,
+          1388.76611328125,
+          636.43408203125
+        ],
+        "crop": "samples/211.0-0050.jpg",
+        "crop_sha256": "ed4be19733a52f9504dbff4426a3224d83d997e745fc3f6f269c3a9266652bf2",
+        "torso_lab": [
+          29.986572265625,
+          7.296875,
+          -11.25
+        ],
+        "role_scores": {
+          "player": 0.2702561020851135,
+          "referee": 0.25475841760635376,
+          "other_person": 0.24335795640945435
+        }
+      },
+      {
+        "frame_idx": 75,
+        "track_id": 211,
+        "bbox_xyxy": [
+          1027.909912109375,
+          431.580322265625,
+          1144.1343994140625,
+          642.0371704101562
+        ],
+        "crop": "samples/211.0-0075.jpg",
+        "crop_sha256": "980f19ea3cb718c8d4b93e0979711a3071211e9be3a160e30f620c83f8314af7",
+        "torso_lab": [
+          39.202880859375,
+          6.078125,
+          -7.671875
+        ],
+        "role_scores": {
+          "player": 0.282756507396698,
+          "referee": 0.2752285599708557,
+          "other_person": 0.25374549627304077
+        }
+      },
+      {
+        "frame_idx": 95,
+        "track_id": 211,
+        "bbox_xyxy": [
+          993.3245849609375,
+          452.23828125,
+          1120.36181640625,
+          656.0494384765625
+        ],
+        "crop": "samples/211.0-0095.jpg",
+        "crop_sha256": "c4ec99522ae4f142154d5daccd314c6ef21d519a7c326da4015e52035228f706",
+        "torso_lab": [
+          42.83447265625,
+          5.421875,
+          -4.71875
+        ],
+        "role_scores": {
+          "player": 0.2938021123409271,
+          "referee": 0.2977061867713928,
+          "other_person": 0.2680017352104187
+        }
+      },
+      {
+        "frame_idx": 120,
+        "track_id": 211,
+        "bbox_xyxy": [
+          1019.00244140625,
+          483.6360778808594,
+          1135.7410888671875,
+          662.9929809570312
+        ],
+        "crop": "samples/211.0-0120.jpg",
+        "crop_sha256": "e1d2c21ec6569f5669190c77d09cdbc3cebc373f6398ced3e6aaacdad7c1894f",
+        "torso_lab": [
+          42.095947265625,
+          5.421875,
+          -6.859375
+        ],
+        "role_scores": {
+          "player": 0.3166985809803009,
+          "referee": 0.3027135133743286,
+          "other_person": 0.27958279848098755
+        }
+      },
+      {
+        "frame_idx": 149,
+        "track_id": 211,
+        "bbox_xyxy": [
+          1111.5543212890625,
+          565.4716186523438,
+          1193.848876953125,
+          790.7490234375
+        ],
+        "crop": "samples/211.0-0149.jpg",
+        "crop_sha256": "ed0b9cd925311c941deb4ac40913118ea2815fef734979b1f277a1f0cfcd3cce",
+        "torso_lab": [
+          31.243896484375,
+          5.5625,
+          0.0
+        ],
+        "role_scores": {
+          "player": 0.256020724773407,
+          "referee": 0.22937962412834167,
+          "other_person": 0.24144449830055237
+        }
+      },
+      {
+        "frame_idx": 174,
+        "track_id": 211,
+        "bbox_xyxy": [
+          1081.1927490234375,
+          514.8844604492188,
+          1169.3074951171875,
+          766.96484375
+        ],
+        "crop": "samples/211.0-0174.jpg",
+        "crop_sha256": "2855095fd7ce2390da83a9d9ef1bc3c81d9b222b9af48f8e832180c0072e9ad8",
+        "torso_lab": [
+          16.7572021484375,
+          2.8125,
+          -6.484375
+        ],
+        "role_scores": {
+          "player": 0.3276611268520355,
+          "referee": 0.3134081959724426,
+          "other_person": 0.29907095432281494
+        }
+      }
+    ],
+    "212.0": [
+      {
+        "frame_idx": 0,
+        "track_id": 212,
+        "bbox_xyxy": [
+          1479.2080078125,
+          443.788330078125,
+          1591.45654296875,
+          606.860595703125
+        ],
+        "crop": "samples/212.0-0000.jpg",
+        "crop_sha256": "3e0a3508ac0a38133306704b0b9df858c99866b4c73869f5d7cc42af3824fdd0",
+        "torso_lab": [
+          32.2998046875,
+          29.859375,
+          14.203125
+        ],
+        "role_scores": {
+          "player": 0.26233971118927,
+          "referee": 0.28157660365104675,
+          "other_person": 0.2618067264556885
+        }
+      },
+      {
+        "frame_idx": 5,
+        "track_id": 212,
+        "bbox_xyxy": [
+          1454.6376953125,
+          440.0252990722656,
+          1566.7396240234375,
+          599.8611450195312
+        ],
+        "crop": "samples/212.0-0005.jpg",
+        "crop_sha256": "53d0f55d5f4ac770fcd2cdd4ea2298c2f39abd905a941df8e176e0ebfa143857",
+        "torso_lab": [
+          30.4534912109375,
+          21.421875,
+          3.3984375
+        ],
+        "role_scores": {
+          "player": 0.2610158324241638,
+          "referee": 0.2719544768333435,
+          "other_person": 0.25911253690719604
+        }
+      },
+      {
+        "frame_idx": 10,
+        "track_id": 212,
+        "bbox_xyxy": [
+          1438.233642578125,
+          436.93499755859375,
+          1560.1651611328125,
+          592.5093383789062
+        ],
+        "crop": "samples/212.0-0010.jpg",
+        "crop_sha256": "d5ca54b15198c88dd2c9a8b68d5e909add10479f1df953185e63f90c48cd0d89",
+        "torso_lab": [
+          14.24560546875,
+          14.453125,
+          -6.484375
+        ],
+        "role_scores": {
+          "player": 0.26377400755882263,
+          "referee": 0.2728886902332306,
+          "other_person": 0.2495449334383011
+        }
+      },
+      {
+        "frame_idx": 15,
+        "track_id": 212,
+        "bbox_xyxy": [
+          1450.58642578125,
+          435.91680908203125,
+          1549.8734130859375,
+          590.7140502929688
+        ],
+        "crop": "samples/212.0-0015.jpg",
+        "crop_sha256": "1b784e18bbfa9f468a111255079ab0d0f044d7a0714995fa1a46e705bfe22974",
+        "torso_lab": [
+          13.214111328125,
+          14.25,
+          -7.828125
+        ],
+        "role_scores": {
+          "player": 0.2654247283935547,
+          "referee": 0.2706095278263092,
+          "other_person": 0.2490997314453125
+        }
+      },
+      {
+        "frame_idx": 20,
+        "track_id": 212,
+        "bbox_xyxy": [
+          1467.450439453125,
+          415.89776611328125,
+          1546.84716796875,
+          571.1644287109375
+        ],
+        "crop": "samples/212.0-0020.jpg",
+        "crop_sha256": "24dd3d8433d3930f658fff26cd926a1e7fd7f85457bdcc928f7912835b4f769e",
+        "torso_lab": [
+          30.5419921875,
+          15.9921875,
+          -2.5859375
+        ],
+        "role_scores": {
+          "player": 0.24453036487102509,
+          "referee": 0.23595678806304932,
+          "other_person": 0.24087002873420715
+        }
+      },
+      {
+        "frame_idx": 25,
+        "track_id": 212,
+        "bbox_xyxy": [
+          1423.851806640625,
+          404.5775451660156,
+          1543.0576171875,
+          555.2438354492188
+        ],
+        "crop": "samples/212.0-0025.jpg",
+        "crop_sha256": "b7fc247329141f7ab6ebb3079435964ed1b4d6287427f76f4baf85e7a1c48fce",
+        "torso_lab": [
+          17.083740234375,
+          15.078125,
+          -8.984375
+        ],
+        "role_scores": {
+          "player": 0.2528800368309021,
+          "referee": 0.265718936920166,
+          "other_person": 0.2522152066230774
+        }
+      },
+      {
+        "frame_idx": 30,
+        "track_id": 212,
+        "bbox_xyxy": [
+          1428.9183349609375,
+          399.18548583984375,
+          1515.7879638671875,
+          551.64794921875
+        ],
+        "crop": "samples/212.0-0030.jpg",
+        "crop_sha256": "c4fc7b15cf0151d64c0cdb516c5d604b3bb0b795cd8d1b9097858d6b91944667",
+        "torso_lab": null,
+        "role_scores": {
+          "player": 0.24121776223182678,
+          "referee": 0.2544476389884949,
+          "other_person": 0.23840078711509705
+        }
+      },
+      {
+        "frame_idx": 57,
+        "track_id": 212,
+        "bbox_xyxy": [
+          1333.4986572265625,
+          362.46710205078125,
+          1417.6229248046875,
+          511.127685546875
+        ],
+        "crop": "samples/212.0-0057.jpg",
+        "crop_sha256": "56052de2b4a4485019ba6acdb1263da9a3e241c1ab8a8678c3c0871774b2cd03",
+        "torso_lab": [
+          34.2254638671875,
+          17.078125,
+          2.84375
+        ],
+        "role_scores": {
+          "player": 0.25401440262794495,
+          "referee": 0.2568502426147461,
+          "other_person": 0.24843287467956543
+        }
+      }
+    ],
+    "213.0": [
+      {
+        "frame_idx": 0,
+        "track_id": 213,
+        "bbox_xyxy": [
+          510.9557800292969,
+          458.756591796875,
+          608.120849609375,
+          652.97509765625
+        ],
+        "crop": "samples/213.0-0000.jpg",
+        "crop_sha256": "e47f381144241ddb76cedee260e48bf17d77e5ac499f916a194dd002aa6399eb",
+        "torso_lab": [
+          16.949462890625,
+          4.328125,
+          -3.171875
+        ],
+        "role_scores": {
+          "player": 0.2952624559402466,
+          "referee": 0.29754704236984253,
+          "other_person": 0.279989093542099
+        }
+      },
+      {
+        "frame_idx": 25,
+        "track_id": 213,
+        "bbox_xyxy": [
+          363.71307373046875,
+          469.8094482421875,
+          455.6175842285156,
+          619.83837890625
+        ],
+        "crop": "samples/213.0-0025.jpg",
+        "crop_sha256": "98de5de1667963116d96ec474283dba67824695370d1a9aa20c0486fe7e7a3cb",
+        "torso_lab": [
+          35.626220703125,
+          8.046875,
+          6.671875
+        ],
+        "role_scores": {
+          "player": 0.3035011291503906,
+          "referee": 0.29499131441116333,
+          "other_person": 0.27580153942108154
+        }
+      },
+      {
+        "frame_idx": 50,
+        "track_id": 213,
+        "bbox_xyxy": [
+          235.98927307128906,
+          495.40106201171875,
+          345.9128723144531,
+          687.2568969726562
+        ],
+        "crop": "samples/213.0-0050.jpg",
+        "crop_sha256": "8d2a70a22f0c20cbe41403a9ec1e003c880a518658ee8ad6ce72556c89b3f88e",
+        "torso_lab": [
+          37.359619140625,
+          6.5625,
+          -6.625
+        ],
+        "role_scores": {
+          "player": 0.2932814061641693,
+          "referee": 0.284926176071167,
+          "other_person": 0.2606123089790344
+        }
+      },
+      {
+        "frame_idx": 75,
+        "track_id": 213,
+        "bbox_xyxy": [
+          93.92434692382812,
+          491.907470703125,
+          270.2183532714844,
+          708.9862670898438
+        ],
+        "crop": "samples/213.0-0075.jpg",
+        "crop_sha256": "98d0f5e0ab229e43c13192bb18382a794ac945c1e5cb7961c04234ab6bc3d325",
+        "torso_lab": [
+          37.567138671875,
+          7.953125,
+          -6.875
+        ],
+        "role_scores": {
+          "player": 0.3100886940956116,
+          "referee": 0.31653687357902527,
+          "other_person": 0.2612750828266144
+        }
+      },
+      {
+        "frame_idx": 96,
+        "track_id": 213,
+        "bbox_xyxy": [
+          218.40032958984375,
+          508.1334533691406,
+          293.39190673828125,
+          690.7014770507812
+        ],
+        "crop": "samples/213.0-0096.jpg",
+        "crop_sha256": "70561e4d0365457caece3d9915bd48456e3888d63a558b765ac891959a232287",
+        "torso_lab": [
+          36.2060546875,
+          10.578125,
+          -2.828125
+        ],
+        "role_scores": {
+          "player": 0.27777355909347534,
+          "referee": 0.26530933380126953,
+          "other_person": 0.25997620820999146
+        }
+      },
+      {
+        "frame_idx": 121,
+        "track_id": 213,
+        "bbox_xyxy": [
+          321.14947509765625,
+          507.4674987792969,
+          461.0072021484375,
+          733.3291625976562
+        ],
+        "crop": "samples/213.0-0121.jpg",
+        "crop_sha256": "4de1bc3c83eb8e4bbb3a7f84e1608d43e1885c5ef97da9ad90dbdcea034f9dbf",
+        "torso_lab": [
+          40.2587890625,
+          11.53125,
+          -11.109375
+        ],
+        "role_scores": {
+          "player": 0.29308807849884033,
+          "referee": 0.3014531433582306,
+          "other_person": 0.257662296295166
+        }
+      },
+      {
+        "frame_idx": 146,
+        "track_id": 213,
+        "bbox_xyxy": [
+          584.8267822265625,
+          505.43212890625,
+          678.6149291992188,
+          698.2882690429688
+        ],
+        "crop": "samples/213.0-0146.jpg",
+        "crop_sha256": "a55bb7a07304034764c4c9b7f3fd9d7f9d3d412da7af387ad089a14f8d407a16",
+        "torso_lab": [
+          45.9716796875,
+          7.578125,
+          -0.75
+        ],
+        "role_scores": {
+          "player": 0.28135594725608826,
+          "referee": 0.2841615080833435,
+          "other_person": 0.2668207585811615
+        }
+      },
+      {
+        "frame_idx": 173,
+        "track_id": 213,
+        "bbox_xyxy": [
+          968.22216796875,
+          494.3343505859375,
+          1026.8441162109375,
+          678.2719116210938
+        ],
+        "crop": "samples/213.0-0173.jpg",
+        "crop_sha256": "cf28ff8effa35169d094845fa6d7490fb8af848d9e334f156d7a56c4506f7efb",
+        "torso_lab": [
+          43.157958984375,
+          8.359375,
+          4.0703125
+        ],
+        "role_scores": {
+          "player": 0.2604597806930542,
+          "referee": 0.2522146701812744,
+          "other_person": 0.2565659284591675
+        }
+      }
+    ],
+    "214.0": [
+      {
+        "frame_idx": 0,
+        "track_id": 214,
+        "bbox_xyxy": [
+          1294.66064453125,
+          486.6580810546875,
+          1421.2802734375,
+          678.2498779296875
+        ],
+        "crop": "samples/214.0-0000.jpg",
+        "crop_sha256": "56387001a40390b7d039fbba78f6b1b484258b192b70a75c1cf3d78a7832a4f4",
+        "torso_lab": [
+          66.24755859375,
+          -9.453125,
+          60.3359375
+        ],
+        "role_scores": {
+          "player": 0.30528703331947327,
+          "referee": 0.29718074202537537,
+          "other_person": 0.2715790867805481
+        }
+      },
+      {
+        "frame_idx": 20,
+        "track_id": 214,
+        "bbox_xyxy": [
+          1213.309326171875,
+          436.0229187011719,
+          1335.197509765625,
+          618.4049682617188
+        ],
+        "crop": "samples/214.0-0020.jpg",
+        "crop_sha256": "c388915ac7acd28558d49b83830328bf758834205e819b534f64442f71f8a8cd",
+        "torso_lab": [
+          79.876708984375,
+          -14.390625,
+          72.03125
+        ],
+        "role_scores": {
+          "player": 0.29702112078666687,
+          "referee": 0.3006064295768738,
+          "other_person": 0.27330535650253296
+        }
+      },
+      {
+        "frame_idx": 40,
+        "track_id": 214,
+        "bbox_xyxy": [
+          1130.40625,
+          385.94952392578125,
+          1246.7935791015625,
+          553.984130859375
+        ],
+        "crop": "samples/214.0-0040.jpg",
+        "crop_sha256": "62f9026624f0d73e490f9a14b641772e27189d91fe5a0beca07b98f86fd0e1f7",
+        "torso_lab": [
+          68.78662109375,
+          -14.109375,
+          60.8125
+        ],
+        "role_scores": {
+          "player": 0.2750200629234314,
+          "referee": 0.28974056243896484,
+          "other_person": 0.25501012802124023
+        }
+      },
+      {
+        "frame_idx": 62,
+        "track_id": 214,
+        "bbox_xyxy": [
+          970.4351196289062,
+          352.81494140625,
+          1058.9613037109375,
+          481.3241271972656
+        ],
+        "crop": "samples/214.0-0062.jpg",
+        "crop_sha256": "c82855e4c0b17e3e989212df181d3148203d15d3dec26dc8c53f603a187a54ca",
+        "torso_lab": [
+          55.70068359375,
+          -2.4375,
+          22.46875
+        ],
+        "role_scores": {
+          "player": 0.27830567955970764,
+          "referee": 0.28106027841567993,
+          "other_person": 0.27492499351501465
+        }
+      },
+      {
+        "frame_idx": 88,
+        "track_id": 214,
+        "bbox_xyxy": [
+          794.2865600585938,
+          314.44146728515625,
+          906.457763671875,
+          485.48822021484375
+        ],
+        "crop": "samples/214.0-0088.jpg",
+        "crop_sha256": "ff1b217949fcba864052c88a51a3e2d3975576d2d82fae50df8d89612ddc28a2",
+        "torso_lab": [
+          63.7664794921875,
+          -13.4375,
+          57.96875
+        ],
+        "role_scores": {
+          "player": 0.30299627780914307,
+          "referee": 0.3031725585460663,
+          "other_person": 0.2852214574813843
+        }
+      },
+      {
+        "frame_idx": 108,
+        "track_id": 214,
+        "bbox_xyxy": [
+          787.0478515625,
+          338.4964294433594,
+          852.0675048828125,
+          512.6880493164062
+        ],
+        "crop": "samples/214.0-0108.jpg",
+        "crop_sha256": "0f6496989d094723d3fadaa13def3e8a2529eeedc0955ee4e6c2aad87a4ebaae",
+        "torso_lab": [
+          60.931396484375,
+          -10.75,
+          56.53125
+        ],
+        "role_scores": {
+          "player": 0.27378222346305847,
+          "referee": 0.2786794900894165,
+          "other_person": 0.2624686658382416
+        }
+      },
+      {
+        "frame_idx": 151,
+        "track_id": 229,
+        "bbox_xyxy": [
+          543.22509765625,
+          389.588134765625,
+          633.1256713867188,
+          583.9801025390625
+        ],
+        "crop": "samples/214.0-0151.jpg",
+        "crop_sha256": "7e8edceb645ab72fa78089344c81ebe44ccd2b6042f3f94c6bc7f84ebfbce613",
+        "torso_lab": [
+          68.6553955078125,
+          -7.5390625,
+          64.53125
+        ],
+        "role_scores": {
+          "player": 0.30432164669036865,
+          "referee": 0.3026961386203766,
+          "other_person": 0.2971060574054718
+        }
+      },
+      {
+        "frame_idx": 171,
+        "track_id": 229,
+        "bbox_xyxy": [
+          431.421142578125,
+          413.3274230957031,
+          493.77874755859375,
+          624.9913940429688
+        ],
+        "crop": "samples/214.0-0171.jpg",
+        "crop_sha256": "6093afab8b6d19316414cd275c9c6ac960fd5de342bedbad989ee929809f4b4e",
+        "torso_lab": [
+          84.97314453125,
+          -14.078125,
+          80.78125
+        ],
+        "role_scores": {
+          "player": 0.28804507851600647,
+          "referee": 0.27634158730506897,
+          "other_person": 0.2694142758846283
+        }
+      }
+    ],
+    "215.0": [
+      {
+        "frame_idx": 0,
+        "track_id": 215,
+        "bbox_xyxy": [
+          727.9509887695312,
+          528.1517333984375,
+          869.4735717773438,
+          744.677978515625
+        ],
+        "crop": "samples/215.0-0000.jpg",
+        "crop_sha256": "7131b37c66dff5772e98625bf490cc918c23b8f740d9d48c72c4d6a38d167f21",
+        "torso_lab": [
+          41.571044921875,
+          4.265625,
+          -1.015625
+        ],
+        "role_scores": {
+          "player": 0.34161680936813354,
+          "referee": 0.3284732699394226,
+          "other_person": 0.29621922969818115
+        }
+      },
+      {
+        "frame_idx": 26,
+        "track_id": 215,
+        "bbox_xyxy": [
+          747.64208984375,
+          530.487060546875,
+          888.4434814453125,
+          730.8331298828125
+        ],
+        "crop": "samples/215.0-0026.jpg",
+        "crop_sha256": "b05977ca8005c6d5c348664231b48d2a8799b9da8169785c71f159999407e26a",
+        "torso_lab": [
+          45.379638671875,
+          4.8125,
+          -0.703125
+        ],
+        "role_scores": {
+          "player": 0.29661911725997925,
+          "referee": 0.2967793345451355,
+          "other_person": 0.2658063769340515
+        }
+      },
+      {
+        "frame_idx": 51,
+        "track_id": 215,
+        "bbox_xyxy": [
+          815.404541015625,
+          565.2318115234375,
+          927.3333129882812,
+          779.8693237304688
+        ],
+        "crop": "samples/215.0-0051.jpg",
+        "crop_sha256": "1e8bc3eaaf56986fc21264258653db5c0bb6bf3b2a32e1573075e270b3d18a22",
+        "torso_lab": [
+          32.67822265625,
+          5.796875,
+          -3.53125
+        ],
+        "role_scores": {
+          "player": 0.29331573843955994,
+          "referee": 0.30653131008148193,
+          "other_person": 0.2820371091365814
+        }
+      },
+      {
+        "frame_idx": 76,
+        "track_id": 215,
+        "bbox_xyxy": [
+          955.9097290039062,
+          580.150146484375,
+          1087.2242431640625,
+          787.961669921875
+        ],
+        "crop": "samples/215.0-0076.jpg",
+        "crop_sha256": "0b882d082ee9c532d6e34081461de554576e723728a38cbbf9d449eaefeda276",
+        "torso_lab": [
+          30.029296875,
+          6.453125,
+          -3.578125
+        ],
+        "role_scores": {
+          "player": 0.2342519909143448,
+          "referee": 0.25549888610839844,
+          "other_person": 0.22672903537750244
+        }
+      },
+      {
+        "frame_idx": 96,
+        "track_id": 215,
+        "bbox_xyxy": [
+          1133.92529296875,
+          625.2557983398438,
+          1301.4970703125,
+          825.6185302734375
+        ],
+        "crop": "samples/215.0-0096.jpg",
+        "crop_sha256": "935f3c7e3cefc59fb36f6bff8b352b741842673a769d9594dd4974026bc2bf79",
+        "torso_lab": [
+          14.910888671875,
+          5.1875,
+          -4.609375
+        ],
+        "role_scores": {
+          "player": 0.32580557465553284,
+          "referee": 0.3318406939506531,
+          "other_person": 0.28876572847366333
+        }
+      },
+      {
+        "frame_idx": 121,
+        "track_id": 215,
+        "bbox_xyxy": [
+          1066.417724609375,
+          624.6573486328125,
+          1186.34912109375,
+          875.505615234375
+        ],
+        "crop": "samples/215.0-0121.jpg",
+        "crop_sha256": "310622d263214b519609f52cfccc4910b875c8e0f649de7341d80068a7c54d93",
+        "torso_lab": [
+          33.5205078125,
+          5.9609375,
+          -3.9375
+        ],
+        "role_scores": {
+          "player": 0.299920916557312,
+          "referee": 0.3019665479660034,
+          "other_person": 0.27045950293540955
+        }
+      },
+      {
+        "frame_idx": 146,
+        "track_id": 215,
+        "bbox_xyxy": [
+          959.8204956054688,
+          644.1998901367188,
+          1057.98828125,
+          895.9425659179688
+        ],
+        "crop": "samples/215.0-0146.jpg",
+        "crop_sha256": "a9cc4399ecf47bfe6a3eaf57cb84423b82bbb787b9c14730f68287fdbfac195e",
+        "torso_lab": [
+          23.1201171875,
+          4.90625,
+          -3.40625
+        ],
+        "role_scores": {
+          "player": 0.33987873792648315,
+          "referee": 0.32885536551475525,
+          "other_person": 0.3121790885925293
+        }
+      },
+      {
+        "frame_idx": 173,
+        "track_id": 215,
+        "bbox_xyxy": [
+          780.6821899414062,
+          639.693603515625,
+          907.39892578125,
+          910.7593383789062
+        ],
+        "crop": "samples/215.0-0173.jpg",
+        "crop_sha256": "caaca705859cb365d7896900d5d702a841b476b2dfd8e7a5d5d608cc7f1f1998",
+        "torso_lab": [
+          17.230224609375,
+          3.0,
+          -5.46875
+        ],
+        "role_scores": {
+          "player": 0.32299304008483887,
+          "referee": 0.3225599527359009,
+          "other_person": 0.2841218411922455
+        }
+      }
+    ],
+    "216.0": [
+      {
+        "frame_idx": 4,
+        "track_id": 216,
+        "bbox_xyxy": [
+          328.6218566894531,
+          614.2089233398438,
+          460.55255126953125,
+          798.3914794921875
+        ],
+        "crop": "samples/216.0-0004.jpg",
+        "crop_sha256": "282ac545d6e844ab81beedc9f7c3dcbd19f8c3ea393d4a50568627b3d5a2a671",
+        "torso_lab": [
+          37.908935546875,
+          1.875,
+          15.046875
+        ],
+        "role_scores": {
+          "player": 0.2959897518157959,
+          "referee": 0.28989970684051514,
+          "other_person": 0.2618906497955322
+        }
+      },
+      {
+        "frame_idx": 29,
+        "track_id": 216,
+        "bbox_xyxy": [
+          191.1741485595703,
+          631.4288940429688,
+          356.6788330078125,
+          819.3463134765625
+        ],
+        "crop": "samples/216.0-0029.jpg",
+        "crop_sha256": "ac8d0d5044c4a40d5cd69a98c7c631b6ca175b8809e3d66bb4addae7dd78ee30",
+        "torso_lab": [
+          49.7100830078125,
+          9.234375,
+          -0.4453125
+        ],
+        "role_scores": {
+          "player": 0.2938399314880371,
+          "referee": 0.28942441940307617,
+          "other_person": 0.2584502696990967
+        }
+      },
+      {
+        "frame_idx": 54,
+        "track_id": 216,
+        "bbox_xyxy": [
+          217.2201690673828,
+          597.80908203125,
+          367.4857482910156,
+          826.294921875
+        ],
+        "crop": "samples/216.0-0054.jpg",
+        "crop_sha256": "0badc2bff368b11e94bf002d120edcd4f61fbe3c28e8bfeeaf5f3c3344ef7f61",
+        "torso_lab": [
+          64.013671875,
+          7.0625,
+          7.4375
+        ],
+        "role_scores": {
+          "player": 0.2783152461051941,
+          "referee": 0.2793979048728943,
+          "other_person": 0.24751731753349304
+        }
+      },
+      {
+        "frame_idx": 79,
+        "track_id": 216,
+        "bbox_xyxy": [
+          253.85296630859375,
+          568.25244140625,
+          407.3448486328125,
+          799.0089721679688
+        ],
+        "crop": "samples/216.0-0079.jpg",
+        "crop_sha256": "62857166c28e91f50700b86c662fbeaa9b464a6b6366c2af87e40bc3b13f895e",
+        "torso_lab": [
+          51.2969970703125,
+          11.171875,
+          -5.4765625
+        ],
+        "role_scores": {
+          "player": 0.2964014410972595,
+          "referee": 0.2970387041568756,
+          "other_person": 0.25067228078842163
+        }
+      },
+      {
+        "frame_idx": 99,
+        "track_id": 216,
+        "bbox_xyxy": [
+          403.3239440917969,
+          576.9898681640625,
+          532.2944946289062,
+          823.6494140625
+        ],
+        "crop": "samples/216.0-0099.jpg",
+        "crop_sha256": "5d1fee37a5d45d8992f1f09a790c2fafb1e80c3549e9634b50b1ee3701667bd8",
+        "torso_lab": [
+          49.2889404296875,
+          10.515625,
+          -5.421875
+        ],
+        "role_scores": {
+          "player": 0.3069456219673157,
+          "referee": 0.3048515319824219,
+          "other_person": 0.26919013261795044
+        }
+      },
+      {
+        "frame_idx": 124,
+        "track_id": 216,
+        "bbox_xyxy": [
+          543.1182250976562,
+          587.1849975585938,
+          641.466552734375,
+          848.33544921875
+        ],
+        "crop": "samples/216.0-0124.jpg",
+        "crop_sha256": "bfa40840f3fa369b195a7172ab7348860c1b2731eafafc744c3e0c31013b3f90",
+        "torso_lab": [
+          30.2520751953125,
+          7.8828125,
+          -6.78125
+        ],
+        "role_scores": {
+          "player": 0.3044583201408386,
+          "referee": 0.30254238843917847,
+          "other_person": 0.27805912494659424
+        }
+      },
+      {
+        "frame_idx": 149,
+        "track_id": 216,
+        "bbox_xyxy": [
+          636.3037109375,
+          573.5887451171875,
+          751.3029174804688,
+          839.4179077148438
+        ],
+        "crop": "samples/216.0-0149.jpg",
+        "crop_sha256": "7b1a9eccf6e753fdce8f9577bc28ae20efdf47f16fd615c34a4adc4642c93956",
+        "torso_lab": [
+          23.8525390625,
+          3.828125,
+          -3.171875
+        ],
+        "role_scores": {
+          "player": 0.3226023316383362,
+          "referee": 0.3253493010997772,
+          "other_person": 0.28953996300697327
+        }
+      },
+      {
+        "frame_idx": 174,
+        "track_id": 216,
+        "bbox_xyxy": [
+          568.8606567382812,
+          528.879150390625,
+          664.1351928710938,
+          761.664794921875
+        ],
+        "crop": "samples/216.0-0174.jpg",
+        "crop_sha256": "370eb421057646fa6edd1c84e75ee787490d7cfc3425ff30392058ac652da3ea",
+        "torso_lab": [
+          28.9642333984375,
+          3.4765625,
+          -4.859375
+        ],
+        "role_scores": {
+          "player": 0.349819540977478,
+          "referee": 0.3328745663166046,
+          "other_person": 0.3034626841545105
+        }
+      }
+    ],
+    "218.0": [
+      {
+        "frame_idx": 6,
+        "track_id": 218,
+        "bbox_xyxy": [
+          391.0290832519531,
+          479.86041259765625,
+          465.5780029296875,
+          646.5673828125
+        ],
+        "crop": "samples/218.0-0006.jpg",
+        "crop_sha256": "0a47f659e5da4e26db02d03cbf11dd5399274d8d4adbf8f536237c005c394ead",
+        "torso_lab": [
+          72.711181640625,
+          -7.2109375,
+          63.5546875
+        ],
+        "role_scores": {
+          "player": 0.2713431119918823,
+          "referee": 0.26335668563842773,
+          "other_person": 0.2562206983566284
+        }
+      },
+      {
+        "frame_idx": 26,
+        "track_id": 218,
+        "bbox_xyxy": [
+          289.95245361328125,
+          447.0534362792969,
+          436.99798583984375,
+          630.439208984375
+        ],
+        "crop": "samples/218.0-0026.jpg",
+        "crop_sha256": "057011531045b7024246bda2fb0d8f93f49607916b9099761a23930770610d71",
+        "torso_lab": [
+          43.9453125,
+          5.8125,
+          27.5625
+        ],
+        "role_scores": {
+          "player": 0.28737694025039673,
+          "referee": 0.30456551909446716,
+          "other_person": 0.2566620707511902
+        }
+      },
+      {
+        "frame_idx": 64,
+        "track_id": 225,
+        "bbox_xyxy": [
+          276.9035949707031,
+          397.6370849609375,
+          339.7440185546875,
+          524.301513671875
+        ],
+        "crop": "samples/218.0-0064.jpg",
+        "crop_sha256": "369802a85e6b6fc7e10b64e9b06e0bb08419dfe737f4ebcc366eb39ba03aac50",
+        "torso_lab": [
+          52.252197265625,
+          -1.046875,
+          44.296875
+        ],
+        "role_scores": {
+          "player": 0.30640164017677307,
+          "referee": 0.2754543125629425,
+          "other_person": 0.27576521039009094
+        }
+      },
+      {
+        "frame_idx": 84,
+        "track_id": 225,
+        "bbox_xyxy": [
+          255.48910522460938,
+          406.9478759765625,
+          369.75677490234375,
+          572.02197265625
+        ],
+        "crop": "samples/218.0-0084.jpg",
+        "crop_sha256": "6d0fe6f38495912e454451720e3340ffa3e545f47e19464dade14bd1548bd058",
+        "torso_lab": [
+          53.509521484375,
+          -1.1875,
+          38.59375
+        ],
+        "role_scores": {
+          "player": 0.3319317102432251,
+          "referee": 0.31491732597351074,
+          "other_person": 0.28508904576301575
+        }
+      },
+      {
+        "frame_idx": 109,
+        "track_id": 225,
+        "bbox_xyxy": [
+          520.449951171875,
+          466.93792724609375,
+          631.40380859375,
+          659.0828247070312
+        ],
+        "crop": "samples/218.0-0109.jpg",
+        "crop_sha256": "cbeda4ce243e281f596960de9a5ae3cd738f652c6677f57dc1e300297ee75e58",
+        "torso_lab": [
+          61.9873046875,
+          -2.546875,
+          43.9375
+        ],
+        "role_scores": {
+          "player": 0.32310861349105835,
+          "referee": 0.31410372257232666,
+          "other_person": 0.2869643270969391
+        }
+      },
+      {
+        "frame_idx": 129,
+        "track_id": 225,
+        "bbox_xyxy": [
+          656.9154663085938,
+          491.48651123046875,
+          766.8231811523438,
+          703.951171875
+        ],
+        "crop": "samples/218.0-0129.jpg",
+        "crop_sha256": "f8d135acbe098fd591317b96942b7186ee63b277bcc7c572b2c9a4810ae0282d",
+        "torso_lab": [
+          76.715087890625,
+          -5.515625,
+          58.8125
+        ],
+        "role_scores": {
+          "player": 0.3344568908214569,
+          "referee": 0.32375258207321167,
+          "other_person": 0.2922794818878174
+        }
+      },
+      {
+        "frame_idx": 154,
+        "track_id": 225,
+        "bbox_xyxy": [
+          915.5753784179688,
+          510.2895812988281,
+          989.3231811523438,
+          702.33349609375
+        ],
+        "crop": "samples/218.0-0154.jpg",
+        "crop_sha256": "3bca96edcb9ceb63c273dcb27c2cfa0fa6d4a97d38c09afde572f849439bca66",
+        "torso_lab": [
+          72.18017578125,
+          1.40625,
+          38.984375
+        ],
+        "role_scores": {
+          "player": 0.24766868352890015,
+          "referee": 0.24315840005874634,
+          "other_person": 0.24702182412147522
+        }
+      },
+      {
+        "frame_idx": 174,
+        "track_id": 225,
+        "bbox_xyxy": [
+          997.41943359375,
+          501.55828857421875,
+          1096.4256591796875,
+          739.996826171875
+        ],
+        "crop": "samples/218.0-0174.jpg",
+        "crop_sha256": "5baaa4e90b2871fb540aa9b504170bb606ce5bbb99896250b94d1b57a7ea23f0",
+        "torso_lab": [
+          91.815185546875,
+          -18.203125,
+          74.375
+        ],
+        "role_scores": {
+          "player": 0.3126300573348999,
+          "referee": 0.3056345582008362,
+          "other_person": 0.2855173647403717
+        }
+      }
+    ],
+    "219.0": [
+      {
+        "frame_idx": 7,
+        "track_id": 219,
+        "bbox_xyxy": [
+          250.87144470214844,
+          422.39544677734375,
+          336.4300231933594,
+          600.25634765625
+        ],
+        "crop": "samples/219.0-0007.jpg",
+        "crop_sha256": "53abfc7dc2e3c94b0635eba3e91c4aae98e631966bb962b4900c42522a630783",
+        "torso_lab": [
+          30.43212890625,
+          21.7734375,
+          -1.7578125
+        ],
+        "role_scores": {
+          "player": 0.2683488726615906,
+          "referee": 0.27777785062789917,
+          "other_person": 0.26269638538360596
+        }
+      },
+      {
+        "frame_idx": 17,
+        "track_id": 219,
+        "bbox_xyxy": [
+          160.79074096679688,
+          420.8547058105469,
+          271.3119201660156,
+          584.9227905273438
+        ],
+        "crop": "samples/219.0-0017.jpg",
+        "crop_sha256": "60b12dc93c418442e052f00179c2bc85701d57184e08771038365f90438e9dcf",
+        "torso_lab": [
+          33.233642578125,
+          19.15625,
+          2.90625
+        ],
+        "role_scores": {
+          "player": 0.2534468173980713,
+          "referee": 0.28285980224609375,
+          "other_person": 0.26768195629119873
+        }
+      },
+      {
+        "frame_idx": 27,
+        "track_id": 219,
+        "bbox_xyxy": [
+          105.41556549072266,
+          403.1773681640625,
+          209.8516082763672,
+          561.1014404296875
+        ],
+        "crop": "samples/219.0-0027.jpg",
+        "crop_sha256": "c7a32e022b54eaf8284b53fbba159dc8a653502c549ec799df4b6ab40a94d196",
+        "torso_lab": [
+          12.4053955078125,
+          6.390625,
+          -6.4921875
+        ],
+        "role_scores": {
+          "player": 0.2522156536579132,
+          "referee": 0.2623741030693054,
+          "other_person": 0.2433190494775772
+        }
+      },
+      {
+        "frame_idx": 37,
+        "track_id": 219,
+        "bbox_xyxy": [
+          60.81251525878906,
+          401.5639953613281,
+          159.3424835205078,
+          553.7842407226562
+        ],
+        "crop": "samples/219.0-0037.jpg",
+        "crop_sha256": "801ecfb6fe838a8d83331827934c0e137c4d8d54afb51a3ad84b581728a31d37",
+        "torso_lab": [
+          42.919921875,
+          24.4375,
+          3.6328125
+        ],
+        "role_scores": {
+          "player": 0.2345670610666275,
+          "referee": 0.2369745969772339,
+          "other_person": 0.22639206051826477
+        }
+      },
+      {
+        "frame_idx": 143,
+        "track_id": 228,
+        "bbox_xyxy": [
+          19.945396423339844,
+          418.0684814453125,
+          88.40982818603516,
+          601.455078125
+        ],
+        "crop": "samples/219.0-0143.jpg",
+        "crop_sha256": "7761fa4b1672e3868f4ca1cb93242a67e9768c31ef74398000181d6a5aded21b",
+        "torso_lab": [
+          31.8115234375,
+          13.921875,
+          -2.09375
+        ],
+        "role_scores": {
+          "player": 0.2521771192550659,
+          "referee": 0.2546018362045288,
+          "other_person": 0.24637557566165924
+        }
+      },
+      {
+        "frame_idx": 153,
+        "track_id": 228,
+        "bbox_xyxy": [
+          87.0484619140625,
+          417.53668212890625,
+          154.09173583984375,
+          603.3638916015625
+        ],
+        "crop": "samples/219.0-0153.jpg",
+        "crop_sha256": "ee6e9a58800573d596f79e1955861b0b11ce6ec09186e240ea5d3fc97a2b95d0",
+        "torso_lab": [
+          19.0185546875,
+          10.5078125,
+          0.0078125
+        ],
+        "role_scores": {
+          "player": 0.25097236037254333,
+          "referee": 0.2556622326374054,
+          "other_person": 0.23890814185142517
+        }
+      },
+      {
+        "frame_idx": 163,
+        "track_id": 228,
+        "bbox_xyxy": [
+          87.5175552368164,
+          418.2056579589844,
+          186.6915740966797,
+          616.0671997070312
+        ],
+        "crop": "samples/219.0-0163.jpg",
+        "crop_sha256": "0129c3ec1d10a7cf896e8897e5f4e197bab87a6892d74b0374ed7cfb7fbaa551",
+        "torso_lab": [
+          31.8603515625,
+          12.9765625,
+          0.5
+        ],
+        "role_scores": {
+          "player": 0.26128798723220825,
+          "referee": 0.26965174078941345,
+          "other_person": 0.2515103816986084
+        }
+      },
+      {
+        "frame_idx": 173,
+        "track_id": 228,
+        "bbox_xyxy": [
+          92.91080474853516,
+          414.2801513671875,
+          183.52064514160156,
+          613.2769165039062
+        ],
+        "crop": "samples/219.0-0173.jpg",
+        "crop_sha256": "bff33500e92a8841faf23bbe2f4f0e284f619c42dc5b97491026208c7dcaa680",
+        "torso_lab": [
+          34.1949462890625,
+          24.28125,
+          2.2109375
+        ],
+        "role_scores": {
+          "player": 0.27371662855148315,
+          "referee": 0.2945449650287628,
+          "other_person": 0.27963870763778687
+        }
+      }
+    ],
+    "221.0": [
+      {
+        "frame_idx": 15,
+        "track_id": 221,
+        "bbox_xyxy": [
+          347.7027587890625,
+          635.8854370117188,
+          493.7090759277344,
+          798.9236450195312
+        ],
+        "crop": "samples/221.0-0015.jpg",
+        "crop_sha256": "884966ec6d48adf0ad62edd1ba772c2c6ba50870e83e00599c7a8e9490855896",
+        "torso_lab": [
+          58.6273193359375,
+          -3.015625,
+          35.453125
+        ],
+        "role_scores": {
+          "player": 0.3029530644416809,
+          "referee": 0.3021087050437927,
+          "other_person": 0.26798683404922485
+        }
+      },
+      {
+        "frame_idx": 37,
+        "track_id": 221,
+        "bbox_xyxy": [
+          462.3282470703125,
+          636.37353515625,
+          621.5400390625,
+          825.4859619140625
+        ],
+        "crop": "samples/221.0-0037.jpg",
+        "crop_sha256": "9bc6df6c73e52a5c5a517df6921892998525624bd7904541b73d69cdb3f2221e",
+        "torso_lab": [
+          71.9573974609375,
+          -9.90625,
+          56.3515625
+        ],
+        "role_scores": {
+          "player": 0.2567281723022461,
+          "referee": 0.26981401443481445,
+          "other_person": 0.2538634240627289
+        }
+      },
+      {
+        "frame_idx": 57,
+        "track_id": 221,
+        "bbox_xyxy": [
+          663.1499633789062,
+          637.6973266601562,
+          812.2694091796875,
+          822.5421752929688
+        ],
+        "crop": "samples/221.0-0057.jpg",
+        "crop_sha256": "86485f5908bd9d3728e2cb978e8d819539701bdd0aa378036fefbd4ceac82f50",
+        "torso_lab": [
+          54.913330078125,
+          2.328125,
+          15.7109375
+        ],
+        "role_scores": {
+          "player": 0.29034221172332764,
+          "referee": 0.2926887273788452,
+          "other_person": 0.2573445737361908
+        }
+      },
+      {
+        "frame_idx": 86,
+        "track_id": 221,
+        "bbox_xyxy": [
+          1003.2661743164062,
+          650.5889282226562,
+          1109.60546875,
+          808.875
+        ],
+        "crop": "samples/221.0-0086.jpg",
+        "crop_sha256": "4b07ec645c970efa33e38e2c5669a703385095c463227956953bd508e982a35e",
+        "torso_lab": null,
+        "role_scores": {
+          "player": 0.25236016511917114,
+          "referee": 0.25172722339630127,
+          "other_person": 0.25225013494491577
+        }
+      },
+      {
+        "frame_idx": 108,
+        "track_id": 221,
+        "bbox_xyxy": [
+          1042.46630859375,
+          656.9727172851562,
+          1119.1385498046875,
+          857.4095458984375
+        ],
+        "crop": "samples/221.0-0108.jpg",
+        "crop_sha256": "ec6e0b6d19c945a50f435c5fbd7fa023f050fd9ab0ef37d8554b5f5dd75105bf",
+        "torso_lab": [
+          49.981689453125,
+          -5.59375,
+          37.140625
+        ],
+        "role_scores": {
+          "player": 0.2284550964832306,
+          "referee": 0.22930172085762024,
+          "other_person": 0.2366262674331665
+        }
+      },
+      {
+        "frame_idx": 128,
+        "track_id": 221,
+        "bbox_xyxy": [
+          986.34814453125,
+          649.6505737304688,
+          1098.3994140625,
+          914.02587890625
+        ],
+        "crop": "samples/221.0-0128.jpg",
+        "crop_sha256": "e0cd43a66a1350ef1d3e1ae5c1ad9b9f843744f7ce32c7af0f063484e1cb010b",
+        "torso_lab": [
+          55.047607421875,
+          -5.8125,
+          43.78125
+        ],
+        "role_scores": {
+          "player": 0.31137025356292725,
+          "referee": 0.3009123206138611,
+          "other_person": 0.283351331949234
+        }
+      },
+      {
+        "frame_idx": 148,
+        "track_id": 221,
+        "bbox_xyxy": [
+          883.5177001953125,
+          698.3653564453125,
+          965.9158325195312,
+          945.9341430664062
+        ],
+        "crop": "samples/221.0-0148.jpg",
+        "crop_sha256": "2d3e1842411c5c68e504e919f290ac99934065d5912ab861bda555cd2baf1026",
+        "torso_lab": [
+          43.951416015625,
+          -3.046875,
+          38.796875
+        ],
+        "role_scores": {
+          "player": 0.2948942184448242,
+          "referee": 0.3133360743522644,
+          "other_person": 0.29436972737312317
+        }
+      },
+      {
+        "frame_idx": 171,
+        "track_id": 221,
+        "bbox_xyxy": [
+          697.6671142578125,
+          722.5601196289062,
+          842.338623046875,
+          996.5780029296875
+        ],
+        "crop": "samples/221.0-0171.jpg",
+        "crop_sha256": "ac591baa2480c27b4b8e0c52bc9b5be18b2e5b841723bff3483060a7659f5284",
+        "torso_lab": [
+          64.39208984375,
+          -7.5546875,
+          56.015625
+        ],
+        "role_scores": {
+          "player": 0.3212183117866516,
+          "referee": 0.32870832085609436,
+          "other_person": 0.28846263885498047
+        }
+      }
+    ],
+    "222.0": [
+      {
+        "frame_idx": 15,
+        "track_id": 222,
+        "bbox_xyxy": [
+          1330.4930419921875,
+          465.6859130859375,
+          1437.8848876953125,
+          640.8699340820312
+        ],
+        "crop": "samples/222.0-0015.jpg",
+        "crop_sha256": "d96f6e2f8c29f1758fbc50526a604748ed9b957a2a419c060dcdef9f0db63c96",
+        "torso_lab": [
+          21.6796875,
+          5.8046875,
+          -5.9453125
+        ],
+        "role_scores": {
+          "player": 0.30056285858154297,
+          "referee": 0.2964215874671936,
+          "other_person": 0.2657814621925354
+        }
+      },
+      {
+        "frame_idx": 25,
+        "track_id": 222,
+        "bbox_xyxy": [
+          1357.346923828125,
+          446.8026428222656,
+          1436.1849365234375,
+          627.9063720703125
+        ],
+        "crop": "samples/222.0-0025.jpg",
+        "crop_sha256": "9f1531c0567f525966fc0b894dba003e8474a1de725998a9ea31d96139893ff7",
+        "torso_lab": [
+          29.730224609375,
+          8.375,
+          -13.0625
+        ],
+        "role_scores": {
+          "player": 0.27059438824653625,
+          "referee": 0.2513217329978943,
+          "other_person": 0.25390130281448364
+        }
+      },
+      {
+        "frame_idx": 40,
+        "track_id": 222,
+        "bbox_xyxy": [
+          1347.556640625,
+          434.241455078125,
+          1400.98095703125,
+          611.0340576171875
+        ],
+        "crop": "samples/222.0-0040.jpg",
+        "crop_sha256": "354de808013472f2f9a7e37ca596da8c06b73de993e1fefb84d705529ffb82e4",
+        "torso_lab": [
+          36.346435546875,
+          7.921875,
+          -11.109375
+        ],
+        "role_scores": {
+          "player": 0.24528194963932037,
+          "referee": 0.23880787193775177,
+          "other_person": 0.2583020031452179
+        }
+      },
+      {
+        "frame_idx": 79,
+        "track_id": 227,
+        "bbox_xyxy": [
+          1092.09130859375,
+          389.803466796875,
+          1157.7403564453125,
+          563.5209350585938
+        ],
+        "crop": "samples/222.0-0079.jpg",
+        "crop_sha256": "3780b912a3fbc0654a082fb7da57a55ba9ab314ceb734d33e30845dc288fcc5c",
+        "torso_lab": [
+          37.786865234375,
+          6.5625,
+          0.9375
+        ],
+        "role_scores": {
+          "player": 0.2814883291721344,
+          "referee": 0.2744031250476837,
+          "other_person": 0.288982093334198
+        }
+      },
+      {
+        "frame_idx": 89,
+        "track_id": 227,
+        "bbox_xyxy": [
+          1048.4932861328125,
+          391.5704345703125,
+          1130.85107421875,
+          561.0917358398438
+        ],
+        "crop": "samples/222.0-0089.jpg",
+        "crop_sha256": "a4ee4e56ef81268491999a145f547e5153ee17f067f2f1f2ad83d6b7d0c3d0b2",
+        "torso_lab": [
+          24.591064453125,
+          5.078125,
+          0.984375
+        ],
+        "role_scores": {
+          "player": 0.29393506050109863,
+          "referee": 0.29457753896713257,
+          "other_person": 0.26275020837783813
+        }
+      },
+      {
+        "frame_idx": 99,
+        "track_id": 227,
+        "bbox_xyxy": [
+          1020.188232421875,
+          428.7193603515625,
+          1120.0860595703125,
+          568.2208862304688
+        ],
+        "crop": "samples/222.0-0099.jpg",
+        "crop_sha256": "4a78d564d51ab46a7172c4f5ef5e61b68515f0bb4f1be7f0b8c95cb98c969256",
+        "torso_lab": null,
+        "role_scores": {
+          "player": 0.29362690448760986,
+          "referee": 0.3081052899360657,
+          "other_person": 0.26032644510269165
+        }
+      },
+      {
+        "frame_idx": 132,
+        "track_id": 227,
+        "bbox_xyxy": [
+          955.3597412109375,
+          434.2707824707031,
+          1046.8963623046875,
+          607.4021606445312
+        ],
+        "crop": "samples/222.0-0132.jpg",
+        "crop_sha256": "e7ec85811abc08752d2dd4d5e3e3704dd9a64b888e3f8cc1cca55f42c326e640",
+        "torso_lab": [
+          34.5916748046875,
+          5.84375,
+          -3.5078125
+        ],
+        "role_scores": {
+          "player": 0.32551369071006775,
+          "referee": 0.2999301254749298,
+          "other_person": 0.2940537631511688
+        }
+      },
+      {
+        "frame_idx": 142,
+        "track_id": 227,
+        "bbox_xyxy": [
+          972.985595703125,
+          470.0099182128906,
+          1054.0889892578125,
+          631.77978515625
+        ],
+        "crop": "samples/222.0-0142.jpg",
+        "crop_sha256": "1aff158e5e42a9554bdfbfcb3e5a4fcd508a4fdf2d99483a149507dd714b217b",
+        "torso_lab": [
+          34.0423583984375,
+          6.0078125,
+          -7.703125
+        ],
+        "role_scores": {
+          "player": 0.26371490955352783,
+          "referee": 0.24578993022441864,
+          "other_person": 0.25542664527893066
+        }
+      }
+    ],
+    "224.0": [
+      {
+        "frame_idx": 25,
+        "track_id": 224,
+        "bbox_xyxy": [
+          748.7272338867188,
+          447.69793701171875,
+          874.6546020507812,
+          621.9349975585938
+        ],
+        "crop": "samples/224.0-0025.jpg",
+        "crop_sha256": "1114014ae6168120df70f4835a9ac6d6b11456ac28ffffe72a5ab06b0327171f",
+        "torso_lab": [
+          78.424072265625,
+          -9.0,
+          71.4375
+        ],
+        "role_scores": {
+          "player": 0.3043591380119324,
+          "referee": 0.31783944368362427,
+          "other_person": 0.27434444427490234
+        }
+      },
+      {
+        "frame_idx": 46,
+        "track_id": 224,
+        "bbox_xyxy": [
+          701.8796997070312,
+          413.5229187011719,
+          839.9088134765625,
+          597.273681640625
+        ],
+        "crop": "samples/224.0-0046.jpg",
+        "crop_sha256": "cff2e0bf8f00d9aaaaf29d452006df3ccf9b1b2a58e4f41e500fa360a0255d22",
+        "torso_lab": [
+          64.68505859375,
+          -4.8125,
+          48.484375
+        ],
+        "role_scores": {
+          "player": 0.3092307448387146,
+          "referee": 0.3133919835090637,
+          "other_person": 0.28274214267730713
+        }
+      },
+      {
+        "frame_idx": 66,
+        "track_id": 224,
+        "bbox_xyxy": [
+          579.5941772460938,
+          385.18316650390625,
+          713.5285034179688,
+          575.7496948242188
+        ],
+        "crop": "samples/224.0-0066.jpg",
+        "crop_sha256": "598dbe734dd2506236285ce18e6d5d2a1b529d971211fd48b4b3e6d797d7ee67",
+        "torso_lab": [
+          65.0146484375,
+          -4.203125,
+          41.765625
+        ],
+        "role_scores": {
+          "player": 0.29515576362609863,
+          "referee": 0.30492329597473145,
+          "other_person": 0.2751990556716919
+        }
+      },
+      {
+        "frame_idx": 86,
+        "track_id": 224,
+        "bbox_xyxy": [
+          480.38043212890625,
+          386.4599914550781,
+          609.5581665039062,
+          581.3224487304688
+        ],
+        "crop": "samples/224.0-0086.jpg",
+        "crop_sha256": "785db8f07a67edc43c43bab9b0d0406e79648fc36f3e42d34f30cbbd959ce083",
+        "torso_lab": [
+          67.120361328125,
+          0.5859375,
+          30.46875
+        ],
+        "role_scores": {
+          "player": 0.31230223178863525,
+          "referee": 0.31409409642219543,
+          "other_person": 0.2744423747062683
+        }
+      },
+      {
+        "frame_idx": 106,
+        "track_id": 224,
+        "bbox_xyxy": [
+          558.9322509765625,
+          424.4888000488281,
+          658.8797607421875,
+          615.5632934570312
+        ],
+        "crop": "samples/224.0-0106.jpg",
+        "crop_sha256": "c66af58ef4bf1143eadd49565ae6dd7ba93aa1366430e109b0ddbaf76613b008",
+        "torso_lab": [
+          77.423095703125,
+          -8.59375,
+          53.640625
+        ],
+        "role_scores": {
+          "player": 0.31028157472610474,
+          "referee": 0.31107011437416077,
+          "other_person": 0.29156801104545593
+        }
+      },
+      {
+        "frame_idx": 126,
+        "track_id": 224,
+        "bbox_xyxy": [
+          739.5877685546875,
+          438.7167663574219,
+          798.7451782226562,
+          632.5597534179688
+        ],
+        "crop": "samples/224.0-0126.jpg",
+        "crop_sha256": "43e83882953361f02e1cf2183e780042657a43da7a90b3f4b8c266e6a9ad208f",
+        "torso_lab": [
+          88.5467529296875,
+          -10.953125,
+          67.8671875
+        ],
+        "role_scores": {
+          "player": 0.2643257975578308,
+          "referee": 0.24757766723632812,
+          "other_person": 0.25574976205825806
+        }
+      },
+      {
+        "frame_idx": 146,
+        "track_id": 224,
+        "bbox_xyxy": [
+          959.580322265625,
+          471.3092956542969,
+          1043.9320068359375,
+          669.2598876953125
+        ],
+        "crop": "samples/224.0-0146.jpg",
+        "crop_sha256": "8210d66290b44ad957f70683753c3a0cf036a48bf1c84f612485854c0e2711c9",
+        "torso_lab": [
+          81.298828125,
+          -7.6875,
+          69.375
+        ],
+        "role_scores": {
+          "player": 0.2939261794090271,
+          "referee": 0.28079745173454285,
+          "other_person": 0.2667849659919739
+        }
+      },
+      {
+        "frame_idx": 171,
+        "track_id": 224,
+        "bbox_xyxy": [
+          1143.050537109375,
+          439.4906311035156,
+          1207.6932373046875,
+          655.3782958984375
+        ],
+        "crop": "samples/224.0-0171.jpg",
+        "crop_sha256": "15b6c3244414e13d0f00a5e894af1ff80d42f0418211539127050de57fc2645d",
+        "torso_lab": [
+          88.3544921875,
+          -15.6875,
+          83.078125
+        ],
+        "role_scores": {
+          "player": 0.2758216857910156,
+          "referee": 0.26621752977371216,
+          "other_person": 0.264791876077652
+        }
+      }
+    ],
+    "226.0": [
+      {
+        "frame_idx": 46,
+        "track_id": 226,
+        "bbox_xyxy": [
+          1412.80615234375,
+          381.38262939453125,
+          1489.928466796875,
+          517.6072998046875
+        ],
+        "crop": "samples/226.0-0046.jpg",
+        "crop_sha256": "ba6eef0541e229d54c568758118d9b0f730fac9c65b2d5ce5cfaf581a4c857bc",
+        "torso_lab": [
+          24.102783203125,
+          13.625,
+          -4.65625
+        ],
+        "role_scores": {
+          "player": 0.25250232219696045,
+          "referee": 0.2565152943134308,
+          "other_person": 0.24751219153404236
+        }
+      },
+      {
+        "frame_idx": 66,
+        "track_id": 226,
+        "bbox_xyxy": [
+          1325.5372314453125,
+          347.73956298828125,
+          1412.009765625,
+          494.8348693847656
+        ],
+        "crop": "samples/226.0-0066.jpg",
+        "crop_sha256": "42b9b7d60229178894d231027e14d248f86ecb85d176a7f01d0065db729794e4",
+        "torso_lab": [
+          36.5478515625,
+          14.796875,
+          8.859375
+        ],
+        "role_scores": {
+          "player": 0.26440876722335815,
+          "referee": 0.2531907558441162,
+          "other_person": 0.2429201304912567
+        }
+      },
+      {
+        "frame_idx": 81,
+        "track_id": 226,
+        "bbox_xyxy": [
+          1275.785400390625,
+          340.3451232910156,
+          1328.0394287109375,
+          490.19744873046875
+        ],
+        "crop": "samples/226.0-0081.jpg",
+        "crop_sha256": "f1d747108185dca6be99ce57a9a52c3bfd55cca7ce05501d88866347381a5f61",
+        "torso_lab": [
+          38.604736328125,
+          20.546875,
+          9.484375
+        ],
+        "role_scores": {
+          "player": 0.2712557315826416,
+          "referee": 0.2649950385093689,
+          "other_person": 0.2555786073207855
+        }
+      },
+      {
+        "frame_idx": 101,
+        "track_id": 226,
+        "bbox_xyxy": [
+          1275.9512939453125,
+          376.4928894042969,
+          1369.8311767578125,
+          528.236572265625
+        ],
+        "crop": "samples/226.0-0101.jpg",
+        "crop_sha256": "64608feb36c18621249e3dc820d0a3e5d6fe18c473026d2f397f325d5d8cdfb8",
+        "torso_lab": [
+          46.0968017578125,
+          26.6640625,
+          10.4140625
+        ],
+        "role_scores": {
+          "player": 0.2601127028465271,
+          "referee": 0.27224236726760864,
+          "other_person": 0.25270116329193115
+        }
+      },
+      {
+        "frame_idx": 116,
+        "track_id": 226,
+        "bbox_xyxy": [
+          1326.2012939453125,
+          382.8861083984375,
+          1406.1341552734375,
+          559.0374755859375
+        ],
+        "crop": "samples/226.0-0116.jpg",
+        "crop_sha256": "3f2abe64ca892533b93d8736f73ebd9ce5626966d9b0ecc51ccf6fa277cdcc7b",
+        "torso_lab": [
+          51.385498046875,
+          47.8984375,
+          30.4765625
+        ],
+        "role_scores": {
+          "player": 0.2702728807926178,
+          "referee": 0.294589102268219,
+          "other_person": 0.28013554215431213
+        }
+      },
+      {
+        "frame_idx": 136,
+        "track_id": 226,
+        "bbox_xyxy": [
+          1354.918701171875,
+          422.0355224609375,
+          1418.3045654296875,
+          606.9801635742188
+        ],
+        "crop": "samples/226.0-0136.jpg",
+        "crop_sha256": "21d2ee7bd39cc2acc9e573f2b25a35619ef8362c9153a5ceb77055f92b245ef6",
+        "torso_lab": [
+          46.44775390625,
+          59.1328125,
+          44.09375
+        ],
+        "role_scores": {
+          "player": 0.2639395296573639,
+          "referee": 0.26775556802749634,
+          "other_person": 0.2572901248931885
+        }
+      },
+      {
+        "frame_idx": 151,
+        "track_id": 226,
+        "bbox_xyxy": [
+          1368.9903564453125,
+          445.57232666015625,
+          1439.9808349609375,
+          642.5956420898438
+        ],
+        "crop": "samples/226.0-0151.jpg",
+        "crop_sha256": "88e9aa6e50d480bb297d4bec28dfa6ef1c9622f0e98cbd7e04195ac551795bb2",
+        "torso_lab": [
+          38.8397216796875,
+          49.3515625,
+          36.359375
+        ],
+        "role_scores": {
+          "player": 0.2699005603790283,
+          "referee": 0.26795750856399536,
+          "other_person": 0.26094934344291687
+        }
+      },
+      {
+        "frame_idx": 171,
+        "track_id": 226,
+        "bbox_xyxy": [
+          1376.911376953125,
+          457.4546203613281,
+          1444.3975830078125,
+          662.2598876953125
+        ],
+        "crop": "samples/226.0-0171.jpg",
+        "crop_sha256": "093001c932264968295961c0bd12cc48f75e40014d6f4cc1f2cc6f689513dfb1",
+        "torso_lab": [
+          32.5439453125,
+          50.234375,
+          37.3125
+        ],
+        "role_scores": {
+          "player": 0.29820525646209717,
+          "referee": 0.2959267497062683,
+          "other_person": 0.2813451886177063
+        }
+      }
+    ]
+  },
+  "team_centers_lab": null,
+  "role_model_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "configuration": {
+    "model": "ViT-B-32",
+    "pretrained": "openai",
+    "samples_per_identity": 8,
+    "sample_spacing_frames": 5,
+    "minimum_crop_height": 40,
+    "minimum_crop_width": 12,
+    "minimum_samples": 3,
+    "minimum_role_similarity": 0.2,
+    "minimum_role_margin": 0.012,
+    "minimum_role_agreement": 0.625,
+    "minimum_team_separation_lab": 20.0,
+    "maximum_team_distance_lab": 40.0,
+    "minimum_team_margin_lab": 8.0,
+    "minimum_team_agreement": 0.625,
+    "minimum_team_members": 2,
+    "minimum_torso_pixels": 30,
+    "torso_fraction_xyxy": [
+      0.25,
+      0.2,
+      0.75,
+      0.5
+    ],
+    "role_prompts": {
+      "player": [
+        "a photo of a basketball player wearing a basketball uniform on a basketball court",
+        "a basketball athlete wearing a sleeveless jersey and shorts",
+        "a basketball player playing in a game",
+        "a person wearing a basketball team uniform"
+      ],
+      "referee": [
+        "a photo of a basketball referee officiating a basketball game",
+        "a basketball referee wearing an official referee shirt and black trousers",
+        "a basketball game official standing on the court",
+        "a referee running during a basketball match"
+      ],
+      "other_person": [
+        "a photo of a spectator watching a basketball game from the sideline",
+        "a basketball coach wearing casual clothes beside the court",
+        "a member of staff standing beside a basketball court",
+        "a person sitting in the audience at a basketball game"
+      ]
+    }
+  },
+  "manual_labels_used": false,
+  "evidence_scores_are_probabilities": false
+}

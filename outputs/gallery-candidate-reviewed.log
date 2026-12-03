@@ -1,0 +1,96 @@
+{
+  "split": "development",
+  "reviewed_pairs": 8,
+  "counts": {
+    "correct_merge": 6,
+    "false_merge": 0,
+    "missed_connection": 0,
+    "correct_rejection": 2
+  },
+  "pairs": [
+    {
+      "clip": "attack_clip",
+      "track_ids": [
+        85,
+        106
+      ],
+      "same_person": false,
+      "interpretation": "Whole-ID merge is unsafe: the original player with ID 85 differs from 106; ID 85 is separately reported to change physical person. This does not label every crop pair as different people.",
+      "model_same_identity": false,
+      "outcome": "correct_rejection"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        219,
+        228
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        212,
+        228
+      ],
+      "same_person": false,
+      "model_same_identity": false,
+      "outcome": "correct_rejection"
+    },
+    {
+      "clip": "attack_clip",
+      "track_ids": [
+        88,
+        101
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        214,
+        229
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        218,
+        225
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    },
+    {
+      "clip": "attack_clip2",
+      "track_ids": [
+        222,
+        227
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    },
+    {
+      "clip": "attack_clip",
+      "track_ids": [
+        100,
+        103
+      ],
+      "same_person": true,
+      "model_same_identity": true,
+      "outcome": "correct_merge"
+    }
+  ],
+  "unreviewed_merges": [],
+  "reported_switch_events": 3,
+  "note": "User-reviewed development subset, not held-out whole-video accuracy. Model mappings unchanged."
+}

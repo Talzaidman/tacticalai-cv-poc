@@ -1,0 +1,11 @@
+frame_idx,timestamp_s,track_id,role,foot_x_px,foot_y_px,court_x_m,court_y_m,court_region,position_source,calibration_method,foot_contact_visibility
+149,5.96,97,unknown,328.2566223144531,359.59033203125,,,unknown,unavailable,manual_keyframe,unknown
+149,5.96,101,unknown,114.86749649047852,306.36114501953125,9.522853998081379,10.461315033560313,inside,floor_projection_approximation,manual_keyframe,unknown
+149,5.96,96,unknown,34.3151969909668,229.25704956054688,10.834107025273982,3.258649342681202,inside,floor_projection_approximation,manual_keyframe,unknown
+149,5.96,102,unknown,269.89503479003906,207.83865356445312,4.404000199714875,2.3946843929047823,inside,floor_projection_approximation,manual_keyframe,unknown
+149,5.96,91,unknown,453.9105224609375,281.00323486328125,2.1609809559254076,10.251863204958443,inside,floor_projection_approximation,manual_keyframe,unknown
+149,5.96,104,unknown,497.42491149902344,207.79571533203125,-1.3993185311474803,3.9236614630621784,outside,floor_projection_approximation,manual_keyframe,unknown
+149,5.96,105,unknown,327.69154357910156,270.8990173339844,4.562694777139028,8.854151062464696,inside,floor_projection_approximation,manual_keyframe,unknown
+149,5.96,86,unknown,282.24501037597656,267.3050537109375,5.474121742736459,8.32786658436353,inside,floor_projection_approximation,manual_keyframe,unknown
+149,5.96,89,unknown,382.2647705078125,232.3461456298828,2.3250425992451063,5.752824582096804,inside,floor_projection_approximation,manual_keyframe,unknown
+149,5.96,106,unknown,417.2150421142578,254.90821838378906,2.204905089336622,8.009369516673884,inside,floor_projection_approximation,manual_keyframe,unknown

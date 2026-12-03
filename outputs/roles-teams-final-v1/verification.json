@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "clips": {
+    "attack_clip": {
+      "frames": 150,
+      "observations": 1358,
+      "output_hashes_verified": 11
+    },
+    "attack_clip2": {
+      "frames": 175,
+      "observations": 1894,
+      "output_hashes_verified": 11
+    }
+  },
+  "combined_csv_rows": 3252,
+  "source_measurements_preserved": true,
+  "unknowns_verified": true,
+  "artifact_hashes_verified": true,
+  "evaluation_matches_predictions": true,
+  "http_resources_verified": [
+    "index.html",
+    "schema.json",
+    "experiment.json",
+    "configuration.json",
+    "evaluation.json",
+    "observations.csv",
+    "attack_clip/annotated.mp4",
+    "attack_clip/clean.mp4",
+    "attack_clip/observations.csv",
+    "attack_clip/frames.jsonl",
+    "attack_clip/persons.json",
+    "attack_clip/classification-evidence.json",
+    "attack_clip/metadata.json",
+    "attack_clip/review-data.json",
+    "attack_clip2/annotated.mp4",
+    "attack_clip2/clean.mp4",
+    "attack_clip2/observations.csv",
+    "attack_clip2/frames.jsonl",
+    "attack_clip2/persons.json",
+    "attack_clip2/classification-evidence.json",
+    "attack_clip2/metadata.json",
+    "attack_clip2/review-data.json"
+  ],
+  "accuracy_claim": null
+}

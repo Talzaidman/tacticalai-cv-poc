@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "frames": 175,
+    "sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96"
+  },
+  "source_frames_sha256": "42d6198c1554c66c2b4fd94531907c6b0a64d58963e996cbc4da1192158ddeb4",
+  "source_metadata_sha256": "f7aa409674a5eec1eb1f4b5f32fa8f1e0cb66b0ac4204ec61dcb92f116e82132",
+  "masks_sha256": "5ad69a3661b2c813c8859111095471182e323cc0a9d07fc0b834a40f35bf7946",
+  "counts": {
+    "original_tracks": 1894,
+    "raw_detections": 6187,
+    "represented_detections": 1894,
+    "added_unlinked": 3555,
+    "added_detector_unlinked": 3555,
+    "added_segmentation_unlinked": 0,
+    "added_unlinked_with_mask": 2754,
+    "masks_recovered_on_original": 55,
+    "fallback_boxes": 801,
+    "suppressed_duplicates": 47,
+    "rejected_outside": 691
+  },
+  "output_observations": 5449,
+  "annotated_frames_decoded": 175,
+  "packaging_processing_s": 32.99304889999985,
+  "identity_role_team_position_measurements_preserved": true,
+  "artifacts_sha256": {
+    "annotated.mp4": "06cfb746c0e9ab71427e7937386123a105aa5c967b082140e308eff0654024a6",
+    "frame-0000.jpg": "273a934f95353617dfe960a9e6be20f870c128c2eeb0c7b8694a98ec4815466f",
+    "frame-0055.jpg": "5911b65fcaf95702d17cf667514a972d122d7eb8f1e38c0d135d106b1fed3b07",
+    "frame-0112.jpg": "737c3ce9dc32f7dbd77dfa16943e34a23bf70463b0efca1e3c20e629852828e1",
+    "frames.jsonl": "ec5c3e30c01d6ffc523e97f88bdbded3571023432f26b891b30cb8d45d1a5eea",
+    "observations.csv": "7ef6c4273e49642bef3d5a3ec4bf4da303f25a42f3feb4efe3b25e7adf98730e"
+  }
+}

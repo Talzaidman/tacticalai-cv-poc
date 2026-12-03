@@ -1,0 +1,62 @@
+{
+  "scope": "Small development-clip spot check; not held-out-video validation.",
+  "labels_sha256": "157a50f0ba6c29945d978d219bfe4e6e4664a24a578a53c8e006d48f048b06ee",
+  "prediction_files_sha256": {
+    "attack_clip": "1f81943aa5025cbf23959950819b9ef15ee4b63c6c405b255fd86f864c49c3bf",
+    "attack_clip2": "e5fea50c361763d0409c4825e80dc62305439c8734886bca228c46c66a502345"
+  },
+  "labels_used_for_inference": false,
+  "uncertain_labels_excluded": 0,
+  "role": {
+    "labeled_observations": 41,
+    "correct": 5,
+    "classified": 5,
+    "accuracy_including_abstentions": 0.12195121951219512,
+    "accuracy_when_classified": 1.0,
+    "confusion": [
+      {
+        "truth": "player",
+        "predicted": "unknown",
+        "count": 29
+      },
+      {
+        "truth": "referee",
+        "predicted": "unknown",
+        "count": 5
+      },
+      {
+        "truth": "player",
+        "predicted": "player",
+        "count": 2
+      },
+      {
+        "truth": "other_person",
+        "predicted": "unknown",
+        "count": 2
+      },
+      {
+        "truth": "referee",
+        "predicted": "referee",
+        "count": 3
+      }
+    ]
+  },
+  "team": {
+    "labeled_player_observations": 31,
+    "correct": 0,
+    "assigned": 0,
+    "accuracy_including_abstentions": 0.0,
+    "accuracy_when_assigned": null,
+    "evaluation_only_permutation": {
+      "attack_clip": {
+        "A": "dark",
+        "B": "light"
+      },
+      "attack_clip2": {
+        "A": "dark",
+        "B": "light"
+      }
+    }
+  },
+  "summary": "Development-clip visual spot check: roles 5/41 correct including unknowns (5 assigned); teams 0/31 correct including unknowns (0 assigned). Anonymous team labels are matched by permutation for scoring only. Small, correlated samples from previously used clips; no held-out-video accuracy claim."
+}

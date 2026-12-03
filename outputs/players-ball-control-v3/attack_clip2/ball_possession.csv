@@ -1,0 +1,176 @@
+frame_idx,timestamp_s,ball_state,ball_x,ball_y,measured_x,measured_y,ball_confidence,ball_segment,ball_position_source,ball_court_xy_m,control_status,controller_person_id,controller_track_id,control_score,control_reason,control_evidence_source,control_support_measurements,controller_floor_xy_m
+0,0.0,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+1,0.04,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+2,0.08,detected,457.0,704.5,457.0,704.5,0.3258031904697418,1,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+3,0.12,predicted,498.0,699.25,,,,1,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+4,0.16,predicted,539.0,694.0,,,,1,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+5,0.2,predicted,580.0,688.75,,,,1,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+6,0.24,predicted,621.0,683.5,,,,1,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+7,0.28,predicted,662.0,678.25,,,,1,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+8,0.32,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+9,0.36,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+10,0.4,detected,377.0,692.5,377.0,692.5,0.5626139044761658,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+11,0.44,detected,389.2493136582018,693.8753431708991,390.0,693.5,0.7792209386825562,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+12,0.48,detected,412.1677533244622,698.6116229661712,415.5,699.5,0.7357468008995056,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+13,0.52,detected,439.2167432548657,702.4195742366113,442.5,702.5,0.7542130351066589,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+14,0.56,detected,458.72333093193686,706.3850882385357,457.0,706.5,0.7935362458229065,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+15,0.6,detected,478.6412515098678,715.4729821849693,478.0,718.0,0.7914028167724609,2,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+16,0.64,detected,496.7001108677694,730.7993804451813,495.5,735.0,0.7787265181541443,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+17,0.68,detected,510.91550201110965,759.8926331587015,508.5,768.5,0.6649499535560608,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+18,0.72,detected,523.4282621297331,790.3943116865587,521.5,795.0,0.7939245104789734,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+19,0.76,detected,524.7991701724795,798.026380502715,518.5,789.0,0.8137848377227783,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+20,0.8,detected,518.5693282137989,781.7481402513574,512.0,766.0,0.8264514803886414,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+21,0.84,detected,508.40713138569527,755.5186940778595,503.5,743.5,0.8239730000495911,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+22,0.88,detected,499.2479696317851,730.7606213380982,497.5,726.0,0.8085501194000244,2,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+23,0.92,detected,496.95527657951544,713.5141335296066,499.5,715.0,0.8157154321670532,2,measurement_filtered,,estimated_control,221.0,221,0.44191897508849576,wrist_and_temporal_support,current_measurement_window,3,"[4.487175487221922, 10.839183659264451]"
+24,0.96,detected,502.5180040344559,706.0586419834482,507.5,711.5,0.7561979293823242,2,measurement_filtered,,estimated_control,221.0,221,0.49838876687430733,wrist_and_temporal_support,current_measurement_window,4,"[4.676088943518083, 10.904302211427856]"
+25,1.0,detected,514.9078045547694,701.9109604688516,520.5,706.0,0.7365450263023376,2,measurement_filtered,,estimated_control,221.0,221,0.5298970823360645,wrist_and_temporal_support,current_measurement_window,4,"[4.867616459955447, 10.973979395018821]"
+26,1.04,detected,529.4193623082969,697.6781667129503,533.0,699.5,0.39880260825157166,2,measurement_filtered,,estimated_control,221.0,221,0.4599101991858217,wrist_and_temporal_support,current_measurement_window,5,"[5.058457508690567, 11.035268760096777]"
+27,1.08,detected,549.2702811919709,694.605385131708,553.5,696.0,0.33919087052345276,2,measurement_filtered,,estimated_control,221.0,221,0.46003094815203616,wrist_and_temporal_support,current_measurement_window,6,"[5.247090829813078, 11.082049355767756]"
+28,1.12,detected,567.0705129244816,694.4465774948219,568.0,696.5,0.6248168349266052,2,measurement_filtered,,estimated_control,221.0,221,0.5156631173418069,wrist_and_temporal_support,current_measurement_window,7,"[5.433655770002972, 11.114694430221016]"
+29,1.16,detected,584.3364495982082,697.5008393898152,584.5,700.0,0.8151232004165649,2,measurement_filtered,,estimated_control,221.0,221,0.40283128270526314,wrist_and_temporal_support,current_measurement_window,8,"[5.619336088356396, 11.137318606123142]"
+30,1.2,detected,602.8287342109613,711.8601654848151,603.5,718.5,0.8361859917640686,2,measurement_filtered,,estimated_control_continuity,221.0,221,0.1824430765070727,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,8,"[5.806143503221699, 11.157927299211869]"
+31,1.24,detected,622.581012202583,737.4901370964369,623.5,746.0,0.7963321208953857,2,measurement_filtered,,estimated_control_continuity,221.0,221,0.1824430765070727,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,8,"[5.996548344315638, 11.186808080434632]"
+32,1.28,detected,641.8274080621061,767.1576513476033,642.0,773.0,0.8012653589248657,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+33,1.32,detected,660.6349174070435,800.5333974146023,660.5,805.0,0.7215597629547119,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+34,1.36,detected,667.7506813821535,800.3127258920039,662.0,786.0,0.6920055150985718,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+35,1.4,detected,668.3105202923729,779.5282248782805,662.5,763.0,0.8596911430358887,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+36,1.44,detected,665.0208466174121,753.2194908097567,660.5,743.0,0.8397213220596313,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+37,1.48,detected,661.9523733078136,728.4215517176168,660.0,724.5,0.847954511642456,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+38,1.52,detected,660.569448114568,707.4331892285527,660.5,707.5,0.8451299071311951,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+39,1.56,detected,659.7550164016043,691.170193011488,660.0,693.5,0.7906531095504761,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+40,1.6,detected,659.2417981170344,681.6549314052896,659.5,686.0,0.8564479351043701,2,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+41,1.64,detected,659.5046901245872,677.4406365600164,660.0,682.0,0.8070278167724609,2,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+42,1.68,detected,661.4537925986145,677.7306453559127,662.5,682.0,0.8261446952819824,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+43,1.72,detected,664.8292240468711,680.7341839657869,666.0,684.0,0.8304011821746826,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+44,1.76,detected,669.7261530106406,684.931148131916,671.0,687.0,0.8483762741088867,2,measurement_filtered,,estimated_control,221.0,221,0.6041751971576884,wrist_and_temporal_support,current_measurement_window,3,"[9.037086754837581, 11.534850044148738]"
+45,1.8,detected,678.8585625078836,688.4077949141581,681.5,689.0,0.8206069469451904,2,measurement_filtered,,estimated_control,221.0,221,0.6795059806386257,wrist_and_temporal_support,current_measurement_window,4,"[9.270693851275473, 11.612112826302415]"
+46,1.84,detected,691.8961292895235,692.7896675838929,695.0,693.5,0.8419756293296814,2,measurement_filtered,,estimated_control,221.0,221,0.523664343088875,wrist_and_temporal_support,current_measurement_window,5,"[9.506231181037274, 11.693595388149916]"
+47,1.88,detected,706.7176099488534,697.8474337684469,709.0,698.5,0.837143063545227,2,measurement_filtered,,estimated_control,221.0,221,0.6163717734777738,wrist_and_temporal_support,current_measurement_window,6,"[9.74311183790527, 11.777855060235888]"
+48,1.92,detected,723.1675683865195,704.450636402285,725.0,705.5,0.8439465761184692,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+49,1.96,detected,743.3491902589445,718.4317472151462,746.0,722.5,0.705047070980072,2,measurement_filtered,,estimated_control,221.0,221,0.5877097938535674,wrist_and_temporal_support,current_measurement_window,7,"[10.443293708269595, 11.958482578812147]"
+50,2.0,detected,763.3702418323084,742.9963136581669,764.5,750.0,0.8541552424430847,2,measurement_filtered,,estimated_control,221.0,221,0.6130026494922625,wrist_and_temporal_support,current_measurement_window,7,"[10.659555076561803, 11.905457533307386]"
+51,2.04,detected,782.4454511576855,775.1269753911024,782.5,782.0,0.8569394946098328,2,measurement_filtered,,estimated_control,221.0,221,0.41620758872697117,wrist_and_temporal_support,current_measurement_window,7,"[10.877187606316173, 11.851824722097621]"
+52,2.08,detected,801.1537045543669,813.7224149850198,801.0,820.0,0.7381827235221863,2,measurement_filtered,,estimated_control_continuity,221.0,221,0.19258154178947018,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,7,"[11.097341044697078, 11.797329008623379]"
+53,2.12,interpolated,808.059053988358,820.8857507865973,,,,2,offline_linear_interpolation,,unknown,,,,owner_not_near_ball,none,0,
+54,2.16,detected,814.964403422349,828.0490865881749,810.5,818.5,0.8388190865516663,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+55,2.2,detected,812.5246722087093,806.9772027475088,807.5,792.5,0.5827358365058899,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+56,2.24,detected,807.1255986442247,782.7664325063582,803.0,773.5,0.3854222893714905,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+57,2.28,detected,803.8356104538765,757.6096669631842,803.0,753.0,0.7117764949798584,2,measurement_filtered,,estimated_control,221.0,221,0.431209254178615,wrist_and_temporal_support,current_measurement_window,4,"[12.217360321844069, 11.565322021497296]"
+58,2.32,detected,802.7940369684047,740.6386118187206,803.5,742.5,0.40518561005592346,2,measurement_filtered,,estimated_control_continuity,221.0,221,0.0903006139074456,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,4,"[12.43857616296301, 11.540651408754695]"
+59,2.36,interpolated,807.0379780122635,731.1059419798605,,,,2,offline_linear_interpolation,,estimated_control_continuity,221.0,221,0.5627201510870902,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,3,"[12.659597332543408, 11.522438652874692]"
+60,2.4,detected,811.2819190561223,721.5732721410003,813.5,725.0,0.7452022433280945,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+61,2.44,detected,817.2989003183663,718.8181248938176,818.5,722.5,0.8129165768623352,2,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+62,2.48,detected,825.3624058450581,716.7143813388112,827.0,719.0,0.7724364399909973,2,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+63,2.52,interpolated,839.7407801326735,713.0097881459376,,,,2,offline_linear_interpolation,,unknown,,,,no_supported_controller,none,0,
+64,2.56,detected,854.119154420289,709.305194953064,857.0,709.5,0.29690295457839966,2,measurement_filtered,,estimated_control,221.0,221,0.5924931985237705,wrist_and_temporal_support,current_measurement_window,3,"[14.214151992303284, 11.270113661486546]"
+65,2.6,detected,871.5902987653409,706.5411401397927,873.5,707.0,0.2805412709712982,2,measurement_filtered,,estimated_control,221.0,221,0.644941777646831,wrist_and_temporal_support,current_measurement_window,4,"[14.52278294860323, 11.341728388690239]"
+66,2.64,detected,894.3871520603896,709.1447802617355,898.0,712.0,0.5981690287590027,2,measurement_filtered,,estimated_control,221.0,221,0.4841329175306557,wrist_and_temporal_support,current_measurement_window,5,"[14.831224112583133, 11.41471889312173]"
+67,2.68,detected,917.6530425561899,717.8058670776462,919.5,722.0,0.6511692404747009,2,measurement_filtered,,estimated_control,221.0,221,0.4806366018468893,wrist_and_temporal_support,current_measurement_window,5,"[15.138117811479155, 11.487865059525602]"
+68,2.72,interpolated,945.6335114477848,741.6207809889602,,,,2,offline_linear_interpolation,,estimated_control_continuity,221.0,221,0.6268130890417465,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,5,"[15.440521077123053, 11.557978572001723]"
+69,2.76,detected,973.6139803393797,765.4356949002743,976.0,772.5,0.25077226758003235,2,measurement_filtered,,estimated_control_continuity,221.0,221,0.281992152606947,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,5,"[15.73503114487305, 11.620884958969006]"
+70,2.8,predicted,1000.6374019042519,786.4170720966856,,,,2,kalman_extrapolation,,estimated_control_continuity,221.0,221,0.1432183671774279,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,5,"[16.019369788134302, 11.672306104802027]"
+71,2.84,predicted,1027.660823469124,807.398449293097,,,,2,kalman_extrapolation,,unknown,,,,owner_not_near_ball,none,0,
+72,2.88,predicted,1054.684245033996,828.3798264895083,,,,2,kalman_extrapolation,,unknown,,,,continuity_expired,none,0,
+73,2.92,predicted,1081.707666598868,849.3612036859197,,,,2,kalman_extrapolation,,unknown,,,,continuity_expired,none,0,
+74,2.96,predicted,1108.73108816374,870.342580882331,,,,2,kalman_extrapolation,,unknown,,,,continuity_expired,none,0,
+75,3.0,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+76,3.04,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+77,3.08,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+78,3.12,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+79,3.16,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+80,3.2,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+81,3.24,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+82,3.28,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+83,3.32,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+84,3.36,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+85,3.4,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+86,3.44,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+87,3.48,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+88,3.52,detected,1064.5,533.0,1064.5,533.0,0.2798195481300354,3,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+89,3.56,detected,1065.2117364447495,526.5027453671929,1068.0,523.5,0.5987002849578857,3,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+90,3.6,detected,1062.3225999096596,524.091451370448,1062.0,524.5,0.3544967472553253,3,measurement_filtered,,estimated_control,211.0,211,0.5836646591080625,wrist_and_temporal_support,current_measurement_window,3,"[21.72097989063092, 7.431041570690465]"
+91,3.64,interpolated,1059.9553445734996,513.3665675947626,,,,3,offline_linear_interpolation,,estimated_control_continuity,211.0,211,0.5020158362427847,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,3,"[21.84336678610652, 7.513430067261401]"
+92,3.68,interpolated,1057.5880892373393,502.64168381907723,,,,3,offline_linear_interpolation,,estimated_control_continuity,211.0,211,0.4687836379440549,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,3,"[21.96022110037058, 7.591680416222567]"
+93,3.72,interpolated,1055.220833901179,491.91680004339185,,,,3,offline_linear_interpolation,,unknown,,,,ambiguous_continuity,none,0,
+94,3.76,interpolated,1052.853578565019,481.19191626770646,,,,3,offline_linear_interpolation,,unknown,,,,ambiguous_continuity,none,0,
+95,3.8,detected,1050.4863232288587,470.4670324920211,1050.5,469.5,0.4329352080821991,3,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+96,3.84,detected,1047.6951885812678,469.2832064351312,1047.5,474.0,0.5817859172821045,3,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+97,3.88,predicted,1045.117834576862,462.93330377928567,,,,3,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+98,3.92,predicted,1042.540480572456,456.5834011234401,,,,3,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+99,3.96,predicted,1039.9631265680503,450.2334984675946,,,,3,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+100,4.0,predicted,1037.3857725636444,443.88359581174905,,,,3,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+101,4.04,predicted,1034.8084185592386,437.5336931559035,,,,3,kalman_extrapolation,,unknown,,,,no_supported_controller,none,0,
+102,4.08,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+103,4.12,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+104,4.16,detected,1110.0,760.0,1110.0,760.0,0.502091646194458,4,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+105,4.2,interpolated,1115.0014673001679,745.623742314142,,,,4,offline_linear_interpolation,,unknown,,,,no_supported_controller,none,0,
+106,4.24,interpolated,1120.0029346003355,731.2474846282839,,,,4,offline_linear_interpolation,,unknown,,,,no_supported_controller,none,0,
+107,4.28,detected,1125.0044019005031,716.8712269424259,1124.0,715.5,0.5674355030059814,4,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+108,4.32,detected,1121.8368001833144,691.8428181113318,1118.5,687.5,0.7574441432952881,4,measurement_filtered,,estimated_control,221.0,221,0.5419656482370642,wrist_and_temporal_support,current_measurement_window,3,"[21.893741213230072, 12.56998283373018]"
+109,4.36,detected,1107.930536499859,664.5218166258966,1101.0,661.0,0.7364559769630432,4,measurement_filtered,,estimated_control,221.0,221,0.48132367492570255,wrist_and_temporal_support,current_measurement_window,4,"[21.91825386676021, 12.556390807099868]"
+110,4.4,detected,1084.8669011372263,637.1054329317428,1077.5,635.5,0.7496429681777954,4,measurement_filtered,,estimated_control,221.0,221,0.6189308979082269,wrist_and_temporal_support,current_measurement_window,5,"[21.9390005041105, 12.545252400853984]"
+111,4.44,detected,1063.8710337171558,618.1805121095266,1061.5,621.5,0.8267362713813782,4,measurement_filtered,,estimated_control,221.0,221,0.4651218779681049,wrist_and_temporal_support,current_measurement_window,6,"[21.95589587050878, 12.53920049526979]"
+112,4.48,detected,1049.0884363429607,600.7467239761447,1051.0,603.0,0.6885094046592712,4,measurement_filtered,,estimated_control,221.0,221,0.43401292288153986,wrist_and_temporal_support,current_measurement_window,7,"[21.96850098947494, 12.543570753651508]"
+113,4.52,detected,1037.2108816322354,590.4814321374247,1039.5,595.0,0.31335994601249695,4,measurement_filtered,,estimated_control_continuity,221.0,221,0.3339110887341469,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,7,"[21.977113842948814, 12.56291524612023]"
+114,4.56,detected,1026.0881264546745,578.0109392935874,1027.5,579.0,0.7243935465812683,4,measurement_filtered,,estimated_control_continuity,221.0,221,0.14808804455032484,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,6,"[21.98363964267975, 12.597437279196251]"
+115,4.6,detected,1017.919344812249,572.9460343065919,1020.0,577.0,0.7980537414550781,4,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+116,4.64,detected,1010.9623342646066,572.4363637379436,1012.5,576.5,0.5989224910736084,4,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+117,4.68,detected,1002.8577250492644,573.4211160176679,1003.0,576.0,0.8606561422348022,4,measurement_filtered,,estimated_control,211.0,211,0.3669761031338718,wrist_and_temporal_support,current_measurement_window,3,"[24.250779393307482, 6.85868807493596]"
+118,4.72,detected,993.1938856800082,576.3694047420737,992.5,578.5,0.8329190611839294,4,measurement_filtered,,estimated_control,211.0,211,0.5109989802321842,wrist_and_temporal_support,current_measurement_window,4,"[24.339493003951194, 6.841658361304651]"
+119,4.76,detected,985.067876638609,580.1326089889749,985.5,581.5,0.8183386921882629,4,measurement_filtered,,unknown,,,,ambiguous_people,none,0,
+120,4.8,detected,976.8485183596259,585.9011332025501,977.0,587.5,0.7898311018943787,4,measurement_filtered,,estimated_control,210.0,210,0.6123265694819197,wrist_and_temporal_support,current_measurement_window,3,"[22.20141817992486, 9.890592034318852]"
+121,4.84,detected,969.5048593214169,595.4378458413894,970.0,598.0,0.6794135570526123,4,measurement_filtered,,estimated_control,210.0,210,0.6090757948851578,wrist_and_temporal_support,current_measurement_window,4,"[22.308247545183153, 9.962305557926788]"
+122,4.88,detected,973.0001479377423,609.9240724540633,978.5,613.5,0.7754017114639282,4,measurement_filtered,,estimated_control,210.0,210,0.7089213240970522,wrist_and_temporal_support,current_measurement_window,5,"[22.40265634286624, 10.05201614999756]"
+123,4.92,detected,985.9118574408872,630.101313173384,993.0,634.5,0.780337393283844,4,measurement_filtered,,estimated_control,210.0,210,0.7330643581914634,wrist_and_temporal_support,current_measurement_window,6,"[22.484793231023197, 10.154334794256908]"
+124,4.96,detected,1002.4873543689647,652.4426202075849,1007.5,655.5,0.47017645835876465,4,measurement_filtered,,estimated_control,210.0,210,0.6071982243960846,wrist_and_temporal_support,current_measurement_window,7,"[22.556641103206147, 10.26049726642376]"
+125,5.0,predicted,1014.3688381406662,671.9208920252569,,,,4,kalman_extrapolation,,unknown,,,,ambiguous_continuity,none,0,
+126,5.04,predicted,1026.2503219123676,691.3991638429288,,,,4,kalman_extrapolation,,estimated_control_continuity,210.0,210,0.6089507574495238,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,7,"[22.680405387664813, 10.460552255321417]"
+127,5.08,predicted,1038.131805684069,710.8774356606008,,,,4,kalman_extrapolation,,unknown,,,,ambiguous_continuity,none,0,
+128,5.12,predicted,1050.0132894557703,730.3557074782727,,,,4,kalman_extrapolation,,unknown,,,,ambiguous_continuity,none,0,
+129,5.16,predicted,1061.8947732274717,749.8339792959447,,,,4,kalman_extrapolation,,unknown,,,,continuity_expired,none,0,
+130,5.2,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+131,5.24,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+132,5.28,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+133,5.32,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+134,5.36,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+135,5.4,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+136,5.44,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+137,5.48,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+138,5.52,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+139,5.56,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+140,5.6,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+141,5.64,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+142,5.68,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+143,5.72,none,,,,,,,unknown,,unknown,,,,ball_unavailable,none,0,
+144,5.76,detected,1045.5,611.0,1045.5,611.0,0.8153040409088135,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+145,5.8,detected,1045.6072409059711,593.6246568291009,1045.5,594.0,0.831226646900177,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+146,5.84,detected,1047.5028922406586,578.685376786097,1048.0,579.5,0.3357987701892853,5,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+147,5.88,detected,1050.0114790010693,564.3545415477714,1050.5,565.0,0.746732234954834,5,measurement_filtered,,unknown,,,,pending_temporal_support,none,0,
+148,5.92,detected,1051.3009025406911,553.8855790566959,1051.0,556.0,0.6931043863296509,5,measurement_filtered,,estimated_control,224.0,224,0.6353194484513879,wrist_and_temporal_support,current_measurement_window,3,"[25.159620869951805, 6.420900581407378]"
+149,5.96,detected,1052.965586891537,546.4880920184772,1053.0,549.0,0.5686122179031372,5,measurement_filtered,,estimated_control,224.0,224,0.42325774681772266,wrist_and_temporal_support,current_measurement_window,4,"[25.236990136975994, 6.527636815617612]"
+150,6.0,interpolated,1058.9250928095696,550.0102870482867,,,,5,offline_linear_interpolation,,estimated_control_continuity,224.0,224,0.5846754402740273,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,4,"[25.306925150563046, 6.637091149147476]"
+151,6.04,detected,1064.8845987276022,553.5324820780963,1066.5,558.5,0.6288167834281921,5,measurement_filtered,,estimated_control,224.0,224,0.5769790406740902,wrist_and_temporal_support,current_measurement_window,5,"[25.372174349196012, 6.740365132900615]"
+152,6.08,detected,1073.5073354640585,564.325366915082,1075.0,568.5,0.31594184041023254,5,measurement_filtered,,estimated_control,224.0,224,0.7125686605284182,wrist_and_temporal_support,current_measurement_window,6,"[25.435056188359244, 6.830176360595299]"
+153,6.12,detected,1083.5241546672216,571.8549325242302,1085.0,572.5,0.5662601590156555,5,measurement_filtered,,estimated_control,224.0,224,0.653160713746405,wrist_and_temporal_support,current_measurement_window,7,"[25.496770000874776, 6.902291407871746]"
+154,6.16,detected,1096.1052407430682,568.7999684319727,1098.0,564.0,0.7128743529319763,5,measurement_filtered,,estimated_control,224.0,224,0.6778704689710502,wrist_and_temporal_support,current_measurement_window,8,"[25.557732972997183, 6.95509520916063]"
+155,6.2,interpolated,1097.114907065973,541.2634270362678,,,,5,offline_linear_interpolation,,estimated_control_continuity,224.0,224,0.561107442238059,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,8,"[25.618390525574046, 6.9883849480559945]"
+156,6.24,detected,1098.1245733888777,513.7268856405628,1094.5,503.0,0.7653971910476685,5,measurement_filtered,,estimated_control_continuity,224.0,224,0.3855898489396019,bounded_continuity_from_measured_support,recent_wrist_measurement_memory,7,"[25.679572123065014, 7.002536278402244]"
+157,6.28,detected,1095.0174445561345,486.70977781040716,1092.5,485.0,0.7514301538467407,5,measurement_filtered,,estimated_control,224.0,224,0.4920484533568617,wrist_and_temporal_support,current_measurement_window,7,"[25.742366189826956, 6.998365279712831]"
+158,6.32,detected,1090.5226231636884,465.56116140028576,1088.5,467.5,0.8286308646202087,5,measurement_filtered,,estimated_control,224.0,224,0.7300064036774829,wrist_and_temporal_support,current_measurement_window,7,"[25.80785927676632, 6.977581462417466]"
+159,6.36,detected,1086.6214585910839,443.2092504595746,1086.0,443.5,0.4212358891963959,5,measurement_filtered,,estimated_control,224.0,224,0.6594094675172287,wrist_and_temporal_support,current_measurement_window,7,"[25.876622781464086, 6.943436216825993]"
+160,6.4,detected,1084.1107693580302,422.5517945225099,1084.5,423.5,0.7343490719795227,5,measurement_filtered,,estimated_control,224.0,224,0.45545537064081365,wrist_and_temporal_support,current_measurement_window,8,"[25.947814060792126, 6.90148626348547]"
+161,6.44,detected,1087.8101694839547,399.9897568075114,1091.0,399.5,0.7948558330535889,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+162,6.48,detected,1093.5494123305994,382.6730264778733,1096.0,385.0,0.7339246869087219,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+163,6.52,interpolated,1101.44298318669,373.0006574334433,,,,5,offline_linear_interpolation,,unknown,,,,no_supported_controller,none,0,
+164,6.56,detected,1109.3365540427808,363.3282883890133,1111.0,367.0,0.34926262497901917,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+165,6.6,detected,1119.276916185193,362.0480838855465,1120.5,366.5,0.623298168182373,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+166,6.64,detected,1129.9767513829925,368.7418002977465,1131.0,375.0,0.26198065280914307,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+167,6.68,detected,1164.5577482319534,365.14317078892657,1176.5,363.0,0.34185951948165894,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+168,6.72,detected,1178.5327137565644,362.1683831765283,1174.0,361.5,0.3216753304004669,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+169,6.76,detected,1180.4311164407543,361.62612711062025,1172.5,362.5,0.34407857060432434,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+170,6.8,detected,1170.7553134023387,350.33020896591444,1161.5,345.5,0.600105881690979,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+171,6.84,interpolated,1174.4264805260211,351.9805473155844,,,,5,offline_linear_interpolation,,unknown,,,,no_supported_controller,none,0,
+172,6.88,interpolated,1178.0976476497033,353.63088566525425,,,,5,offline_linear_interpolation,,unknown,,,,no_supported_controller,none,0,
+173,6.92,detected,1181.7688147733857,355.28122401492413,1183.0,357.5,0.5856465697288513,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,
+174,6.96,detected,1180.6762711136257,360.8117192249063,1178.5,362.5,0.4647684693336487,5,measurement_filtered,,unknown,,,,no_contact_or_relative_motion,none,0,

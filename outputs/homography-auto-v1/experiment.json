@@ -1,0 +1,72 @@
+{
+  "status": "complete",
+  "parameters": {
+    "command": "benchmark",
+    "models": "models",
+    "output": "outputs\\homography-auto-v1",
+    "tracking_root": "outputs\\occlusion-20261015T204150Z-029a7a35\\reid",
+    "probability": 0.3,
+    "interval": 5
+  },
+  "versions": {
+    "torch": "2.12.1",
+    "ultralytics": "8.4.158",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6"
+  },
+  "model_assets": {
+    "assets": {
+      "kalicalib/model_resnet.py": {
+        "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/kalicalib/model_resnet.py",
+        "sha256": "22a0a90f3804aee6461e0bba59758c36f6f76ef197bd0abe00c9907f9e6ec594"
+      },
+      "kalicalib/model_test.pth": {
+        "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/models/model_test.pth",
+        "sha256": "d3718c40a06cbaf6beb14b669755866b2d7766a9258d431f44521a208951752c"
+      },
+      "kalicalib/LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/LICENSE.txt",
+        "sha256": "553c75035cad4b13f6c6238157ffdd40e21c949d7e5e9372d7c630e1b3bb7dcc"
+      },
+      "court-keypoints/best.pt": {
+        "url": "https://huggingface.co/koppolusameer/yolo11n-basketball-court-keypoints/resolve/6cb899251439982067a81baa225b33f45f335981/best.pt",
+        "sha256": "68e5faf5fb5388cf83477238abe22e9824a69fb33a4cf34f79ab61858f410064"
+      }
+    },
+    "licenses": {
+      "kalicalib": "CeCILL-2.1; see kalicalib/LICENSE.txt",
+      "yolo_court": "AGPL-3.0 (model card)",
+      "yolo_training_dataset": "CC BY 4.0 (dataset export)"
+    }
+  },
+  "source_sha256": {
+    "auto_calibration.py": "6687bc803d2a67f5637d0e33310def732ea7d390eb02b1e179b4fbfafb65656a",
+    "auto_calibration_cli.py": "4b51e2214b32930a8f38f7dfbf728b666b9ac9ad6907acfad6e319f23c74e19e",
+    "calibration.py": "17ff2c218f9406a0610dbcd9daff29dbcbada44c0cb9cd327fe7b7c3f5df12e5",
+    "court.py": "67f1d93c3c2dba6c9ea6d17c5f0d4ac68a678ea9cd21d246645017cb003ff2d7",
+    "minimap.py": "b6a17b19b391ea64af08d3e737cef04a84f953646cc22e70d94792c9a0423c26"
+  },
+  "device": "cpu",
+  "threads": 4,
+  "manual_coordinates_used_for_inference": false,
+  "kalicalib_input": [
+    960,
+    540
+  ],
+  "yolo_imgsz": 640,
+  "fit_gates": {
+    "ransac_px_at_960": 8,
+    "min_inliers": 8,
+    "min_ratio": 0.4,
+    "min_support_fraction": 0.005
+  },
+  "temporal": {
+    "interval": 5,
+    "max_flow_age": 4,
+    "forward_backward_px": 1.5,
+    "min_flow_inliers": 12,
+    "min_flow_ratio": 0.6,
+    "cut_mean_absdiff": 45
+  },
+  "notes": "Every-frame detector baseline plus hybrid selects periodic detections/flow. Runtime of the combined experiment is not deployed hybrid throughput. No retraining."
+}

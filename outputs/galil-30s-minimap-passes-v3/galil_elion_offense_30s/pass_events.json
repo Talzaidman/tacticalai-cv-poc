@@ -1,0 +1,874 @@
+{
+  "configuration": {
+    "minimum_control_s": 0.12,
+    "minimum_flight_s": 0.12,
+    "maximum_flight_s": 2.0,
+    "minimum_court_distance_m": 0.9,
+    "minimum_measured_ball_fraction": 0.15,
+    "minimum_visible_ball_fraction": 0.5,
+    "endpoint_hold_s": 0.35,
+    "maximum_endpoint_interpolation_s": 0.5
+  },
+  "events": [
+    {
+      "event_id": "pass-0001",
+      "source_player_id": "galil_elion_offense_30s:S2-T22",
+      "target_player_id": "galil_elion_offense_30s:S2-T5",
+      "team_id": "A",
+      "release_frame": 246,
+      "receive_frame": 290,
+      "display_end_frame": 307,
+      "start_xy_m": [
+        4.43553790689512,
+        6.471931436576921
+      ],
+      "end_xy_m": [
+        1.194026021168674,
+        14.742571002134326
+      ],
+      "source_position_frame": 245,
+      "target_position_frame": 290,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          245
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "bounded_same_identity_interpolation",
+        "anchor_frames": [
+          288,
+          310
+        ],
+        "identity_segment_id": "galil_elion_offense_30s:S2-T5",
+        "interpolation_span_s": 0.44,
+        "offline_future_frames_used": true
+      },
+      "court_distance_m": 8.883179505597612,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "interpolated_endpoint"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0002",
+      "source_player_id": "galil_elion_offense_30s:S2-T2",
+      "target_player_id": "galil_elion_offense_30s:S2-T40",
+      "team_id": "B",
+      "release_frame": 541,
+      "receive_frame": 609,
+      "display_end_frame": 626,
+      "start_xy_m": [
+        3.3481532187360865,
+        12.61315047931019
+      ],
+      "end_xy_m": [
+        22.19374255643585,
+        6.900799150571468
+      ],
+      "source_position_frame": 540,
+      "target_position_frame": 609,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          540
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          609
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 19.692313098977632,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unknown_team"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0003",
+      "source_player_id": "galil_elion_offense_30s:S2-T40",
+      "target_player_id": "galil_elion_offense_30s:S2-T7",
+      "team_id": "A",
+      "release_frame": 685,
+      "receive_frame": 723,
+      "display_end_frame": 740,
+      "start_xy_m": [
+        27.85416162053912,
+        5.6273058618071
+      ],
+      "end_xy_m": [
+        27.457844548455814,
+        6.57843782550016
+      ],
+      "source_position_frame": 681,
+      "target_position_frame": 723,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          681
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          723
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.0303976096552732,
+      "measured_ball_fraction": 0.8717948717948718,
+      "visible_ball_fraction": 0.8717948717948718,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unknown_team"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0004",
+      "source_player_id": "galil_elion_offense_30s:S3-T2",
+      "target_player_id": "galil_elion_offense_30s:S3-T3",
+      "team_id": "A",
+      "release_frame": 928,
+      "receive_frame": 1020,
+      "display_end_frame": 1037,
+      "start_xy_m": [
+        7.790769160890471,
+        11.208852598430514
+      ],
+      "end_xy_m": [
+        1.2996528625278223,
+        7.124686673766987
+      ],
+      "source_position_frame": 927,
+      "target_position_frame": 1020,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          927
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1020
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 7.669093955549893,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0005",
+      "source_player_id": "galil_elion_offense_30s:S3-T3",
+      "target_player_id": "galil_elion_offense_30s:S3-T4",
+      "team_id": "A",
+      "release_frame": 1031,
+      "receive_frame": 1037,
+      "display_end_frame": 1054,
+      "start_xy_m": [
+        1.3237361817455482,
+        7.173215229831375
+      ],
+      "end_xy_m": [
+        1.9933466825177573,
+        8.288915233445653
+      ],
+      "source_position_frame": 1030,
+      "target_position_frame": 1037,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1030
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1037
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.301216631007039,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0006",
+      "source_player_id": "galil_elion_offense_30s:S3-T4",
+      "target_player_id": "galil_elion_offense_30s:S3-T3",
+      "team_id": "A",
+      "release_frame": 1053,
+      "receive_frame": 1070,
+      "display_end_frame": 1087,
+      "start_xy_m": [
+        1.8049957976541777,
+        8.70783248118423
+      ],
+      "end_xy_m": [
+        1.5383718779942264,
+        7.315732729606528
+      ],
+      "source_position_frame": 1052,
+      "target_position_frame": 1070,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1052
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1070
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.4174025655675724,
+      "measured_ball_fraction": 0.16666666666666666,
+      "visible_ball_fraction": 0.5,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "conservative",
+      "relaxed_reasons": [],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0007",
+      "source_player_id": "galil_elion_offense_30s:S3-T3",
+      "target_player_id": "galil_elion_offense_30s:S3-T2",
+      "team_id": "A",
+      "release_frame": 1117,
+      "receive_frame": 1193,
+      "display_end_frame": 1210,
+      "start_xy_m": [
+        3.882979313135649,
+        8.305056233954303
+      ],
+      "end_xy_m": [
+        22.66680611832946,
+        9.381740451376391
+      ],
+      "source_position_frame": 1116,
+      "target_position_frame": 1193,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1116
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1193
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 18.814659134609997,
+      "measured_ball_fraction": 0.987012987012987,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "conservative",
+      "relaxed_reasons": [],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0008",
+      "source_player_id": "galil_elion_offense_30s:S3-T2",
+      "target_player_id": "galil_elion_offense_30s:S3-T36",
+      "team_id": "A",
+      "release_frame": 1241,
+      "receive_frame": 1295,
+      "display_end_frame": 1312,
+      "start_xy_m": [
+        27.001416261749796,
+        5.904919718957644
+      ],
+      "end_xy_m": [
+        27.311167171036203,
+        6.5590722401917505
+      ],
+      "source_position_frame": 1240,
+      "target_position_frame": 1295,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1240
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1295
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 0.723782527310997,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint",
+        "missing_or_too_close_court_endpoints"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0009",
+      "source_player_id": "galil_elion_offense_30s:S3-T36",
+      "target_player_id": "galil_elion_offense_30s:S4-T4",
+      "team_id": "A",
+      "release_frame": 1300,
+      "receive_frame": 1492,
+      "display_end_frame": 1499,
+      "start_xy_m": [
+        27.121839081109254,
+        6.64504896680271
+      ],
+      "end_xy_m": [
+        26.445489289317432,
+        6.353265231389068
+      ],
+      "source_position_frame": 1299,
+      "target_position_frame": 1492,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1299
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1492
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 0.7366049070626521,
+      "measured_ball_fraction": 0.7668393782383419,
+      "visible_ball_fraction": 0.8186528497409327,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint",
+        "flight_duration_out_of_range",
+        "scene_changed_or_unknown",
+        "missing_or_too_close_court_endpoints"
+      ],
+      "true_airborne_trajectory_known": false
+    }
+  ],
+  "decisions": [
+    {
+      "source_player_id": "galil_elion_offense_30s:S2-T7",
+      "target_player_id": "galil_elion_offense_30s:S2-T4",
+      "release_frame": 199,
+      "receive_frame": 213,
+      "accepted": false,
+      "source_team": "A",
+      "target_team": "B",
+      "source_position_frame": 198,
+      "target_position_frame": 213,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          198
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          213
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 0.4000610759720338,
+      "measured_ball_fraction": 0.3333333333333333,
+      "visible_ball_fraction": 0.3333333333333333,
+      "reason": "different_team",
+      "reasons": [
+        "different_team",
+        "missing_or_too_close_court_endpoints",
+        "insufficient_ball_evidence"
+      ]
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S2-T4",
+      "target_player_id": "galil_elion_offense_30s:S2-T22",
+      "release_frame": 225,
+      "receive_frame": 230,
+      "accepted": false,
+      "source_team": "B",
+      "target_team": "A",
+      "source_position_frame": 224,
+      "target_position_frame": 230,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          224
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          230
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 0.4342315047186154,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "reason": "flight_duration_out_of_range",
+      "reasons": [
+        "flight_duration_out_of_range",
+        "different_team",
+        "missing_or_too_close_court_endpoints"
+      ]
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S2-T22",
+      "target_player_id": "galil_elion_offense_30s:S2-T5",
+      "release_frame": 246,
+      "receive_frame": 290,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 245,
+      "target_position_frame": 290,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          245
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "bounded_same_identity_interpolation",
+        "anchor_frames": [
+          288,
+          310
+        ],
+        "identity_segment_id": "galil_elion_offense_30s:S2-T5",
+        "interpolation_span_s": 0.44,
+        "offline_future_frames_used": true
+      },
+      "court_distance_m": 8.883179505597612,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "interpolated_endpoint"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S2-T5",
+      "target_player_id": "galil_elion_offense_30s:S2-T6",
+      "release_frame": 328,
+      "receive_frame": 434,
+      "accepted": false,
+      "source_team": "A",
+      "target_team": "B",
+      "source_position_frame": 327,
+      "target_position_frame": 434,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          327
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          434
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 2.3838969032520825,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "reason": "flight_duration_out_of_range",
+      "reasons": [
+        "flight_duration_out_of_range",
+        "different_team"
+      ]
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S2-T6",
+      "target_player_id": "galil_elion_offense_30s:S2-T2",
+      "release_frame": 455,
+      "receive_frame": 471,
+      "accepted": false,
+      "source_team": "B",
+      "target_team": "B",
+      "source_position_frame": 454,
+      "target_position_frame": 471,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          454
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          471
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 0.41650365303042014,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "reason": "missing_or_too_close_court_endpoints",
+      "reasons": [
+        "missing_or_too_close_court_endpoints"
+      ]
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S2-T2",
+      "target_player_id": "galil_elion_offense_30s:S2-T40",
+      "release_frame": 541,
+      "receive_frame": 609,
+      "accepted": true,
+      "source_team": "B",
+      "target_team": null,
+      "source_position_frame": 540,
+      "target_position_frame": 609,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          540
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          609
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 19.692313098977632,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "unknown_team"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S2-T40",
+      "target_player_id": "galil_elion_offense_30s:S2-T7",
+      "release_frame": 685,
+      "receive_frame": 723,
+      "accepted": true,
+      "source_team": null,
+      "target_team": "A",
+      "source_position_frame": 681,
+      "target_position_frame": 723,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          681
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          723
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.0303976096552732,
+      "measured_ball_fraction": 0.8717948717948718,
+      "visible_ball_fraction": 0.8717948717948718,
+      "confidence": "tentative",
+      "reasons": [
+        "unknown_team"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S2-T7",
+      "target_player_id": "galil_elion_offense_30s:S3-T2",
+      "release_frame": 751,
+      "receive_frame": 916,
+      "accepted": false,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 730,
+      "target_position_frame": 916,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          730
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          916
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 20.41411674865906,
+      "measured_ball_fraction": 0.3674698795180723,
+      "visible_ball_fraction": 0.3674698795180723,
+      "reason": "flight_duration_out_of_range",
+      "reasons": [
+        "flight_duration_out_of_range",
+        "scene_changed_or_unknown",
+        "insufficient_ball_evidence"
+      ]
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S3-T2",
+      "target_player_id": "galil_elion_offense_30s:S3-T3",
+      "release_frame": 928,
+      "receive_frame": 1020,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 927,
+      "target_position_frame": 1020,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          927
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1020
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 7.669093955549893,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S3-T3",
+      "target_player_id": "galil_elion_offense_30s:S3-T4",
+      "release_frame": 1031,
+      "receive_frame": 1037,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 1030,
+      "target_position_frame": 1037,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1030
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1037
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.301216631007039,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S3-T4",
+      "target_player_id": "galil_elion_offense_30s:S3-T3",
+      "release_frame": 1053,
+      "receive_frame": 1070,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 1052,
+      "target_position_frame": 1070,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1052
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1070
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.4174025655675724,
+      "measured_ball_fraction": 0.16666666666666666,
+      "visible_ball_fraction": 0.5,
+      "confidence": "conservative",
+      "reasons": [],
+      "reason": "same_team_stable_controller_change"
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S3-T3",
+      "target_player_id": "galil_elion_offense_30s:S3-T2",
+      "release_frame": 1117,
+      "receive_frame": 1193,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 1116,
+      "target_position_frame": 1193,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1116
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1193
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 18.814659134609997,
+      "measured_ball_fraction": 0.987012987012987,
+      "visible_ball_fraction": 1.0,
+      "confidence": "conservative",
+      "reasons": [],
+      "reason": "same_team_stable_controller_change"
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S3-T2",
+      "target_player_id": "galil_elion_offense_30s:S3-T36",
+      "release_frame": 1241,
+      "receive_frame": 1295,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 1240,
+      "target_position_frame": 1295,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1240
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1295
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 0.723782527310997,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint",
+        "missing_or_too_close_court_endpoints"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "galil_elion_offense_30s:S3-T36",
+      "target_player_id": "galil_elion_offense_30s:S4-T4",
+      "release_frame": 1300,
+      "receive_frame": 1492,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 1299,
+      "target_position_frame": 1492,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1299
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          1492
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 0.7366049070626521,
+      "measured_ball_fraction": 0.7668393782383419,
+      "visible_ball_fraction": 0.8186528497409327,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint",
+        "flight_duration_out_of_range",
+        "scene_changed_or_unknown",
+        "missing_or_too_close_court_endpoints"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    }
+  ],
+  "accepted_events": 9,
+  "airborne_ball_depth_estimated": false,
+  "conservative_events": 2,
+  "tentative_events": 7,
+  "tentative_policy": [
+    "unstable_control_endpoint",
+    "unknown_team",
+    "interpolated_endpoint"
+  ],
+  "offline_future_frames_used": true
+}

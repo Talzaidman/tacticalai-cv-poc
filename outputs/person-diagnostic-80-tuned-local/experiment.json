@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "purpose": "person detection versus track-confirmation diagnostic",
+  "source": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\full-80-review-source",
+  "model": "models\\yolo26s.pt",
+  "model_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "settings": {
+    "imgsz": 960,
+    "conf": 0.15,
+    "iou": 0.7,
+    "track_high_thresh": 0.35,
+    "track_low_thresh": 0.15,
+    "new_track_thresh": 0.35,
+    "min_track_len": 2,
+    "track_buffer": 50,
+    "with_reid": true,
+    "reid_model": "models\\yolo26n-cls.pt",
+    "court_gate_margin_m": 1.5,
+    "court_gate_minimum_overlap": 0.05,
+    "match_iou": 0.3
+  },
+  "versions": {
+    "ultralytics": "8.4.158",
+    "torch": "2.12.1",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "clips": {},
+  "accuracy_metrics": null,
+  "limitations": [
+    "Counts are detector/tracker coverage diagnostics, not accuracy metrics.",
+    "Automatic homography and bbox-bottom court gating can be wrong.",
+    "No manual roles, identities, player count, or corrections are used.",
+    "Raw detection and tracking calls run separately with identical detector settings."
+  ],
+  "error": "TypeError('Object of type bool is not JSON serializable')"
+}

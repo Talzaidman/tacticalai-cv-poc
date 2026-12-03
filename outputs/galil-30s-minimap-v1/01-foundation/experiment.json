@@ -1,0 +1,80 @@
+{
+  "status": "running",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "configuration": {
+    "videos": "data\\raw",
+    "clips": [
+      "galil_elion_offense_30s"
+    ],
+    "source": null,
+    "render_only": false,
+    "output": "outputs\\galil-30s-minimap-v1\\01-foundation",
+    "model": "yolo26s.pt",
+    "skip_ball": true,
+    "ball_class": 32,
+    "model_provenance": null,
+    "person_model": "models\\yolo26s.pt",
+    "person_tracker": "tracktrack",
+    "person_reid": true,
+    "reid_model": "models\\yolo26n-cls.pt",
+    "person_imgsz": 640,
+    "person_conf": 0.2,
+    "person_iou": 0.7,
+    "person_track_high_thresh": 0.35,
+    "person_track_low_thresh": 0.15,
+    "person_new_track_thresh": 0.35,
+    "person_min_track_len": 2,
+    "person_track_buffer": 50,
+    "device": "cpu",
+    "threads": 4,
+    "imgsz": 1280,
+    "conf": 0.15,
+    "tiles": true,
+    "tile_size": 960,
+    "person_crops": true,
+    "automatic_court": true,
+    "court_models": "models\\kalicalib",
+    "court_interval": 5
+  },
+  "ball_configuration": {
+    "detection_confidence": 0.15,
+    "nms_iou": 0.4,
+    "max_ball_height_fraction": 0.08,
+    "max_gap_s": 0.12,
+    "association_radius_diagonal": 0.035,
+    "max_speed_diagonal_s": 1.5,
+    "confirmation_frames": 2,
+    "candidate_margin": 0.08,
+    "possession_confirmation_s": 0.12,
+    "possession_min_score": 0.55,
+    "possession_margin": 0.12
+  },
+  "clips": {},
+  "accuracy_metrics": null,
+  "versions": {
+    "torch": "2.12.1",
+    "torchvision": "0.27.1",
+    "ultralytics": "8.4.158",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "limitations": [
+    "Detector weights/classes are recorded; basketball performance on these clips is unvalidated.",
+    "Controller is repeated body proximity, not verified hand contact, dribble or tactical possession.",
+    "A nearby ball in flight may still create a false control estimate. Scores are not probabilities.",
+    "Unknown ball/control is retained; predictions never establish possession.",
+    "Orange map ring is the estimated controller floor position, never airborne ball XY.",
+    "Fresh tracks, when used, are new run-local person hypotheses with unknown roles/teams.",
+    "Automatic calibration and bbox footpoints are unverified; assumed court is 28 x 15 m.",
+    "Offline processing; CPU/GPU timings are measured, not playback FPS."
+  ],
+  "court_assumption": {
+    "length_m": 28.0,
+    "width_m": 15.0,
+    "key_depth_m": 5.8,
+    "key_width_m": 4.9
+  }
+}

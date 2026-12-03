@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 50.0,
+    "frames": 597,
+    "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+  },
+  "source": {
+    "frames": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\colab-cli\\beer-sheva-3-1128\\clip-10\\06-final-shots-boxes-stride-5\\10\\frames.jsonl",
+    "frames_sha256": "efe54dd181ff33fc4ec53d061a0a334e903cabd7edeeb8a2ce2e57a97b6b41ad",
+    "metadata_sha256": "ac48702b6006434cc07e0b57d3c79a54ffe016ab3292b968798a89b3438d0544"
+  },
+  "minimap_smoothing": null,
+  "ball_minimap_projection": {
+    "enabled": false,
+    "reason": "airborne ball depth is not observable from one broadcast view"
+  },
+  "pass_visualization": {
+    "method": "offline handler-change endpoint interpolation",
+    "accepted_events": 11,
+    "drawable_events": 11,
+    "frames_with_ball_estimate": 566,
+    "true_airborne_trajectory_known": false,
+    "audit_artifact": "pass_events.json"
+  },
+  "inherited_counts": {
+    "ball_states": {
+      "detected": 423,
+      "predicted": 56,
+      "none": 118
+    },
+    "pass_events": 8,
+    "control_states": {
+      "unknown": 361,
+      "estimated_control": 154,
+      "estimated_control_continuity": 82
+    },
+    "unknown_reasons": {
+      "pending_temporal_support": 31,
+      "no_contact_or_relative_motion": 188,
+      "ball_unavailable": 118,
+      "ambiguous_people": 1,
+      "continuity_expired": 7,
+      "no_supported_controller": 14,
+      "ambiguous_continuity": 2
+    },
+    "controller_frames": {
+      "10:S1-T4": 79,
+      "10:S1-T1": 36,
+      "10:S1-T12": 4,
+      "10:S1-T26": 1,
+      "10:S1-T3": 87,
+      "10:S1-T5": 5,
+      "10:S1-T9": 24
+    },
+    "shot_contact_candidates": 4,
+    "attributed_shots": 0,
+    "hardware_sampled_frames": 341,
+    "hardware_frames_by_kind": {
+      "hoop": 267,
+      "backboard": 221
+    }
+  },
+  "annotated_frames_decoded": 597,
+  "accuracy_metrics": null,
+  "artifacts_sha256": {
+    "annotated.mp4": "3d5d8c31780e249beeeff0409c38213875a0ff684588eed67be9592dad597ea5",
+    "ball_possession.csv": "8be5fd8216e2acc4452a2a93d21bdd18ffcc52c8d2d6d07c24b9c3e80d7ed758",
+    "frame-0000.jpg": "6c3d443d318df90dca6687b3f1269b4dbdd5fb9db244adbdf139e40f8a143851",
+    "frame-0002.jpg": "a2076ce7f112ae7ee23de7615947f7837d7de59a27f984b67d91d38dd41a4802",
+    "frame-0008.jpg": "7ccf39a8c3155b24baca1728c62a199b12233f91e99056ae46b8fb55838e71df",
+    "frame-0013.jpg": "7deecb0957cba7f3d425c42096607ce4b0eda009ad1cf370da88d9478bd5041e",
+    "frame-0028.jpg": "08a97d5883095699f75108e3775bd2c1bcad56f2a97fb5275aa967cdac8c2c4b",
+    "frame-0030.jpg": "e7ad3ab875195b8d0de8d3d599217d6a20040bd04577a6e1959b2992f4cd0e78",
+    "frame-0033.jpg": "0fde328673f6cacbd8d9acd953077710e5c68715d551c7749c76346c30b9736a",
+    "frame-0051.jpg": "b1091e0e7aa225092b65003e4a981a5abae6832fac168e281f7f96d279fbf700",
+    "frame-0060.jpg": "318455b30060b893b932b968e8f8a0ca1f7beb830c66675a49241ab0819bbaec",
+    "frame-0062.jpg": "81c18ab1e1eb3398d0da1b91d9e5188d791e85dfdfc5578c218bd2c6905189a8",
+    "frame-0092.jpg": "cecd6d48e21b14646195c016df4983cb96c2022b16d2d21b94f520ff439412db",
+    "frame-0180.jpg": "f8b5a67ff10d2a4d04e7f2ddcab99d0dabdaf89ceee03cf426b5f14b6aa7591b",
+    "frame-0182.jpg": "8196165d818cef6b6d6abdfa69aaaf9e45b71f577fdc88ba18f3f98a25e08801",
+    "frame-0183.jpg": "fab2498aa43ac7cbf113e15cbcc17f37fbc1a40e2886613bee58afa213bc9d55",
+    "frame-0195.jpg": "03d7d30098af491ab904b0612f3b45594b95a117ae2405c6cad76a3e974c0423",
+    "frame-0199.jpg": "d8d1f828a30bafd45eee5dc0ec821de445687f74a378127ba5a9d37b5acc6016",
+    "frame-0213.jpg": "51e7a3f84fbac040dc865e008f9b285cb090778cb2b7cb49259a1b5f409ee7ea",
+    "frame-0216.jpg": "40235a88e7716dfdd3aa8a84d31d1000672473850bf755a53b71497fb5ba132d",
+    "frame-0223.jpg": "4b768c8898b5b216741ec0b9d9bf934d494077d9e9b60be78d84ceaeb264e33b",
+    "frame-0256.jpg": "f7752b62e1dfb68c7357cb1e4045f614b670c36ef4ddf0f1413d2cea08e87db0",
+    "frame-0259.jpg": "f90cc09d3f8b0b18d3855ea6551af535e1e27152d768ef933cd245ab2e6e47fc",
+    "frame-0266.jpg": "d69e21c13b1a5d4402f2f00c58d563511c1005d62fb95cfe997911d882a27ca1",
+    "frame-0282.jpg": "640ae17c4882c784f4f6c7297599836757b89cdc0dcd3bc7b67d0683cb6a61b1",
+    "frame-0295.jpg": "43d6f7764be0289165517ab0994e186fc0cf0982a4e654be519d24ce931f62c1",
+    "frame-0305.jpg": "ba6f7f430d758c14ab51bbda77af26fad936777aeee916fe3eb3828a82dc04e0",
+    "frame-0362.jpg": "6f58df5108203274e844cc7f167cdd83c82e587f373c4ad642c151b9f9da5642",
+    "frame-0368.jpg": "dca466ae75d422d4e8aa94ea73d723b36ab8cd0dcc714eafbac354aa66054e9e",
+    "frame-0372.jpg": "6195572cdbd045f1bf3a99c85505b8141c8ab0ca4be7540790e200aa795f9fd7",
+    "frame-0375.jpg": "ea712281e7e1d29302d9916ca85215b61f5a13c17238600d07b89465e3bc3757",
+    "frame-0398.jpg": "13a0041514dfa1f7b88e1696c376ba2b28298e9c095d88a0184bfdd89324d8ff",
+    "frame-0402.jpg": "b13692171eacae533790479191b13ab36db6124d13dcc105d6fdb3183ec3767a",
+    "frame-0415.jpg": "1c6bd6b890caf7ec31f3995e6db1fd1daa94024fd38acf92db528e6465d3ed51",
+    "frame-0445.jpg": "cc4d90f83fb231879dfb8c720dfaa373692d39f5b1f507729dbde5a8823fc7ec",
+    "frame-0511.jpg": "04703936d4c582763209c93536b0f2d67df0ae80ac76a42aeca6fc2a7d94fb98",
+    "frame-0544.jpg": "e613350360ee83195227b64a7e4f8d04c4a9404d7b5fd75f4c583febca30a335",
+    "frame-0549.jpg": "de3d90a52e6c9310ad86ffd593143596bc48b15dc2d897d6e8eee317b547c307",
+    "frame-0596.jpg": "0449ac03ff3a3bab047e97e94468dd41e575fd3ffc9822e0b0362d3b481880cd",
+    "frames.jsonl": "af1a681ba841c74298f297fda5b940db72443a964aa2a894fc8d1a3f90288fe9",
+    "pass_events.json": "be46965b333dc84052a59718f84042f6bb0d48d31879694084520c5ebd856c8e",
+    "shot_events.json": "432202ba766d9e88785bb6384f6dda972435ec32cf2cc479c39553328da697c2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "template_sha256": "ec39cdd4203782732541d9ef93df0e2e23a0ea2877d783be3446e24cd07e7543",
+  "page_sha256": "97aa9c54626fa724f9a60108dcb4875c0739e9cd14fdc58cef10aa3d1b0933b1",
+  "report_sha256": {
+    "attack_clip": "e904e1484c6cc286ee3741c00a55fa129ade277c72ae943575ae993233ce7b4d",
+    "attack_clip2": "370a724069ce512c4c5690537a5cfa72ee30ee4b03ff18ca8108267f53c59f27"
+  },
+  "note": "Review page generated after video rendering; video render source hashes preserved."
+}

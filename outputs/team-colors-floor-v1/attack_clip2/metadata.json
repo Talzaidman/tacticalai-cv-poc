@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "frames": 175,
+    "sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96"
+  },
+  "source_frames_sha256": "ec5c3e30c01d6ffc523e97f88bdbded3571023432f26b891b30cb8d45d1a5eea",
+  "counts": {
+    "shown": 2851,
+    "hidden": 2598,
+    "unknown_context": 204
+  },
+  "annotated_frames_decoded": 175,
+  "original_observations_preserved": true,
+  "processing_s": 30.34764989999894,
+  "artifacts_sha256": {
+    "annotated.mp4": "bbad29fecf95e2a489c869a84bc719f516da9a95adc104e866730a68e67eafba",
+    "frame-0000.jpg": "d51157321293e00a5a9d5df4d677379c766c51b06a5efa9da6c2fcb09e8e1eab",
+    "frame-0055.jpg": "03d66ddeae9ba0edf910ca7430e8180913b5dc8acdb05e2230b63c00acb431ab",
+    "frame-0112.jpg": "b6fcf395196255c2e91b1a50281a17e8166ee0b923ef0a4812ed8484d03f8ebb",
+    "frames.jsonl": "5155e99a17fc807e41807ce114f616ccd48a5075d49c8b6abcb327b943f98f9b",
+    "observations.csv": "34032fa95ad3b857043e7bc0f235a75ebb479a6816abe8c97c1c18994f4d1121"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "configuration": {
+    "max_gap_s": 0.6,
+    "max_missing_player_s": 0.12,
+    "max_body_distance_heights": 0.65,
+    "max_horizontal_heights": 1.0,
+    "minimum_vertical_fraction": -0.15,
+    "maximum_vertical_fraction": 1.35,
+    "strong_rival_contact": 0.7,
+    "repeated_rival_contact": 0.35,
+    "repeated_rival_measurements": 2
+  },
+  "filled_frames": 21,
+  "decisions": [
+    {
+      "first": 32,
+      "last": 43,
+      "player_id": "221.0",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        29,
+        44
+      ]
+    },
+    {
+      "first": 48,
+      "last": 48,
+      "player_id": "221.0",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        47,
+        49
+      ]
+    },
+    {
+      "first": 53,
+      "last": 56,
+      "player_id": "221.0",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        51,
+        57
+      ]
+    },
+    {
+      "first": 60,
+      "last": 63,
+      "player_id": "221.0",
+      "accepted": true,
+      "reason": "same_owner_supported_endpoints",
+      "anchors": [
+        57,
+        64
+      ]
+    }
+  ]
+}

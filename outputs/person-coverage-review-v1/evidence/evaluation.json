@@ -1,0 +1,4890 @@
+{
+  "method": "One-to-one inspected visible-head point coverage; not box AP or precision",
+  "labels_sha256": "b03bad4e79e7f566e1e73f88f8ce5354ae7b26d2163153d4e8edc1a6707a6d50",
+  "labels_used_for_inference": false,
+  "summary": {
+    "original_tracks/all": {
+      "targets": 101,
+      "covered": 72,
+      "partial_targets": 25,
+      "partial_covered": 8,
+      "rows": 73
+    },
+    "original_tracks/development": {
+      "targets": 49,
+      "covered": 32,
+      "partial_targets": 15,
+      "partial_covered": 5,
+      "rows": 32
+    },
+    "original_detections/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 246
+    },
+    "original_detections/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 125
+    },
+    "control/all": {
+      "targets": 101,
+      "covered": 72,
+      "partial_targets": 25,
+      "partial_covered": 8,
+      "rows": 73
+    },
+    "control/development": {
+      "targets": 49,
+      "covered": 32,
+      "partial_targets": 15,
+      "partial_covered": 5,
+      "rows": 32
+    },
+    "lower_gates/all": {
+      "targets": 101,
+      "covered": 95,
+      "partial_targets": 25,
+      "partial_covered": 20,
+      "rows": 140
+    },
+    "lower_gates/development": {
+      "targets": 49,
+      "covered": 46,
+      "partial_targets": 15,
+      "partial_covered": 13,
+      "rows": 72
+    },
+    "court/all": {
+      "targets": 101,
+      "covered": 92,
+      "partial_targets": 25,
+      "partial_covered": 20,
+      "rows": 119
+    },
+    "court/development": {
+      "targets": 49,
+      "covered": 44,
+      "partial_targets": 15,
+      "partial_covered": 13,
+      "rows": 59
+    },
+    "court_confirm1/all": {
+      "targets": 101,
+      "covered": 92,
+      "partial_targets": 25,
+      "partial_covered": 20,
+      "rows": 129
+    },
+    "court_confirm1/development": {
+      "targets": 49,
+      "covered": 44,
+      "partial_targets": 15,
+      "partial_covered": 13,
+      "rows": 60
+    },
+    "court_overlap/all": {
+      "targets": 101,
+      "covered": 92,
+      "partial_targets": 25,
+      "partial_covered": 20,
+      "rows": 131
+    },
+    "court_overlap/development": {
+      "targets": 49,
+      "covered": 44,
+      "partial_targets": 15,
+      "partial_covered": 13,
+      "rows": 62
+    },
+    "court_all_observations/all": {
+      "targets": 101,
+      "covered": 96,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 181
+    },
+    "court_all_observations/development": {
+      "targets": 49,
+      "covered": 46,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 89
+    },
+    "safe_court/all": {
+      "targets": 101,
+      "covered": 95,
+      "partial_targets": 25,
+      "partial_covered": 20,
+      "rows": 134
+    },
+    "safe_court/development": {
+      "targets": 49,
+      "covered": 46,
+      "partial_targets": 15,
+      "partial_covered": 13,
+      "rows": 67
+    },
+    "safe_court_all_observations/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 209
+    },
+    "safe_court_all_observations/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 100
+    },
+    "safe_court_confirm1/all": {
+      "targets": 101,
+      "covered": 95,
+      "partial_targets": 25,
+      "partial_covered": 20,
+      "rows": 147
+    },
+    "safe_court_confirm1/development": {
+      "targets": 49,
+      "covered": 46,
+      "partial_targets": 15,
+      "partial_covered": 13,
+      "rows": 68
+    },
+    "safe_court_overlap/all": {
+      "targets": 101,
+      "covered": 95,
+      "partial_targets": 25,
+      "partial_covered": 20,
+      "rows": 149
+    },
+    "safe_court_overlap/development": {
+      "targets": 49,
+      "covered": 46,
+      "partial_targets": 15,
+      "partial_covered": 13,
+      "rows": 70
+    },
+    "small_1280_0.03/all": {
+      "targets": 101,
+      "covered": 100,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 559
+    },
+    "small_1280_0.03/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 277
+    },
+    "small_1280_0.03_court/all": {
+      "targets": 101,
+      "covered": 100,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 392
+    },
+    "small_1280_0.03_court/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 178
+    },
+    "small_1280_0.05/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 398
+    },
+    "small_1280_0.05/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 192
+    },
+    "small_1280_0.05_court/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 305
+    },
+    "small_1280_0.05_court/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 137
+    },
+    "small_1280_0.1/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 246
+    },
+    "small_1280_0.1/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 125
+    },
+    "small_1280_0.1_court/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 209
+    },
+    "small_1280_0.1_court/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 100
+    },
+    "small_1920_0.03/all": {
+      "targets": 101,
+      "covered": 100,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 1258
+    },
+    "small_1920_0.03/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 642
+    },
+    "small_1920_0.03_court/all": {
+      "targets": 101,
+      "covered": 100,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 642
+    },
+    "small_1920_0.03_court/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 315
+    },
+    "small_1920_0.05/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 905
+    },
+    "small_1920_0.05/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 14,
+      "rows": 469
+    },
+    "small_1920_0.05_court/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 496
+    },
+    "small_1920_0.05_court/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 14,
+      "rows": 248
+    },
+    "small_1920_0.1/all": {
+      "targets": 101,
+      "covered": 95,
+      "partial_targets": 25,
+      "partial_covered": 21,
+      "rows": 551
+    },
+    "small_1920_0.1/development": {
+      "targets": 49,
+      "covered": 45,
+      "partial_targets": 15,
+      "partial_covered": 12,
+      "rows": 280
+    },
+    "small_1920_0.1_court/all": {
+      "targets": 101,
+      "covered": 95,
+      "partial_targets": 25,
+      "partial_covered": 21,
+      "rows": 359
+    },
+    "small_1920_0.1_court/development": {
+      "targets": 49,
+      "covered": 45,
+      "partial_targets": 15,
+      "partial_covered": 12,
+      "rows": 171
+    },
+    "medium_1280_0.03/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 613
+    },
+    "medium_1280_0.03/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 289
+    },
+    "medium_1280_0.03_court/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 389
+    },
+    "medium_1280_0.03_court/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 176
+    },
+    "medium_1280_0.05/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 456
+    },
+    "medium_1280_0.05/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 211
+    },
+    "medium_1280_0.05_court/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 326
+    },
+    "medium_1280_0.05_court/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 146
+    },
+    "medium_1280_0.1/all": {
+      "targets": 101,
+      "covered": 98,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 280
+    },
+    "medium_1280_0.1/development": {
+      "targets": 49,
+      "covered": 47,
+      "partial_targets": 15,
+      "partial_covered": 14,
+      "rows": 130
+    },
+    "medium_1280_0.1_court/all": {
+      "targets": 101,
+      "covered": 98,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 224
+    },
+    "medium_1280_0.1_court/development": {
+      "targets": 49,
+      "covered": 47,
+      "partial_targets": 15,
+      "partial_covered": 14,
+      "rows": 100
+    },
+    "medium_1920_0.03/all": {
+      "targets": 101,
+      "covered": 100,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 1196
+    },
+    "medium_1920_0.03/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 607
+    },
+    "medium_1920_0.03_court/all": {
+      "targets": 101,
+      "covered": 100,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 583
+    },
+    "medium_1920_0.03_court/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 282
+    },
+    "medium_1920_0.05/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 901
+    },
+    "medium_1920_0.05/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 14,
+      "rows": 453
+    },
+    "medium_1920_0.05_court/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 485
+    },
+    "medium_1920_0.05_court/development": {
+      "targets": 49,
+      "covered": 48,
+      "partial_targets": 15,
+      "partial_covered": 14,
+      "rows": 230
+    },
+    "medium_1920_0.1/all": {
+      "targets": 101,
+      "covered": 98,
+      "partial_targets": 25,
+      "partial_covered": 22,
+      "rows": 584
+    },
+    "medium_1920_0.1/development": {
+      "targets": 49,
+      "covered": 47,
+      "partial_targets": 15,
+      "partial_covered": 13,
+      "rows": 284
+    },
+    "medium_1920_0.1_court/all": {
+      "targets": 101,
+      "covered": 98,
+      "partial_targets": 25,
+      "partial_covered": 22,
+      "rows": 345
+    },
+    "medium_1920_0.1_court/development": {
+      "targets": 49,
+      "covered": 47,
+      "partial_targets": 15,
+      "partial_covered": 13,
+      "rows": 157
+    },
+    "small-e2e_1280_0.03/all": {
+      "targets": 101,
+      "covered": 100,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 510
+    },
+    "small-e2e_1280_0.03/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 256
+    },
+    "small-e2e_1280_0.03_court/all": {
+      "targets": 101,
+      "covered": 100,
+      "partial_targets": 25,
+      "partial_covered": 24,
+      "rows": 366
+    },
+    "small-e2e_1280_0.03_court/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 165
+    },
+    "small-e2e_1280_0.05/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 373
+    },
+    "small-e2e_1280_0.05/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 187
+    },
+    "small-e2e_1280_0.05_court/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 289
+    },
+    "small-e2e_1280_0.05_court/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 135
+    },
+    "small-e2e_1280_0.1/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 233
+    },
+    "small-e2e_1280_0.1/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 121
+    },
+    "small-e2e_1280_0.1_court/all": {
+      "targets": 101,
+      "covered": 99,
+      "partial_targets": 25,
+      "partial_covered": 23,
+      "rows": 205
+    },
+    "small-e2e_1280_0.1_court/development": {
+      "targets": 49,
+      "covered": 49,
+      "partial_targets": 15,
+      "partial_covered": 15,
+      "rows": 100
+    },
+    "original_tracks/check": {
+      "targets": 52,
+      "covered": 40,
+      "partial_targets": 10,
+      "partial_covered": 3,
+      "rows": 41
+    },
+    "original_detections/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 121
+    },
+    "control/check": {
+      "targets": 52,
+      "covered": 40,
+      "partial_targets": 10,
+      "partial_covered": 3,
+      "rows": 41
+    },
+    "lower_gates/check": {
+      "targets": 52,
+      "covered": 49,
+      "partial_targets": 10,
+      "partial_covered": 7,
+      "rows": 68
+    },
+    "court/check": {
+      "targets": 52,
+      "covered": 48,
+      "partial_targets": 10,
+      "partial_covered": 7,
+      "rows": 60
+    },
+    "court_confirm1/check": {
+      "targets": 52,
+      "covered": 48,
+      "partial_targets": 10,
+      "partial_covered": 7,
+      "rows": 69
+    },
+    "court_overlap/check": {
+      "targets": 52,
+      "covered": 48,
+      "partial_targets": 10,
+      "partial_covered": 7,
+      "rows": 69
+    },
+    "court_all_observations/check": {
+      "targets": 52,
+      "covered": 50,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 92
+    },
+    "safe_court/check": {
+      "targets": 52,
+      "covered": 49,
+      "partial_targets": 10,
+      "partial_covered": 7,
+      "rows": 67
+    },
+    "safe_court_all_observations/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 109
+    },
+    "safe_court_confirm1/check": {
+      "targets": 52,
+      "covered": 49,
+      "partial_targets": 10,
+      "partial_covered": 7,
+      "rows": 79
+    },
+    "safe_court_overlap/check": {
+      "targets": 52,
+      "covered": 49,
+      "partial_targets": 10,
+      "partial_covered": 7,
+      "rows": 79
+    },
+    "small_1280_0.03/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 282
+    },
+    "small_1280_0.03_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 214
+    },
+    "small_1280_0.05/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 206
+    },
+    "small_1280_0.05_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 168
+    },
+    "small_1280_0.1/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 121
+    },
+    "small_1280_0.1_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 109
+    },
+    "small_1920_0.03/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 616
+    },
+    "small_1920_0.03_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 327
+    },
+    "small_1920_0.05/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 436
+    },
+    "small_1920_0.05_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 248
+    },
+    "small_1920_0.1/check": {
+      "targets": 52,
+      "covered": 50,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 271
+    },
+    "small_1920_0.1_court/check": {
+      "targets": 52,
+      "covered": 50,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 188
+    },
+    "medium_1280_0.03/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 324
+    },
+    "medium_1280_0.03_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 213
+    },
+    "medium_1280_0.05/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 245
+    },
+    "medium_1280_0.05_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 180
+    },
+    "medium_1280_0.1/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 150
+    },
+    "medium_1280_0.1_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 124
+    },
+    "medium_1920_0.03/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 589
+    },
+    "medium_1920_0.03_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 301
+    },
+    "medium_1920_0.05/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 448
+    },
+    "medium_1920_0.05_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 255
+    },
+    "medium_1920_0.1/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 300
+    },
+    "medium_1920_0.1_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 188
+    },
+    "small-e2e_1280_0.03/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 254
+    },
+    "small-e2e_1280_0.03_court/check": {
+      "targets": 52,
+      "covered": 51,
+      "partial_targets": 10,
+      "partial_covered": 9,
+      "rows": 201
+    },
+    "small-e2e_1280_0.05/check": {
+      "targets": 52,
+      "covered": 50,
+      "partial_targets": 10,
+      "partial_covered": 8,
+      "rows": 186
+    },
+    "small-e2e_1280_0.05_court/check": {
+      "targets": 52,
+      "covered": 50,
+      "partial_targets": 10,
+      "partial_covered": 8,
+      "rows": 154
+    },
+    "small-e2e_1280_0.1/check": {
+      "targets": 52,
+      "covered": 50,
+      "partial_targets": 10,
+      "partial_covered": 8,
+      "rows": 112
+    },
+    "small-e2e_1280_0.1_court/check": {
+      "targets": 52,
+      "covered": 50,
+      "partial_targets": 10,
+      "partial_covered": 8,
+      "rows": 105
+    }
+  },
+  "frames": [
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "original_tracks",
+      "targets": 12,
+      "covered": 5,
+      "partial_targets": 5,
+      "partial_covered": 1,
+      "rows": 5,
+      "missing_point_indices": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "original_detections",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 26,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "control",
+      "targets": 12,
+      "covered": 5,
+      "partial_targets": 5,
+      "partial_covered": 1,
+      "rows": 5,
+      "missing_point_indices": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "lower_gates",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 15,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 13,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "court_confirm1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 13,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "court_overlap",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 14,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "court_all_observations",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 17,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "safe_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 14,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "safe_court_all_observations",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 18,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "safe_court_confirm1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 14,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "safe_court_overlap",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 15,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1280_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 67,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1280_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 36,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1280_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 37,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1280_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 21,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1280_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 26,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1280_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 18,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1920_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 152,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1920_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 69,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1920_0.05",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 5,
+      "partial_covered": 4,
+      "rows": 106,
+      "missing_point_indices": [
+        4
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1920_0.05_court",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 5,
+      "partial_covered": 4,
+      "rows": 49,
+      "missing_point_indices": [
+        4
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1920_0.1",
+      "targets": 12,
+      "covered": 10,
+      "partial_targets": 5,
+      "partial_covered": 4,
+      "rows": 58,
+      "missing_point_indices": [
+        4,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small_1920_0.1_court",
+      "targets": 12,
+      "covered": 10,
+      "partial_targets": 5,
+      "partial_covered": 4,
+      "rows": 31,
+      "missing_point_indices": [
+        4,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 57,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 37,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 23,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 25,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 19,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 134,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 61,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 100,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 48,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 58,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 29,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 61,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 34,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 41,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 26,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 25,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 5,
+      "partial_covered": 5,
+      "rows": 20,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "original_tracks",
+      "targets": 12,
+      "covered": 9,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 9,
+      "missing_point_indices": [
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "original_detections",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 23,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "control",
+      "targets": 12,
+      "covered": 9,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 9,
+      "missing_point_indices": [
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "lower_gates",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 17,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "court",
+      "targets": 12,
+      "covered": 10,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 11,
+      "missing_point_indices": [
+        7,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "court_confirm1",
+      "targets": 12,
+      "covered": 10,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 11,
+      "missing_point_indices": [
+        7,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "court_overlap",
+      "targets": 12,
+      "covered": 10,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 11,
+      "missing_point_indices": [
+        7,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "court_all_observations",
+      "targets": 12,
+      "covered": 10,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 13,
+      "missing_point_indices": [
+        7,
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "safe_court",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 17,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "safe_court_all_observations",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 20,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "safe_court_confirm1",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 17,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "safe_court_overlap",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 17,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1280_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 56,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1280_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 35,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1280_0.05",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 39,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1280_0.05_court",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 27,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1280_0.1",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 23,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1280_0.1_court",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 20,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1920_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 163,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1920_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 80,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1920_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 116,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1920_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 64,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1920_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 70,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small_1920_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 41,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.03",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 61,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.03_court",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 39,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.05",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 49,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.05_court",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 34,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.1",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 22,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.1_court",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 18,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 124,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 59,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 93,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 47,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 59,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 53,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 35,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 33,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 25,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 23,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 21,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "original_tracks",
+      "targets": 13,
+      "covered": 8,
+      "partial_targets": 3,
+      "partial_covered": 1,
+      "rows": 9,
+      "missing_point_indices": [
+        3,
+        4,
+        7,
+        8,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "original_detections",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 24,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "control",
+      "targets": 13,
+      "covered": 8,
+      "partial_targets": 3,
+      "partial_covered": 1,
+      "rows": 9,
+      "missing_point_indices": [
+        3,
+        4,
+        7,
+        8,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "lower_gates",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 17,
+      "missing_point_indices": [
+        3
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "court",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 14,
+      "missing_point_indices": [
+        3,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "court_confirm1",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 16,
+      "missing_point_indices": [
+        3,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "court_overlap",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 16,
+      "missing_point_indices": [
+        3,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "court_all_observations",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 21,
+      "missing_point_indices": [
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "safe_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 17,
+      "missing_point_indices": [
+        3
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "safe_court_all_observations",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 24,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "safe_court_confirm1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 19,
+      "missing_point_indices": [
+        3
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "safe_court_overlap",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 19,
+      "missing_point_indices": [
+        3
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 57,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 42,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 48,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 39,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 24,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 24,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1920_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 157,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1920_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 72,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1920_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 119,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1920_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 58,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1920_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 70,
+      "missing_point_indices": [
+        8
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small_1920_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 41,
+      "missing_point_indices": [
+        8
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 63,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 40,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 47,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 36,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 33,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 28,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 115,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 56,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 90,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 49,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 65,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 39,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 56,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 43,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 40,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 33,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 21,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 21,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "original_tracks",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 11,
+      "missing_point_indices": [
+        0,
+        8
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "original_detections",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 25,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "control",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 11,
+      "missing_point_indices": [
+        0,
+        8
+      ]
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "lower_gates",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 18,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 16,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "court_confirm1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 17,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "court_overlap",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 17,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "court_all_observations",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 19,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "safe_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 18,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "safe_court_all_observations",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 24,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "safe_court_confirm1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 19,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "safe_court_overlap",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 19,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 53,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 40,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 42,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 35,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 25,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 24,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1920_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 142,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1920_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 69,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1920_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 96,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1920_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 49,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1920_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 72,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small_1920_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 44,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 68,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 44,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 54,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 41,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 36,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1920_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 123,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1920_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 57,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1920_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 91,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1920_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 51,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1920_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 66,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "medium_1920_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 41,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small-e2e_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 49,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small-e2e_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 39,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small-e2e_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 37,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small-e2e_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small-e2e_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 24,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "variant": "small-e2e_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 24,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "original_tracks",
+      "targets": 13,
+      "covered": 7,
+      "partial_targets": 4,
+      "partial_covered": 0,
+      "rows": 7,
+      "missing_point_indices": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "original_detections",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 43,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "control",
+      "targets": 13,
+      "covered": 7,
+      "partial_targets": 4,
+      "partial_covered": 0,
+      "rows": 7,
+      "missing_point_indices": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "lower_gates",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 2,
+      "rows": 24,
+      "missing_point_indices": [
+        5,
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "court",
+      "targets": 13,
+      "covered": 10,
+      "partial_targets": 4,
+      "partial_covered": 2,
+      "rows": 19,
+      "missing_point_indices": [
+        5,
+        7,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "court_confirm1",
+      "targets": 13,
+      "covered": 10,
+      "partial_targets": 4,
+      "partial_covered": 2,
+      "rows": 19,
+      "missing_point_indices": [
+        5,
+        7,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "court_overlap",
+      "targets": 13,
+      "covered": 10,
+      "partial_targets": 4,
+      "partial_covered": 2,
+      "rows": 19,
+      "missing_point_indices": [
+        5,
+        7,
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "court_all_observations",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 29,
+      "missing_point_indices": [
+        12
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "safe_court",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 2,
+      "rows": 20,
+      "missing_point_indices": [
+        5,
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "safe_court_all_observations",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "safe_court_confirm1",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 2,
+      "rows": 20,
+      "missing_point_indices": [
+        5,
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "safe_court_overlap",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 4,
+      "partial_covered": 2,
+      "rows": 20,
+      "missing_point_indices": [
+        5,
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 92,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 52,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 67,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 43,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 43,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1920_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 164,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1920_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 59,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1920_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 131,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1920_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 55,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1920_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 88,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small_1920_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 46,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 93,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 46,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 71,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 41,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 48,
+      "missing_point_indices": [
+        5
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1280_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 30,
+      "missing_point_indices": [
+        5
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 165,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 57,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.05",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 126,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.05_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 52,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 88,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "medium_1920_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 4,
+      "partial_covered": 3,
+      "rows": 40,
+      "missing_point_indices": [
+        7
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 84,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 44,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 65,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 39,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 43,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "variant": "small-e2e_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 4,
+      "partial_covered": 4,
+      "rows": 30,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "original_tracks",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 11,
+      "missing_point_indices": [
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "original_detections",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 33,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "control",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 11,
+      "missing_point_indices": [
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "lower_gates",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 16,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 16,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "court_confirm1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 17,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "court_overlap",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 18,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "court_all_observations",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 30,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "safe_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 16,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "safe_court_all_observations",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "safe_court_confirm1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 17,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "safe_court_overlap",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 18,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1280_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 62,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1280_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 55,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1280_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 49,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1280_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 46,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1280_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 33,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1280_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1920_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 163,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1920_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 107,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1920_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 116,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1920_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 80,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1920_0.1",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 64,
+      "missing_point_indices": [
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small_1920_0.1_court",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 53,
+      "missing_point_indices": [
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 78,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 60,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 54,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 48,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 35,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1280_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 33,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 184,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 105,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 134,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 83,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.1",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 79,
+      "missing_point_indices": [
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "medium_1920_0.1_court",
+      "targets": 12,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 57,
+      "missing_point_indices": [
+        11
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.03",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 58,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.03_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 52,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.05",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 48,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.05_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 45,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.1",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 30,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 55,
+      "variant": "small-e2e_1280_0.1_court",
+      "targets": 12,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 2,
+      "rows": 29,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "original_tracks",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 0,
+      "rows": 11,
+      "missing_point_indices": [
+        8,
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "original_detections",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 33,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "control",
+      "targets": 13,
+      "covered": 11,
+      "partial_targets": 2,
+      "partial_covered": 0,
+      "rows": 11,
+      "missing_point_indices": [
+        8,
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "lower_gates",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 15,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 15,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "court_confirm1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 18,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "court_overlap",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 18,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "court_all_observations",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 28,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "safe_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 15,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "safe_court_all_observations",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 30,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "safe_court_confirm1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 19,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "safe_court_overlap",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 19,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1280_0.03",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 68,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1280_0.03_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 59,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1280_0.05",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 48,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1280_0.05_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 43,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1280_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 33,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1280_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 30,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1920_0.03",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 135,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1920_0.03_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 94,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1920_0.05",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 95,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1920_0.05_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 69,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1920_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 57,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small_1920_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 50,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.03",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 83,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.03_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 63,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.05",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 63,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.05_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 51,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 33,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1280_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 28,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.03",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 176,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.03_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 104,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.05",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 126,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.05_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 80,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 82,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "medium_1920_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 57,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.03",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 61,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.03_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 52,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.05",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 45,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.05_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 41,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 29,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 104,
+      "variant": "small-e2e_1280_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 2,
+      "partial_covered": 1,
+      "rows": 27,
+      "missing_point_indices": [
+        10
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "original_tracks",
+      "targets": 13,
+      "covered": 10,
+      "partial_targets": 3,
+      "partial_covered": 1,
+      "rows": 10,
+      "missing_point_indices": [
+        0,
+        6,
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "original_detections",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 39,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "control",
+      "targets": 13,
+      "covered": 10,
+      "partial_targets": 3,
+      "partial_covered": 1,
+      "rows": 10,
+      "missing_point_indices": [
+        0,
+        6,
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "lower_gates",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 18,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 15,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "court_confirm1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 18,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "court_overlap",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 18,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "court_all_observations",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 24,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "safe_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 17,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "safe_court_all_observations",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "safe_court_confirm1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 22,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "safe_court_overlap",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 22,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 104,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 73,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 68,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 51,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 39,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 31,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1920_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 182,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1920_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 92,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1920_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 126,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1920_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 72,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1920_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 72,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small_1920_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 53,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 110,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 66,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1280_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 81,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1280_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 52,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1280_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 48,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1280_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 37,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1920_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 175,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1920_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 84,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1920_0.05",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 141,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1920_0.05_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 75,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1920_0.1",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 87,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "medium_1920_0.1_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 51,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small-e2e_1280_0.03",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 88,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small-e2e_1280_0.03_court",
+      "targets": 13,
+      "covered": 13,
+      "partial_targets": 3,
+      "partial_covered": 3,
+      "rows": 67,
+      "missing_point_indices": []
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small-e2e_1280_0.05",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 64,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small-e2e_1280_0.05_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 49,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small-e2e_1280_0.1",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 38,
+      "missing_point_indices": [
+        9
+      ]
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "variant": "small-e2e_1280_0.1_court",
+      "targets": 13,
+      "covered": 12,
+      "partial_targets": 3,
+      "partial_covered": 2,
+      "rows": 33,
+      "missing_point_indices": [
+        9
+      ]
+    }
+  ]
+}

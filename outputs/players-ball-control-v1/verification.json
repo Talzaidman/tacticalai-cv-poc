@@ -1,0 +1,16 @@
+{
+  "attack_clip": {
+    "frames": 150,
+    "source_rows_unchanged": true,
+    "artifact_hashes_verified": true,
+    "control_only_on_measurements": true,
+    "ball_never_projected_as_floor_point": true
+  },
+  "attack_clip2": {
+    "frames": 175,
+    "source_rows_unchanged": true,
+    "artifact_hashes_verified": true,
+    "control_only_on_measurements": true,
+    "ball_never_projected_as_floor_point": true
+  }
+}

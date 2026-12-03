@@ -1,0 +1,3333 @@
+{
+  "split": "development",
+  "labels_sha256": "30cf0f3b70789f681c83ed66a890d6afa4eda924995ee13e17ac7eb76a6eaf25",
+  "code_sha256": "63f728445fa7d88ac31f495943339ff9198ee9a4c74cd62b4bf0cadf4a989899",
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "opencv-python": "4.12.0.88"
+  },
+  "threshold": 0.98,
+  "default_margin": 0.003,
+  "variants": [
+    {
+      "name": "baseline",
+      "comparison": "nearest",
+      "min_spacing": 0,
+      "max_overlap": 1.0,
+      "enriched": false,
+      "margin": 0.003,
+      "clips": [
+        {
+          "clip": "attack_clip",
+          "before": 18,
+          "after": 16,
+          "accepted": [
+            {
+              "before": 85,
+              "after": 106,
+              "gap_frames": 6,
+              "score": 0.986890971660614,
+              "accepted": true,
+              "outgoing_margin": null,
+              "incoming_margin": 0.006577193737030029,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 88,
+              "after": 101,
+              "gap_frames": 40,
+              "score": 0.9873149394989014,
+              "accepted": true,
+              "outgoing_margin": 0.006744503974914551,
+              "incoming_margin": 0.0035227537155151367,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+        },
+        {
+          "clip": "attack_clip2",
+          "before": 18,
+          "after": 15,
+          "accepted": [
+            {
+              "before": 214,
+              "after": 229,
+              "gap_frames": 23,
+              "score": 0.9850955605506897,
+              "accepted": true,
+              "outgoing_margin": 0.031056582927703857,
+              "incoming_margin": 0.006346642971038818,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 218,
+              "after": 225,
+              "gap_frames": 15,
+              "score": 0.9861586689949036,
+              "accepted": true,
+              "outgoing_margin": 0.0074097514152526855,
+              "incoming_margin": null,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 222,
+              "after": 227,
+              "gap_frames": 31,
+              "score": 0.9815542101860046,
+              "accepted": true,
+              "outgoing_margin": 0.021155953407287598,
+              "incoming_margin": 0.01975184679031372,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+        }
+      ],
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "predicted_same": true,
+          "outcome": "false_merge",
+          "score": 0.986890971660614,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            8,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9873149394989014,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            6,
+            6
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": 0.980231523513794,
+          "reason": "ambiguous",
+          "gallery_sizes": [
+            3,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": 0.9799619913101196,
+          "reason": "below_threshold",
+          "gallery_sizes": [
+            8,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9850955605506897,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            8,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9861586689949036,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            8
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9815542101860046,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            8
+          ]
+        }
+      ],
+      "counts": {
+        "correct_merge": 4,
+        "false_merge": 1,
+        "missed_connection": 1,
+        "correct_rejection": 1
+      },
+      "unreviewed_merges": 0,
+      "diagnostic_galleries": {
+        "attack_clip": {
+          "85": [
+            {
+              "frame": 0,
+              "image": "baseline/attack_clip/gallery/85-f0.jpg",
+              "quality": 61.3160266008719,
+              "overlap": 0.0,
+              "sharpness": 3944.129477485275
+            },
+            {
+              "frame": 63,
+              "image": "baseline/attack_clip/gallery/85-f63.jpg",
+              "quality": 24.41423079477,
+              "overlap": 0.1413793144605648,
+              "sharpness": 6628.788665844518
+            },
+            {
+              "frame": 65,
+              "image": "baseline/attack_clip/gallery/85-f65.jpg",
+              "quality": 28.33453606831614,
+              "overlap": 0.15878649524084157,
+              "sharpness": 6228.39250151115
+            },
+            {
+              "frame": 86,
+              "image": "baseline/attack_clip/gallery/85-f86.jpg",
+              "quality": 36.84813009086237,
+              "overlap": 0.0,
+              "sharpness": 3183.6456503212985
+            },
+            {
+              "frame": 97,
+              "image": "baseline/attack_clip/gallery/85-f97.jpg",
+              "quality": 31.010683383135678,
+              "overlap": 0.0,
+              "sharpness": 3461.0507516508687
+            },
+            {
+              "frame": 99,
+              "image": "baseline/attack_clip/gallery/85-f99.jpg",
+              "quality": 21.79882808714083,
+              "overlap": 0.0,
+              "sharpness": 3388.410063796895
+            },
+            {
+              "frame": 119,
+              "image": "baseline/attack_clip/gallery/85-f119.jpg",
+              "quality": 45.840187988075456,
+              "overlap": 0.0,
+              "sharpness": 2560.4090602166793
+            },
+            {
+              "frame": 140,
+              "image": "baseline/attack_clip/gallery/85-f140.jpg",
+              "quality": 11.71824521858761,
+              "overlap": 0.4266924134231418,
+              "sharpness": 5528.308526077098
+            }
+          ],
+          "106": [
+            {
+              "frame": 147,
+              "image": "baseline/attack_clip/gallery/106-f147.jpg",
+              "quality": 38.62948816713548,
+              "overlap": 0.0,
+              "sharpness": 2870.418713919617
+            },
+            {
+              "frame": 148,
+              "image": "baseline/attack_clip/gallery/106-f148.jpg",
+              "quality": 36.931298903718556,
+              "overlap": 0.0,
+              "sharpness": 2852.5001220908493
+            },
+            {
+              "frame": 149,
+              "image": "baseline/attack_clip/gallery/106-f149.jpg",
+              "quality": 32.1771164956328,
+              "overlap": 0.0,
+              "sharpness": 3038.628293453331
+            }
+          ]
+        },
+        "attack_clip2": {
+          "212": [
+            {
+              "frame": 8,
+              "image": "baseline/attack_clip2/gallery/212-f8.jpg",
+              "quality": 115.8218146017291,
+              "overlap": 0.0,
+              "sharpness": 424.4188066574627
+            },
+            {
+              "frame": 17,
+              "image": "baseline/attack_clip2/gallery/212-f17.jpg",
+              "quality": 101.55370479315414,
+              "overlap": 0.11718999195948002,
+              "sharpness": 841.4084881443987
+            },
+            {
+              "frame": 19,
+              "image": "baseline/attack_clip2/gallery/212-f19.jpg",
+              "quality": 79.63535557648366,
+              "overlap": 0.1646061427939562,
+              "sharpness": 764.129798195566
+            },
+            {
+              "frame": 25,
+              "image": "baseline/attack_clip2/gallery/212-f25.jpg",
+              "quality": 85.76525679427365,
+              "overlap": 0.08817791179284548,
+              "sharpness": 435.799044643798
+            },
+            {
+              "frame": 30,
+              "image": "baseline/attack_clip2/gallery/212-f30.jpg",
+              "quality": 37.61745477883113,
+              "overlap": 0.3308723235487289,
+              "sharpness": 480.11642101699243
+            },
+            {
+              "frame": 57,
+              "image": "baseline/attack_clip2/gallery/212-f57.jpg",
+              "quality": 36.46487267925765,
+              "overlap": 0.0,
+              "sharpness": 658.6077484044598
+            },
+            {
+              "frame": 58,
+              "image": "baseline/attack_clip2/gallery/212-f58.jpg",
+              "quality": 64.54517493842452,
+              "overlap": 0.0,
+              "sharpness": 812.347373615917
+            },
+            {
+              "frame": 59,
+              "image": "baseline/attack_clip2/gallery/212-f59.jpg",
+              "quality": 71.85054165432092,
+              "overlap": 0.0,
+              "sharpness": 742.7341623134739
+            }
+          ],
+          "219": [
+            {
+              "frame": 7,
+              "image": "baseline/attack_clip2/gallery/219-f7.jpg",
+              "quality": 88.9653182162783,
+              "overlap": 0.0,
+              "sharpness": 355.25409754080897
+            },
+            {
+              "frame": 31,
+              "image": "baseline/attack_clip2/gallery/219-f31.jpg",
+              "quality": 78.81144707076557,
+              "overlap": 0.0,
+              "sharpness": 666.0909611328282
+            },
+            {
+              "frame": 54,
+              "image": "baseline/attack_clip2/gallery/219-f54.jpg",
+              "quality": 41.95406386672215,
+              "overlap": 0.0,
+              "sharpness": 912.8984313638064
+            }
+          ],
+          "228": [
+            {
+              "frame": 143,
+              "image": "baseline/attack_clip2/gallery/228-f143.jpg",
+              "quality": 68.0659365894881,
+              "overlap": 0.0,
+              "sharpness": 835.5113063189596
+            },
+            {
+              "frame": 159,
+              "image": "baseline/attack_clip2/gallery/228-f159.jpg",
+              "quality": 98.49525298021211,
+              "overlap": 0.0,
+              "sharpness": 670.0862611344143
+            },
+            {
+              "frame": 174,
+              "image": "baseline/attack_clip2/gallery/228-f174.jpg",
+              "quality": 103.34766366040212,
+              "overlap": 0.0,
+              "sharpness": 715.7490157822294
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "one_to_one_only",
+      "comparison": "one_to_one",
+      "min_spacing": 0,
+      "max_overlap": 1.0,
+      "enriched": false,
+      "margin": 0.003,
+      "clips": [
+        {
+          "clip": "attack_clip",
+          "before": 18,
+          "after": 16,
+          "accepted": [
+            {
+              "before": 85,
+              "after": 106,
+              "gap_frames": 6,
+              "score": 0.9871715903282166,
+              "accepted": true,
+              "outgoing_margin": null,
+              "incoming_margin": 0.005913674831390381,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 88,
+              "after": 101,
+              "gap_frames": 40,
+              "score": 0.9864991307258606,
+              "accepted": true,
+              "outgoing_margin": 0.007218539714813232,
+              "incoming_margin": 0.0033628344535827637,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+        },
+        {
+          "clip": "attack_clip2",
+          "before": 18,
+          "after": 14,
+          "accepted": [
+            {
+              "before": 212,
+              "after": 228,
+              "gap_frames": 83,
+              "score": 0.9804118871688843,
+              "accepted": true,
+              "outgoing_margin": 0.02504587173461914,
+              "incoming_margin": 0.003125011920928955,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 214,
+              "after": 229,
+              "gap_frames": 23,
+              "score": 0.9862493276596069,
+              "accepted": true,
+              "outgoing_margin": 0.03191328048706055,
+              "incoming_margin": 0.008209228515625,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 218,
+              "after": 225,
+              "gap_frames": 15,
+              "score": 0.9861140251159668,
+              "accepted": true,
+              "outgoing_margin": 0.008073925971984863,
+              "incoming_margin": null,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 222,
+              "after": 227,
+              "gap_frames": 31,
+              "score": 0.9810489416122437,
+              "accepted": true,
+              "outgoing_margin": 0.021893560886383057,
+              "incoming_margin": 0.018550753593444824,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+        }
+      ],
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "predicted_same": true,
+          "outcome": "false_merge",
+          "score": 0.9871715903282166,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            8,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9864991307258606,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            6,
+            6
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": 0.9772868752479553,
+          "reason": "below_threshold",
+          "gallery_sizes": [
+            3,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "predicted_same": true,
+          "outcome": "false_merge",
+          "score": 0.9804118871688843,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            8,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9862493276596069,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            8,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9861140251159668,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            8
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9810489416122437,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            8
+          ]
+        }
+      ],
+      "counts": {
+        "correct_merge": 4,
+        "false_merge": 2,
+        "missed_connection": 1,
+        "correct_rejection": 0
+      },
+      "unreviewed_merges": 0,
+      "diagnostic_galleries": {
+        "attack_clip": {
+          "85": [
+            {
+              "frame": 0,
+              "image": "one_to_one_only/attack_clip/gallery/85-f0.jpg",
+              "quality": 61.3160266008719,
+              "overlap": 0.0,
+              "sharpness": 3944.129477485275
+            },
+            {
+              "frame": 63,
+              "image": "one_to_one_only/attack_clip/gallery/85-f63.jpg",
+              "quality": 24.41423079477,
+              "overlap": 0.1413793144605648,
+              "sharpness": 6628.788665844518
+            },
+            {
+              "frame": 65,
+              "image": "one_to_one_only/attack_clip/gallery/85-f65.jpg",
+              "quality": 28.33453606831614,
+              "overlap": 0.15878649524084157,
+              "sharpness": 6228.39250151115
+            },
+            {
+              "frame": 86,
+              "image": "one_to_one_only/attack_clip/gallery/85-f86.jpg",
+              "quality": 36.84813009086237,
+              "overlap": 0.0,
+              "sharpness": 3183.6456503212985
+            },
+            {
+              "frame": 97,
+              "image": "one_to_one_only/attack_clip/gallery/85-f97.jpg",
+              "quality": 31.010683383135678,
+              "overlap": 0.0,
+              "sharpness": 3461.0507516508687
+            },
+            {
+              "frame": 99,
+              "image": "one_to_one_only/attack_clip/gallery/85-f99.jpg",
+              "quality": 21.79882808714083,
+              "overlap": 0.0,
+              "sharpness": 3388.410063796895
+            },
+            {
+              "frame": 119,
+              "image": "one_to_one_only/attack_clip/gallery/85-f119.jpg",
+              "quality": 45.840187988075456,
+              "overlap": 0.0,
+              "sharpness": 2560.4090602166793
+            },
+            {
+              "frame": 140,
+              "image": "one_to_one_only/attack_clip/gallery/85-f140.jpg",
+              "quality": 11.71824521858761,
+              "overlap": 0.4266924134231418,
+              "sharpness": 5528.308526077098
+            }
+          ],
+          "106": [
+            {
+              "frame": 147,
+              "image": "one_to_one_only/attack_clip/gallery/106-f147.jpg",
+              "quality": 38.62948816713548,
+              "overlap": 0.0,
+              "sharpness": 2870.418713919617
+            },
+            {
+              "frame": 148,
+              "image": "one_to_one_only/attack_clip/gallery/106-f148.jpg",
+              "quality": 36.931298903718556,
+              "overlap": 0.0,
+              "sharpness": 2852.5001220908493
+            },
+            {
+              "frame": 149,
+              "image": "one_to_one_only/attack_clip/gallery/106-f149.jpg",
+              "quality": 32.1771164956328,
+              "overlap": 0.0,
+              "sharpness": 3038.628293453331
+            }
+          ]
+        },
+        "attack_clip2": {
+          "212": [
+            {
+              "frame": 8,
+              "image": "one_to_one_only/attack_clip2/gallery/212-f8.jpg",
+              "quality": 115.8218146017291,
+              "overlap": 0.0,
+              "sharpness": 424.4188066574627
+            },
+            {
+              "frame": 17,
+              "image": "one_to_one_only/attack_clip2/gallery/212-f17.jpg",
+              "quality": 101.55370479315414,
+              "overlap": 0.11718999195948002,
+              "sharpness": 841.4084881443987
+            },
+            {
+              "frame": 19,
+              "image": "one_to_one_only/attack_clip2/gallery/212-f19.jpg",
+              "quality": 79.63535557648366,
+              "overlap": 0.1646061427939562,
+              "sharpness": 764.129798195566
+            },
+            {
+              "frame": 25,
+              "image": "one_to_one_only/attack_clip2/gallery/212-f25.jpg",
+              "quality": 85.76525679427365,
+              "overlap": 0.08817791179284548,
+              "sharpness": 435.799044643798
+            },
+            {
+              "frame": 30,
+              "image": "one_to_one_only/attack_clip2/gallery/212-f30.jpg",
+              "quality": 37.61745477883113,
+              "overlap": 0.3308723235487289,
+              "sharpness": 480.11642101699243
+            },
+            {
+              "frame": 57,
+              "image": "one_to_one_only/attack_clip2/gallery/212-f57.jpg",
+              "quality": 36.46487267925765,
+              "overlap": 0.0,
+              "sharpness": 658.6077484044598
+            },
+            {
+              "frame": 58,
+              "image": "one_to_one_only/attack_clip2/gallery/212-f58.jpg",
+              "quality": 64.54517493842452,
+              "overlap": 0.0,
+              "sharpness": 812.347373615917
+            },
+            {
+              "frame": 59,
+              "image": "one_to_one_only/attack_clip2/gallery/212-f59.jpg",
+              "quality": 71.85054165432092,
+              "overlap": 0.0,
+              "sharpness": 742.7341623134739
+            }
+          ],
+          "219": [
+            {
+              "frame": 7,
+              "image": "one_to_one_only/attack_clip2/gallery/219-f7.jpg",
+              "quality": 88.9653182162783,
+              "overlap": 0.0,
+              "sharpness": 355.25409754080897
+            },
+            {
+              "frame": 31,
+              "image": "one_to_one_only/attack_clip2/gallery/219-f31.jpg",
+              "quality": 78.81144707076557,
+              "overlap": 0.0,
+              "sharpness": 666.0909611328282
+            },
+            {
+              "frame": 54,
+              "image": "one_to_one_only/attack_clip2/gallery/219-f54.jpg",
+              "quality": 41.95406386672215,
+              "overlap": 0.0,
+              "sharpness": 912.8984313638064
+            }
+          ],
+          "228": [
+            {
+              "frame": 143,
+              "image": "one_to_one_only/attack_clip2/gallery/228-f143.jpg",
+              "quality": 68.0659365894881,
+              "overlap": 0.0,
+              "sharpness": 835.5113063189596
+            },
+            {
+              "frame": 159,
+              "image": "one_to_one_only/attack_clip2/gallery/228-f159.jpg",
+              "quality": 98.49525298021211,
+              "overlap": 0.0,
+              "sharpness": 670.0862611344143
+            },
+            {
+              "frame": 174,
+              "image": "one_to_one_only/attack_clip2/gallery/228-f174.jpg",
+              "quality": 103.34766366040212,
+              "overlap": 0.0,
+              "sharpness": 715.7490157822294
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "spacing_only",
+      "comparison": "nearest",
+      "min_spacing": 5,
+      "max_overlap": 1.0,
+      "enriched": false,
+      "margin": 0.003,
+      "clips": [
+        {
+          "clip": "attack_clip",
+          "before": 18,
+          "after": 16,
+          "accepted": [
+            {
+              "before": 88,
+              "after": 101,
+              "gap_frames": 40,
+              "score": 0.9892740845680237,
+              "accepted": true,
+              "outgoing_margin": 0.012462854385375977,
+              "incoming_margin": 0.008127689361572266,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 100,
+              "after": 103,
+              "gap_frames": 32,
+              "score": 0.9807034730911255,
+              "accepted": true,
+              "outgoing_margin": 0.00976872444152832,
+              "incoming_margin": 0.0034320950508117676,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+        },
+        {
+          "clip": "attack_clip2",
+          "before": 18,
+          "after": 15,
+          "accepted": [
+            {
+              "before": 214,
+              "after": 229,
+              "gap_frames": 23,
+              "score": 0.9850955605506897,
+              "accepted": true,
+              "outgoing_margin": 0.031056582927703857,
+              "incoming_margin": 0.006346642971038818,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 218,
+              "after": 225,
+              "gap_frames": 15,
+              "score": 0.9861586689949036,
+              "accepted": true,
+              "outgoing_margin": 0.0074097514152526855,
+              "incoming_margin": null,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 222,
+              "after": 227,
+              "gap_frames": 31,
+              "score": 0.9815542101860046,
+              "accepted": true,
+              "outgoing_margin": 0.021155953407287598,
+              "incoming_margin": 0.02196556329727173,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+        }
+      ],
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            6,
+            1
+          ]
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9892740845680237,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": 0.980231523513794,
+          "reason": "ambiguous",
+          "gallery_sizes": [
+            3,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": 0.9790595769882202,
+          "reason": "below_threshold",
+          "gallery_sizes": [
+            5,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9850955605506897,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            6,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9861586689949036,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            6
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9815542101860046,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            6
+          ]
+        }
+      ],
+      "counts": {
+        "correct_merge": 4,
+        "false_merge": 0,
+        "missed_connection": 1,
+        "correct_rejection": 2
+      },
+      "unreviewed_merges": 1,
+      "diagnostic_galleries": {
+        "attack_clip": {
+          "85": [
+            {
+              "frame": 0,
+              "image": "spacing_only/attack_clip/gallery/85-f0.jpg",
+              "quality": 61.3160266008719,
+              "overlap": 0.0,
+              "sharpness": 3944.129477485275
+            },
+            {
+              "frame": 65,
+              "image": "spacing_only/attack_clip/gallery/85-f65.jpg",
+              "quality": 28.33453606831614,
+              "overlap": 0.15878649524084157,
+              "sharpness": 6228.39250151115
+            },
+            {
+              "frame": 86,
+              "image": "spacing_only/attack_clip/gallery/85-f86.jpg",
+              "quality": 36.84813009086237,
+              "overlap": 0.0,
+              "sharpness": 3183.6456503212985
+            },
+            {
+              "frame": 97,
+              "image": "spacing_only/attack_clip/gallery/85-f97.jpg",
+              "quality": 31.010683383135678,
+              "overlap": 0.0,
+              "sharpness": 3461.0507516508687
+            },
+            {
+              "frame": 119,
+              "image": "spacing_only/attack_clip/gallery/85-f119.jpg",
+              "quality": 45.840187988075456,
+              "overlap": 0.0,
+              "sharpness": 2560.4090602166793
+            },
+            {
+              "frame": 140,
+              "image": "spacing_only/attack_clip/gallery/85-f140.jpg",
+              "quality": 11.71824521858761,
+              "overlap": 0.4266924134231418,
+              "sharpness": 5528.308526077098
+            }
+          ],
+          "106": [
+            {
+              "frame": 147,
+              "image": "spacing_only/attack_clip/gallery/106-f147.jpg",
+              "quality": 38.62948816713548,
+              "overlap": 0.0,
+              "sharpness": 2870.418713919617
+            }
+          ]
+        },
+        "attack_clip2": {
+          "212": [
+            {
+              "frame": 8,
+              "image": "spacing_only/attack_clip2/gallery/212-f8.jpg",
+              "quality": 115.8218146017291,
+              "overlap": 0.0,
+              "sharpness": 424.4188066574627
+            },
+            {
+              "frame": 17,
+              "image": "spacing_only/attack_clip2/gallery/212-f17.jpg",
+              "quality": 101.55370479315414,
+              "overlap": 0.11718999195948002,
+              "sharpness": 841.4084881443987
+            },
+            {
+              "frame": 25,
+              "image": "spacing_only/attack_clip2/gallery/212-f25.jpg",
+              "quality": 85.76525679427365,
+              "overlap": 0.08817791179284548,
+              "sharpness": 435.799044643798
+            },
+            {
+              "frame": 30,
+              "image": "spacing_only/attack_clip2/gallery/212-f30.jpg",
+              "quality": 37.61745477883113,
+              "overlap": 0.3308723235487289,
+              "sharpness": 480.11642101699243
+            },
+            {
+              "frame": 59,
+              "image": "spacing_only/attack_clip2/gallery/212-f59.jpg",
+              "quality": 71.85054165432092,
+              "overlap": 0.0,
+              "sharpness": 742.7341623134739
+            }
+          ],
+          "219": [
+            {
+              "frame": 7,
+              "image": "spacing_only/attack_clip2/gallery/219-f7.jpg",
+              "quality": 88.9653182162783,
+              "overlap": 0.0,
+              "sharpness": 355.25409754080897
+            },
+            {
+              "frame": 31,
+              "image": "spacing_only/attack_clip2/gallery/219-f31.jpg",
+              "quality": 78.81144707076557,
+              "overlap": 0.0,
+              "sharpness": 666.0909611328282
+            },
+            {
+              "frame": 54,
+              "image": "spacing_only/attack_clip2/gallery/219-f54.jpg",
+              "quality": 41.95406386672215,
+              "overlap": 0.0,
+              "sharpness": 912.8984313638064
+            }
+          ],
+          "228": [
+            {
+              "frame": 143,
+              "image": "spacing_only/attack_clip2/gallery/228-f143.jpg",
+              "quality": 68.0659365894881,
+              "overlap": 0.0,
+              "sharpness": 835.5113063189596
+            },
+            {
+              "frame": 159,
+              "image": "spacing_only/attack_clip2/gallery/228-f159.jpg",
+              "quality": 98.49525298021211,
+              "overlap": 0.0,
+              "sharpness": 670.0862611344143
+            },
+            {
+              "frame": 174,
+              "image": "spacing_only/attack_clip2/gallery/228-f174.jpg",
+              "quality": 103.34766366040212,
+              "overlap": 0.0,
+              "sharpness": 715.7490157822294
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "spacing_one_to_one",
+      "comparison": "one_to_one",
+      "min_spacing": 5,
+      "max_overlap": 1.0,
+      "enriched": false,
+      "margin": 0.003,
+      "clips": [
+        {
+          "clip": "attack_clip",
+          "before": 18,
+          "after": 17,
+          "accepted": [
+            {
+              "before": 88,
+              "after": 101,
+              "gap_frames": 40,
+              "score": 0.9890020489692688,
+              "accepted": true,
+              "outgoing_margin": 0.013559043407440186,
+              "incoming_margin": 0.010715961456298828,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+        },
+        {
+          "clip": "attack_clip2",
+          "before": 18,
+          "after": 15,
+          "accepted": [
+            {
+              "before": 214,
+              "after": 229,
+              "gap_frames": 23,
+              "score": 0.9862493276596069,
+              "accepted": true,
+              "outgoing_margin": 0.03390192985534668,
+              "incoming_margin": 0.008209228515625,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 218,
+              "after": 225,
+              "gap_frames": 15,
+              "score": 0.9858075380325317,
+              "accepted": true,
+              "outgoing_margin": 0.007767438888549805,
+              "incoming_margin": null,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 222,
+              "after": 227,
+              "gap_frames": 31,
+              "score": 0.9814522862434387,
+              "accepted": true,
+              "outgoing_margin": 0.022296905517578125,
+              "incoming_margin": 0.023438990116119385,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+        }
+      ],
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            6,
+            1
+          ]
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9890020489692688,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": 0.9772868752479553,
+          "reason": "below_threshold",
+          "gallery_sizes": [
+            3,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": 0.9789848923683167,
+          "reason": "below_threshold",
+          "gallery_sizes": [
+            5,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9862493276596069,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            6,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9858075380325317,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            6
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9814522862434387,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            3,
+            6
+          ]
+        }
+      ],
+      "counts": {
+        "correct_merge": 4,
+        "false_merge": 0,
+        "missed_connection": 1,
+        "correct_rejection": 2
+      },
+      "unreviewed_merges": 0,
+      "diagnostic_galleries": {
+        "attack_clip": {
+          "85": [
+            {
+              "frame": 0,
+              "image": "spacing_one_to_one/attack_clip/gallery/85-f0.jpg",
+              "quality": 61.3160266008719,
+              "overlap": 0.0,
+              "sharpness": 3944.129477485275
+            },
+            {
+              "frame": 65,
+              "image": "spacing_one_to_one/attack_clip/gallery/85-f65.jpg",
+              "quality": 28.33453606831614,
+              "overlap": 0.15878649524084157,
+              "sharpness": 6228.39250151115
+            },
+            {
+              "frame": 86,
+              "image": "spacing_one_to_one/attack_clip/gallery/85-f86.jpg",
+              "quality": 36.84813009086237,
+              "overlap": 0.0,
+              "sharpness": 3183.6456503212985
+            },
+            {
+              "frame": 97,
+              "image": "spacing_one_to_one/attack_clip/gallery/85-f97.jpg",
+              "quality": 31.010683383135678,
+              "overlap": 0.0,
+              "sharpness": 3461.0507516508687
+            },
+            {
+              "frame": 119,
+              "image": "spacing_one_to_one/attack_clip/gallery/85-f119.jpg",
+              "quality": 45.840187988075456,
+              "overlap": 0.0,
+              "sharpness": 2560.4090602166793
+            },
+            {
+              "frame": 140,
+              "image": "spacing_one_to_one/attack_clip/gallery/85-f140.jpg",
+              "quality": 11.71824521858761,
+              "overlap": 0.4266924134231418,
+              "sharpness": 5528.308526077098
+            }
+          ],
+          "106": [
+            {
+              "frame": 147,
+              "image": "spacing_one_to_one/attack_clip/gallery/106-f147.jpg",
+              "quality": 38.62948816713548,
+              "overlap": 0.0,
+              "sharpness": 2870.418713919617
+            }
+          ]
+        },
+        "attack_clip2": {
+          "212": [
+            {
+              "frame": 8,
+              "image": "spacing_one_to_one/attack_clip2/gallery/212-f8.jpg",
+              "quality": 115.8218146017291,
+              "overlap": 0.0,
+              "sharpness": 424.4188066574627
+            },
+            {
+              "frame": 17,
+              "image": "spacing_one_to_one/attack_clip2/gallery/212-f17.jpg",
+              "quality": 101.55370479315414,
+              "overlap": 0.11718999195948002,
+              "sharpness": 841.4084881443987
+            },
+            {
+              "frame": 25,
+              "image": "spacing_one_to_one/attack_clip2/gallery/212-f25.jpg",
+              "quality": 85.76525679427365,
+              "overlap": 0.08817791179284548,
+              "sharpness": 435.799044643798
+            },
+            {
+              "frame": 30,
+              "image": "spacing_one_to_one/attack_clip2/gallery/212-f30.jpg",
+              "quality": 37.61745477883113,
+              "overlap": 0.3308723235487289,
+              "sharpness": 480.11642101699243
+            },
+            {
+              "frame": 59,
+              "image": "spacing_one_to_one/attack_clip2/gallery/212-f59.jpg",
+              "quality": 71.85054165432092,
+              "overlap": 0.0,
+              "sharpness": 742.7341623134739
+            }
+          ],
+          "219": [
+            {
+              "frame": 7,
+              "image": "spacing_one_to_one/attack_clip2/gallery/219-f7.jpg",
+              "quality": 88.9653182162783,
+              "overlap": 0.0,
+              "sharpness": 355.25409754080897
+            },
+            {
+              "frame": 31,
+              "image": "spacing_one_to_one/attack_clip2/gallery/219-f31.jpg",
+              "quality": 78.81144707076557,
+              "overlap": 0.0,
+              "sharpness": 666.0909611328282
+            },
+            {
+              "frame": 54,
+              "image": "spacing_one_to_one/attack_clip2/gallery/219-f54.jpg",
+              "quality": 41.95406386672215,
+              "overlap": 0.0,
+              "sharpness": 912.8984313638064
+            }
+          ],
+          "228": [
+            {
+              "frame": 143,
+              "image": "spacing_one_to_one/attack_clip2/gallery/228-f143.jpg",
+              "quality": 68.0659365894881,
+              "overlap": 0.0,
+              "sharpness": 835.5113063189596
+            },
+            {
+              "frame": 159,
+              "image": "spacing_one_to_one/attack_clip2/gallery/228-f159.jpg",
+              "quality": 98.49525298021211,
+              "overlap": 0.0,
+              "sharpness": 670.0862611344143
+            },
+            {
+              "frame": 174,
+              "image": "spacing_one_to_one/attack_clip2/gallery/228-f174.jpg",
+              "quality": 103.34766366040212,
+              "overlap": 0.0,
+              "sharpness": 715.7490157822294
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "strict_overlap",
+      "comparison": "nearest",
+      "min_spacing": 5,
+      "max_overlap": 0.15,
+      "enriched": false,
+      "margin": 0.003,
+      "clips": [
+        {
+          "clip": "attack_clip",
+          "before": 18,
+          "after": 17,
+          "accepted": [
+            {
+              "before": 94,
+              "after": 103,
+              "gap_frames": 60,
+              "score": 0.9814876317977905,
+              "accepted": true,
+              "outgoing_margin": 0.019634246826171875,
+              "incoming_margin": 0.004676401615142822,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+        },
+        {
+          "clip": "attack_clip2",
+          "before": 18,
+          "after": 17,
+          "accepted": [
+            {
+              "before": 214,
+              "after": 229,
+              "gap_frames": 23,
+              "score": 0.9853265285491943,
+              "accepted": true,
+              "outgoing_margin": 0.03127121925354004,
+              "incoming_margin": 0.02856314182281494,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+        }
+      ],
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            5,
+            1
+          ]
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            3,
+            2
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": 0.980231523513794,
+          "reason": "ambiguous",
+          "gallery_sizes": [
+            3,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": 0.9791042804718018,
+          "reason": "below_threshold",
+          "gallery_sizes": [
+            4,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9853265285491943,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            5,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            0,
+            4
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            1,
+            1
+          ]
+        }
+      ],
+      "counts": {
+        "correct_merge": 1,
+        "false_merge": 0,
+        "missed_connection": 4,
+        "correct_rejection": 2
+      },
+      "unreviewed_merges": 1,
+      "diagnostic_galleries": {
+        "attack_clip": {
+          "85": [
+            {
+              "frame": 0,
+              "image": "strict_overlap/attack_clip/gallery/85-f0.jpg",
+              "quality": 61.3160266008719,
+              "overlap": 0.0,
+              "sharpness": 3944.129477485275
+            },
+            {
+              "frame": 63,
+              "image": "strict_overlap/attack_clip/gallery/85-f63.jpg",
+              "quality": 24.41423079477,
+              "overlap": 0.1413793144605648,
+              "sharpness": 6628.788665844518
+            },
+            {
+              "frame": 86,
+              "image": "strict_overlap/attack_clip/gallery/85-f86.jpg",
+              "quality": 36.84813009086237,
+              "overlap": 0.0,
+              "sharpness": 3183.6456503212985
+            },
+            {
+              "frame": 97,
+              "image": "strict_overlap/attack_clip/gallery/85-f97.jpg",
+              "quality": 31.010683383135678,
+              "overlap": 0.0,
+              "sharpness": 3461.0507516508687
+            },
+            {
+              "frame": 119,
+              "image": "strict_overlap/attack_clip/gallery/85-f119.jpg",
+              "quality": 45.840187988075456,
+              "overlap": 0.0,
+              "sharpness": 2560.4090602166793
+            }
+          ],
+          "106": [
+            {
+              "frame": 147,
+              "image": "strict_overlap/attack_clip/gallery/106-f147.jpg",
+              "quality": 38.62948816713548,
+              "overlap": 0.0,
+              "sharpness": 2870.418713919617
+            }
+          ]
+        },
+        "attack_clip2": {
+          "212": [
+            {
+              "frame": 8,
+              "image": "strict_overlap/attack_clip2/gallery/212-f8.jpg",
+              "quality": 115.8218146017291,
+              "overlap": 0.0,
+              "sharpness": 424.4188066574627
+            },
+            {
+              "frame": 17,
+              "image": "strict_overlap/attack_clip2/gallery/212-f17.jpg",
+              "quality": 101.55370479315414,
+              "overlap": 0.11718999195948002,
+              "sharpness": 841.4084881443987
+            },
+            {
+              "frame": 25,
+              "image": "strict_overlap/attack_clip2/gallery/212-f25.jpg",
+              "quality": 85.76525679427365,
+              "overlap": 0.08817791179284548,
+              "sharpness": 435.799044643798
+            },
+            {
+              "frame": 59,
+              "image": "strict_overlap/attack_clip2/gallery/212-f59.jpg",
+              "quality": 71.85054165432092,
+              "overlap": 0.0,
+              "sharpness": 742.7341623134739
+            }
+          ],
+          "219": [
+            {
+              "frame": 7,
+              "image": "strict_overlap/attack_clip2/gallery/219-f7.jpg",
+              "quality": 88.9653182162783,
+              "overlap": 0.0,
+              "sharpness": 355.25409754080897
+            },
+            {
+              "frame": 31,
+              "image": "strict_overlap/attack_clip2/gallery/219-f31.jpg",
+              "quality": 78.81144707076557,
+              "overlap": 0.0,
+              "sharpness": 666.0909611328282
+            },
+            {
+              "frame": 54,
+              "image": "strict_overlap/attack_clip2/gallery/219-f54.jpg",
+              "quality": 41.95406386672215,
+              "overlap": 0.0,
+              "sharpness": 912.8984313638064
+            }
+          ],
+          "228": [
+            {
+              "frame": 143,
+              "image": "strict_overlap/attack_clip2/gallery/228-f143.jpg",
+              "quality": 68.0659365894881,
+              "overlap": 0.0,
+              "sharpness": 835.5113063189596
+            },
+            {
+              "frame": 159,
+              "image": "strict_overlap/attack_clip2/gallery/228-f159.jpg",
+              "quality": 98.49525298021211,
+              "overlap": 0.0,
+              "sharpness": 670.0862611344143
+            },
+            {
+              "frame": 174,
+              "image": "strict_overlap/attack_clip2/gallery/228-f174.jpg",
+              "quality": 103.34766366040212,
+              "overlap": 0.0,
+              "sharpness": 715.7490157822294
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "strict_overlap_one_to_one",
+      "comparison": "one_to_one",
+      "min_spacing": 5,
+      "max_overlap": 0.15,
+      "enriched": false,
+      "margin": 0.003,
+      "clips": [
+        {
+          "clip": "attack_clip",
+          "before": 18,
+          "after": 17,
+          "accepted": [
+            {
+              "before": 94,
+              "after": 103,
+              "gap_frames": 60,
+              "score": 0.9805080890655518,
+              "accepted": true,
+              "outgoing_margin": 0.02082926034927368,
+              "incoming_margin": 0.0050650835037231445,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+        },
+        {
+          "clip": "attack_clip2",
+          "before": 18,
+          "after": 17,
+          "accepted": [
+            {
+              "before": 214,
+              "after": 229,
+              "gap_frames": 23,
+              "score": 0.9862493276596069,
+              "accepted": true,
+              "outgoing_margin": 0.03390192985534668,
+              "incoming_margin": 0.029967010021209717,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+        }
+      ],
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            5,
+            1
+          ]
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            3,
+            2
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": 0.9772868752479553,
+          "reason": "below_threshold",
+          "gallery_sizes": [
+            3,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": 0.9789848923683167,
+          "reason": "below_threshold",
+          "gallery_sizes": [
+            4,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9862493276596069,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            5,
+            3
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            0,
+            4
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            1,
+            1
+          ]
+        }
+      ],
+      "counts": {
+        "correct_merge": 1,
+        "false_merge": 0,
+        "missed_connection": 4,
+        "correct_rejection": 2
+      },
+      "unreviewed_merges": 1,
+      "diagnostic_galleries": {
+        "attack_clip": {
+          "85": [
+            {
+              "frame": 0,
+              "image": "strict_overlap_one_to_one/attack_clip/gallery/85-f0.jpg",
+              "quality": 61.3160266008719,
+              "overlap": 0.0,
+              "sharpness": 3944.129477485275
+            },
+            {
+              "frame": 63,
+              "image": "strict_overlap_one_to_one/attack_clip/gallery/85-f63.jpg",
+              "quality": 24.41423079477,
+              "overlap": 0.1413793144605648,
+              "sharpness": 6628.788665844518
+            },
+            {
+              "frame": 86,
+              "image": "strict_overlap_one_to_one/attack_clip/gallery/85-f86.jpg",
+              "quality": 36.84813009086237,
+              "overlap": 0.0,
+              "sharpness": 3183.6456503212985
+            },
+            {
+              "frame": 97,
+              "image": "strict_overlap_one_to_one/attack_clip/gallery/85-f97.jpg",
+              "quality": 31.010683383135678,
+              "overlap": 0.0,
+              "sharpness": 3461.0507516508687
+            },
+            {
+              "frame": 119,
+              "image": "strict_overlap_one_to_one/attack_clip/gallery/85-f119.jpg",
+              "quality": 45.840187988075456,
+              "overlap": 0.0,
+              "sharpness": 2560.4090602166793
+            }
+          ],
+          "106": [
+            {
+              "frame": 147,
+              "image": "strict_overlap_one_to_one/attack_clip/gallery/106-f147.jpg",
+              "quality": 38.62948816713548,
+              "overlap": 0.0,
+              "sharpness": 2870.418713919617
+            }
+          ]
+        },
+        "attack_clip2": {
+          "212": [
+            {
+              "frame": 8,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/212-f8.jpg",
+              "quality": 115.8218146017291,
+              "overlap": 0.0,
+              "sharpness": 424.4188066574627
+            },
+            {
+              "frame": 17,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/212-f17.jpg",
+              "quality": 101.55370479315414,
+              "overlap": 0.11718999195948002,
+              "sharpness": 841.4084881443987
+            },
+            {
+              "frame": 25,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/212-f25.jpg",
+              "quality": 85.76525679427365,
+              "overlap": 0.08817791179284548,
+              "sharpness": 435.799044643798
+            },
+            {
+              "frame": 59,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/212-f59.jpg",
+              "quality": 71.85054165432092,
+              "overlap": 0.0,
+              "sharpness": 742.7341623134739
+            }
+          ],
+          "219": [
+            {
+              "frame": 7,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/219-f7.jpg",
+              "quality": 88.9653182162783,
+              "overlap": 0.0,
+              "sharpness": 355.25409754080897
+            },
+            {
+              "frame": 31,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/219-f31.jpg",
+              "quality": 78.81144707076557,
+              "overlap": 0.0,
+              "sharpness": 666.0909611328282
+            },
+            {
+              "frame": 54,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/219-f54.jpg",
+              "quality": 41.95406386672215,
+              "overlap": 0.0,
+              "sharpness": 912.8984313638064
+            }
+          ],
+          "228": [
+            {
+              "frame": 143,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/228-f143.jpg",
+              "quality": 68.0659365894881,
+              "overlap": 0.0,
+              "sharpness": 835.5113063189596
+            },
+            {
+              "frame": 159,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/228-f159.jpg",
+              "quality": 98.49525298021211,
+              "overlap": 0.0,
+              "sharpness": 670.0862611344143
+            },
+            {
+              "frame": 174,
+              "image": "strict_overlap_one_to_one/attack_clip2/gallery/228-f174.jpg",
+              "quality": 103.34766366040212,
+              "overlap": 0.0,
+              "sharpness": 715.7490157822294
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "enriched_nearest",
+      "comparison": "nearest",
+      "min_spacing": 5,
+      "max_overlap": 1.0,
+      "enriched": true,
+      "margin": 0.003,
+      "clips": [
+        {
+          "clip": "attack_clip",
+          "before": 18,
+          "after": 16,
+          "accepted": [
+            {
+              "before": 88,
+              "after": 101,
+              "gap_frames": 40,
+              "score": 0.9892801642417908,
+              "accepted": true,
+              "outgoing_margin": 0.010569989681243896,
+              "incoming_margin": 0.004722297191619873,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 100,
+              "after": 103,
+              "gap_frames": 32,
+              "score": 0.9824776649475098,
+              "accepted": true,
+              "outgoing_margin": 0.010688424110412598,
+              "incoming_margin": 0.0037113428115844727,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "8fae3e3052c7de8d4f7b275d2af878e4ff36752828b461b8fb22162bada080e5",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+        },
+        {
+          "clip": "attack_clip2",
+          "before": 18,
+          "after": 15,
+          "accepted": [
+            {
+              "before": 214,
+              "after": 229,
+              "gap_frames": 23,
+              "score": 0.9876489639282227,
+              "accepted": true,
+              "outgoing_margin": 0.031124234199523926,
+              "incoming_margin": 0.007495284080505371,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 218,
+              "after": 225,
+              "gap_frames": 15,
+              "score": 0.9870200157165527,
+              "accepted": true,
+              "outgoing_margin": 0.006866335868835449,
+              "incoming_margin": null,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 222,
+              "after": 227,
+              "gap_frames": 31,
+              "score": 0.9838600754737854,
+              "accepted": true,
+              "outgoing_margin": 0.022451162338256836,
+              "incoming_margin": 0.0235251784324646,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "1e5000b20ec78893cdeed168eb4f7d8d7cca2ffe8938a8f29c19b93e214ef971",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+        }
+      ],
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            8,
+            1
+          ]
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9892801642417908,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            5,
+            8
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": 0.9833569526672363,
+          "reason": "ambiguous",
+          "gallery_sizes": [
+            8,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": 0.981711745262146,
+          "reason": "ambiguous",
+          "gallery_sizes": [
+            6,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9876489639282227,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            8,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9870200157165527,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            5,
+            8
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9838600754737854,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            6,
+            7
+          ]
+        }
+      ],
+      "counts": {
+        "correct_merge": 4,
+        "false_merge": 0,
+        "missed_connection": 1,
+        "correct_rejection": 2
+      },
+      "unreviewed_merges": 1,
+      "diagnostic_galleries": {
+        "attack_clip": {
+          "85": [
+            {
+              "frame": 1,
+              "image": "enriched_nearest/attack_clip/gallery/85-f1.jpg",
+              "quality": 61.822817885369524,
+              "overlap": 0.0,
+              "sharpness": 3512.26418951878
+            },
+            {
+              "frame": 17,
+              "image": "enriched_nearest/attack_clip/gallery/85-f17.jpg",
+              "quality": 51.85375941852173,
+              "overlap": 0.0,
+              "sharpness": 3126.06765432141
+            },
+            {
+              "frame": 34,
+              "image": "enriched_nearest/attack_clip/gallery/85-f34.jpg",
+              "quality": 38.29399578886861,
+              "overlap": 0.0,
+              "sharpness": 4576.932998673605
+            },
+            {
+              "frame": 54,
+              "image": "enriched_nearest/attack_clip/gallery/85-f54.jpg",
+              "quality": 45.12809846143441,
+              "overlap": 0.0,
+              "sharpness": 5461.061284199095
+            },
+            {
+              "frame": 90,
+              "image": "enriched_nearest/attack_clip/gallery/85-f90.jpg",
+              "quality": 42.68032859896373,
+              "overlap": 0.0,
+              "sharpness": 3442.9366616177726
+            },
+            {
+              "frame": 108,
+              "image": "enriched_nearest/attack_clip/gallery/85-f108.jpg",
+              "quality": 47.268908984695294,
+              "overlap": 0.0,
+              "sharpness": 3301.6945449394993
+            },
+            {
+              "frame": 113,
+              "image": "enriched_nearest/attack_clip/gallery/85-f113.jpg",
+              "quality": 46.550165398829016,
+              "overlap": 0.0,
+              "sharpness": 2023.6946219135802
+            },
+            {
+              "frame": 125,
+              "image": "enriched_nearest/attack_clip/gallery/85-f125.jpg",
+              "quality": 45.306366556090694,
+              "overlap": 0.0,
+              "sharpness": 2469.088805709159
+            }
+          ],
+          "106": [
+            {
+              "frame": 147,
+              "image": "enriched_nearest/attack_clip/gallery/106-f147.jpg",
+              "quality": 38.62948816713548,
+              "overlap": 0.0,
+              "sharpness": 2870.418713919617
+            }
+          ]
+        },
+        "attack_clip2": {
+          "212": [
+            {
+              "frame": 2,
+              "image": "enriched_nearest/attack_clip2/gallery/212-f2.jpg",
+              "quality": 120.9616025211,
+              "overlap": 0.0,
+              "sharpness": 386.95764884072054
+            },
+            {
+              "frame": 8,
+              "image": "enriched_nearest/attack_clip2/gallery/212-f8.jpg",
+              "quality": 115.8218146017291,
+              "overlap": 0.0,
+              "sharpness": 424.4188066574627
+            },
+            {
+              "frame": 16,
+              "image": "enriched_nearest/attack_clip2/gallery/212-f16.jpg",
+              "quality": 101.1792579080737,
+              "overlap": 0.04422680455560958,
+              "sharpness": 601.8301089327249
+            },
+            {
+              "frame": 21,
+              "image": "enriched_nearest/attack_clip2/gallery/212-f21.jpg",
+              "quality": 70.27746287574904,
+              "overlap": 0.10623379010472382,
+              "sharpness": 490.15432095213447
+            },
+            {
+              "frame": 26,
+              "image": "enriched_nearest/attack_clip2/gallery/212-f26.jpg",
+              "quality": 69.87203833089141,
+              "overlap": 0.07063260315066001,
+              "sharpness": 384.5164627678314
+            },
+            {
+              "frame": 59,
+              "image": "enriched_nearest/attack_clip2/gallery/212-f59.jpg",
+              "quality": 71.85054165432092,
+              "overlap": 0.0,
+              "sharpness": 742.7341623134739
+            }
+          ],
+          "219": [
+            {
+              "frame": 8,
+              "image": "enriched_nearest/attack_clip2/gallery/219-f8.jpg",
+              "quality": 91.38904355105137,
+              "overlap": 0.0,
+              "sharpness": 389.5867667520823
+            },
+            {
+              "frame": 17,
+              "image": "enriched_nearest/attack_clip2/gallery/219-f17.jpg",
+              "quality": 104.21009044586204,
+              "overlap": 0.0,
+              "sharpness": 323.24970582447855
+            },
+            {
+              "frame": 22,
+              "image": "enriched_nearest/attack_clip2/gallery/219-f22.jpg",
+              "quality": 100.20993492908879,
+              "overlap": 0.0,
+              "sharpness": 307.3828194122575
+            },
+            {
+              "frame": 27,
+              "image": "enriched_nearest/attack_clip2/gallery/219-f27.jpg",
+              "quality": 95.11259610381302,
+              "overlap": 0.0,
+              "sharpness": 455.02205171603606
+            },
+            {
+              "frame": 33,
+              "image": "enriched_nearest/attack_clip2/gallery/219-f33.jpg",
+              "quality": 105.54778364929692,
+              "overlap": 0.0,
+              "sharpness": 814.5497060717746
+            },
+            {
+              "frame": 38,
+              "image": "enriched_nearest/attack_clip2/gallery/219-f38.jpg",
+              "quality": 78.12568233505118,
+              "overlap": 0.0,
+              "sharpness": 567.101708420894
+            },
+            {
+              "frame": 43,
+              "image": "enriched_nearest/attack_clip2/gallery/219-f43.jpg",
+              "quality": 117.58147114178722,
+              "overlap": 0.0,
+              "sharpness": 600.2577842190545
+            },
+            {
+              "frame": 48,
+              "image": "enriched_nearest/attack_clip2/gallery/219-f48.jpg",
+              "quality": 97.39816351241927,
+              "overlap": 0.0,
+              "sharpness": 566.1882780718186
+            }
+          ],
+          "228": [
+            {
+              "frame": 146,
+              "image": "enriched_nearest/attack_clip2/gallery/228-f146.jpg",
+              "quality": 83.81262299736055,
+              "overlap": 0.0,
+              "sharpness": 899.7687058003112
+            },
+            {
+              "frame": 151,
+              "image": "enriched_nearest/attack_clip2/gallery/228-f151.jpg",
+              "quality": 93.82154907317768,
+              "overlap": 0.0,
+              "sharpness": 826.3185902022757
+            },
+            {
+              "frame": 158,
+              "image": "enriched_nearest/attack_clip2/gallery/228-f158.jpg",
+              "quality": 94.75213514510361,
+              "overlap": 0.0,
+              "sharpness": 701.47547445491
+            },
+            {
+              "frame": 164,
+              "image": "enriched_nearest/attack_clip2/gallery/228-f164.jpg",
+              "quality": 96.79226804267479,
+              "overlap": 0.0,
+              "sharpness": 844.2471778990417
+            },
+            {
+              "frame": 170,
+              "image": "enriched_nearest/attack_clip2/gallery/228-f170.jpg",
+              "quality": 105.1829524947906,
+              "overlap": 0.0,
+              "sharpness": 820.4034835061728
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "enriched_one_to_one",
+      "comparison": "one_to_one",
+      "min_spacing": 5,
+      "max_overlap": 1.0,
+      "enriched": true,
+      "margin": 0.003,
+      "clips": [
+        {
+          "clip": "attack_clip",
+          "before": 18,
+          "after": 16,
+          "accepted": [
+            {
+              "before": 88,
+              "after": 101,
+              "gap_frames": 40,
+              "score": 0.989060640335083,
+              "accepted": true,
+              "outgoing_margin": 0.012878119945526123,
+              "incoming_margin": 0.005183100700378418,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 100,
+              "after": 103,
+              "gap_frames": 32,
+              "score": 0.9827978610992432,
+              "accepted": true,
+              "outgoing_margin": 0.012158513069152832,
+              "incoming_margin": 0.004232287406921387,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "8fae3e3052c7de8d4f7b275d2af878e4ff36752828b461b8fb22162bada080e5",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+        },
+        {
+          "clip": "attack_clip2",
+          "before": 18,
+          "after": 15,
+          "accepted": [
+            {
+              "before": 214,
+              "after": 229,
+              "gap_frames": 23,
+              "score": 0.9881874918937683,
+              "accepted": true,
+              "outgoing_margin": 0.03208392858505249,
+              "incoming_margin": 0.010002374649047852,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 218,
+              "after": 225,
+              "gap_frames": 15,
+              "score": 0.9869070649147034,
+              "accepted": true,
+              "outgoing_margin": 0.00872194766998291,
+              "incoming_margin": null,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 222,
+              "after": 227,
+              "gap_frames": 31,
+              "score": 0.9828053712844849,
+              "accepted": true,
+              "outgoing_margin": 0.02188253402709961,
+              "incoming_margin": 0.024885475635528564,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "1e5000b20ec78893cdeed168eb4f7d8d7cca2ffe8938a8f29c19b93e214ef971",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+        }
+      ],
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            8,
+            1
+          ]
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.989060640335083,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            5,
+            8
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "predicted_same": false,
+          "outcome": "missed_connection",
+          "score": 0.9830501079559326,
+          "reason": "ambiguous",
+          "gallery_sizes": [
+            8,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": 0.9815233945846558,
+          "reason": "ambiguous",
+          "gallery_sizes": [
+            6,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9881874918937683,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            8,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9869070649147034,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            5,
+            8
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9828053712844849,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            6,
+            7
+          ]
+        }
+      ],
+      "counts": {
+        "correct_merge": 4,
+        "false_merge": 0,
+        "missed_connection": 1,
+        "correct_rejection": 2
+      },
+      "unreviewed_merges": 1,
+      "diagnostic_galleries": {
+        "attack_clip": {
+          "85": [
+            {
+              "frame": 1,
+              "image": "enriched_one_to_one/attack_clip/gallery/85-f1.jpg",
+              "quality": 61.822817885369524,
+              "overlap": 0.0,
+              "sharpness": 3512.26418951878
+            },
+            {
+              "frame": 17,
+              "image": "enriched_one_to_one/attack_clip/gallery/85-f17.jpg",
+              "quality": 51.85375941852173,
+              "overlap": 0.0,
+              "sharpness": 3126.06765432141
+            },
+            {
+              "frame": 34,
+              "image": "enriched_one_to_one/attack_clip/gallery/85-f34.jpg",
+              "quality": 38.29399578886861,
+              "overlap": 0.0,
+              "sharpness": 4576.932998673605
+            },
+            {
+              "frame": 54,
+              "image": "enriched_one_to_one/attack_clip/gallery/85-f54.jpg",
+              "quality": 45.12809846143441,
+              "overlap": 0.0,
+              "sharpness": 5461.061284199095
+            },
+            {
+              "frame": 90,
+              "image": "enriched_one_to_one/attack_clip/gallery/85-f90.jpg",
+              "quality": 42.68032859896373,
+              "overlap": 0.0,
+              "sharpness": 3442.9366616177726
+            },
+            {
+              "frame": 108,
+              "image": "enriched_one_to_one/attack_clip/gallery/85-f108.jpg",
+              "quality": 47.268908984695294,
+              "overlap": 0.0,
+              "sharpness": 3301.6945449394993
+            },
+            {
+              "frame": 113,
+              "image": "enriched_one_to_one/attack_clip/gallery/85-f113.jpg",
+              "quality": 46.550165398829016,
+              "overlap": 0.0,
+              "sharpness": 2023.6946219135802
+            },
+            {
+              "frame": 125,
+              "image": "enriched_one_to_one/attack_clip/gallery/85-f125.jpg",
+              "quality": 45.306366556090694,
+              "overlap": 0.0,
+              "sharpness": 2469.088805709159
+            }
+          ],
+          "106": [
+            {
+              "frame": 147,
+              "image": "enriched_one_to_one/attack_clip/gallery/106-f147.jpg",
+              "quality": 38.62948816713548,
+              "overlap": 0.0,
+              "sharpness": 2870.418713919617
+            }
+          ]
+        },
+        "attack_clip2": {
+          "212": [
+            {
+              "frame": 2,
+              "image": "enriched_one_to_one/attack_clip2/gallery/212-f2.jpg",
+              "quality": 120.9616025211,
+              "overlap": 0.0,
+              "sharpness": 386.95764884072054
+            },
+            {
+              "frame": 8,
+              "image": "enriched_one_to_one/attack_clip2/gallery/212-f8.jpg",
+              "quality": 115.8218146017291,
+              "overlap": 0.0,
+              "sharpness": 424.4188066574627
+            },
+            {
+              "frame": 16,
+              "image": "enriched_one_to_one/attack_clip2/gallery/212-f16.jpg",
+              "quality": 101.1792579080737,
+              "overlap": 0.04422680455560958,
+              "sharpness": 601.8301089327249
+            },
+            {
+              "frame": 21,
+              "image": "enriched_one_to_one/attack_clip2/gallery/212-f21.jpg",
+              "quality": 70.27746287574904,
+              "overlap": 0.10623379010472382,
+              "sharpness": 490.15432095213447
+            },
+            {
+              "frame": 26,
+              "image": "enriched_one_to_one/attack_clip2/gallery/212-f26.jpg",
+              "quality": 69.87203833089141,
+              "overlap": 0.07063260315066001,
+              "sharpness": 384.5164627678314
+            },
+            {
+              "frame": 59,
+              "image": "enriched_one_to_one/attack_clip2/gallery/212-f59.jpg",
+              "quality": 71.85054165432092,
+              "overlap": 0.0,
+              "sharpness": 742.7341623134739
+            }
+          ],
+          "219": [
+            {
+              "frame": 8,
+              "image": "enriched_one_to_one/attack_clip2/gallery/219-f8.jpg",
+              "quality": 91.38904355105137,
+              "overlap": 0.0,
+              "sharpness": 389.5867667520823
+            },
+            {
+              "frame": 17,
+              "image": "enriched_one_to_one/attack_clip2/gallery/219-f17.jpg",
+              "quality": 104.21009044586204,
+              "overlap": 0.0,
+              "sharpness": 323.24970582447855
+            },
+            {
+              "frame": 22,
+              "image": "enriched_one_to_one/attack_clip2/gallery/219-f22.jpg",
+              "quality": 100.20993492908879,
+              "overlap": 0.0,
+              "sharpness": 307.3828194122575
+            },
+            {
+              "frame": 27,
+              "image": "enriched_one_to_one/attack_clip2/gallery/219-f27.jpg",
+              "quality": 95.11259610381302,
+              "overlap": 0.0,
+              "sharpness": 455.02205171603606
+            },
+            {
+              "frame": 33,
+              "image": "enriched_one_to_one/attack_clip2/gallery/219-f33.jpg",
+              "quality": 105.54778364929692,
+              "overlap": 0.0,
+              "sharpness": 814.5497060717746
+            },
+            {
+              "frame": 38,
+              "image": "enriched_one_to_one/attack_clip2/gallery/219-f38.jpg",
+              "quality": 78.12568233505118,
+              "overlap": 0.0,
+              "sharpness": 567.101708420894
+            },
+            {
+              "frame": 43,
+              "image": "enriched_one_to_one/attack_clip2/gallery/219-f43.jpg",
+              "quality": 117.58147114178722,
+              "overlap": 0.0,
+              "sharpness": 600.2577842190545
+            },
+            {
+              "frame": 48,
+              "image": "enriched_one_to_one/attack_clip2/gallery/219-f48.jpg",
+              "quality": 97.39816351241927,
+              "overlap": 0.0,
+              "sharpness": 566.1882780718186
+            }
+          ],
+          "228": [
+            {
+              "frame": 146,
+              "image": "enriched_one_to_one/attack_clip2/gallery/228-f146.jpg",
+              "quality": 83.81262299736055,
+              "overlap": 0.0,
+              "sharpness": 899.7687058003112
+            },
+            {
+              "frame": 151,
+              "image": "enriched_one_to_one/attack_clip2/gallery/228-f151.jpg",
+              "quality": 93.82154907317768,
+              "overlap": 0.0,
+              "sharpness": 826.3185902022757
+            },
+            {
+              "frame": 158,
+              "image": "enriched_one_to_one/attack_clip2/gallery/228-f158.jpg",
+              "quality": 94.75213514510361,
+              "overlap": 0.0,
+              "sharpness": 701.47547445491
+            },
+            {
+              "frame": 164,
+              "image": "enriched_one_to_one/attack_clip2/gallery/228-f164.jpg",
+              "quality": 96.79226804267479,
+              "overlap": 0.0,
+              "sharpness": 844.2471778990417
+            },
+            {
+              "frame": 170,
+              "image": "enriched_one_to_one/attack_clip2/gallery/228-f170.jpg",
+              "quality": 105.1829524947906,
+              "overlap": 0.0,
+              "sharpness": 820.4034835061728
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "enriched_one_to_one_calibrated",
+      "comparison": "one_to_one",
+      "min_spacing": 5,
+      "max_overlap": 1.0,
+      "enriched": true,
+      "margin": 0.001,
+      "clips": [
+        {
+          "clip": "attack_clip",
+          "before": 18,
+          "after": 16,
+          "accepted": [
+            {
+              "before": 88,
+              "after": 101,
+              "gap_frames": 40,
+              "score": 0.989060640335083,
+              "accepted": true,
+              "outgoing_margin": 0.012878119945526123,
+              "incoming_margin": 0.005183100700378418,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 100,
+              "after": 103,
+              "gap_frames": 32,
+              "score": 0.9827978610992432,
+              "accepted": true,
+              "outgoing_margin": 0.012158513069152832,
+              "incoming_margin": 0.004232287406921387,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "8fae3e3052c7de8d4f7b275d2af878e4ff36752828b461b8fb22162bada080e5",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+        },
+        {
+          "clip": "attack_clip2",
+          "before": 18,
+          "after": 14,
+          "accepted": [
+            {
+              "before": 214,
+              "after": 229,
+              "gap_frames": 23,
+              "score": 0.9881874918937683,
+              "accepted": true,
+              "outgoing_margin": 0.03208392858505249,
+              "incoming_margin": 0.010002374649047852,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 218,
+              "after": 225,
+              "gap_frames": 15,
+              "score": 0.9869070649147034,
+              "accepted": true,
+              "outgoing_margin": 0.00872194766998291,
+              "incoming_margin": null,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 219,
+              "after": 228,
+              "gap_frames": 88,
+              "score": 0.9830501079559326,
+              "accepted": true,
+              "outgoing_margin": 0.027916669845581055,
+              "incoming_margin": 0.0015267133712768555,
+              "reason": "gallery_temporal_hypothesis"
+            },
+            {
+              "before": 222,
+              "after": 227,
+              "gap_frames": 31,
+              "score": 0.9828053712844849,
+              "accepted": true,
+              "outgoing_margin": 0.02188253402709961,
+              "incoming_margin": 0.024885475635528564,
+              "reason": "gallery_temporal_hypothesis"
+            }
+          ],
+          "embeddings_sha256": "1e5000b20ec78893cdeed168eb4f7d8d7cca2ffe8938a8f29c19b93e214ef971",
+          "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+          "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+        }
+      ],
+      "pairs": [
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            85,
+            106
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": null,
+          "reason": "insufficient_gallery",
+          "gallery_sizes": [
+            8,
+            1
+          ]
+        },
+        {
+          "clip": "attack_clip",
+          "track_ids": [
+            88,
+            101
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.989060640335083,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            5,
+            8
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            219,
+            228
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9830501079559326,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            8,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            212,
+            228
+          ],
+          "same_person": false,
+          "predicted_same": false,
+          "outcome": "correct_rejection",
+          "score": 0.9815233945846558,
+          "reason": "ambiguous",
+          "gallery_sizes": [
+            6,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            214,
+            229
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9881874918937683,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            8,
+            5
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            218,
+            225
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9869070649147034,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            5,
+            8
+          ]
+        },
+        {
+          "clip": "attack_clip2",
+          "track_ids": [
+            222,
+            227
+          ],
+          "same_person": true,
+          "predicted_same": true,
+          "outcome": "correct_merge",
+          "score": 0.9828053712844849,
+          "reason": "gallery_temporal_hypothesis",
+          "gallery_sizes": [
+            6,
+            7
+          ]
+        }
+      ],
+      "counts": {
+        "correct_merge": 5,
+        "false_merge": 0,
+        "missed_connection": 0,
+        "correct_rejection": 2
+      },
+      "unreviewed_merges": 1,
+      "diagnostic_galleries": {
+        "attack_clip": {
+          "85": [
+            {
+              "frame": 1,
+              "image": "enriched_one_to_one_calibrated/attack_clip/gallery/85-f1.jpg",
+              "quality": 61.822817885369524,
+              "overlap": 0.0,
+              "sharpness": 3512.26418951878
+            },
+            {
+              "frame": 17,
+              "image": "enriched_one_to_one_calibrated/attack_clip/gallery/85-f17.jpg",
+              "quality": 51.85375941852173,
+              "overlap": 0.0,
+              "sharpness": 3126.06765432141
+            },
+            {
+              "frame": 34,
+              "image": "enriched_one_to_one_calibrated/attack_clip/gallery/85-f34.jpg",
+              "quality": 38.29399578886861,
+              "overlap": 0.0,
+              "sharpness": 4576.932998673605
+            },
+            {
+              "frame": 54,
+              "image": "enriched_one_to_one_calibrated/attack_clip/gallery/85-f54.jpg",
+              "quality": 45.12809846143441,
+              "overlap": 0.0,
+              "sharpness": 5461.061284199095
+            },
+            {
+              "frame": 90,
+              "image": "enriched_one_to_one_calibrated/attack_clip/gallery/85-f90.jpg",
+              "quality": 42.68032859896373,
+              "overlap": 0.0,
+              "sharpness": 3442.9366616177726
+            },
+            {
+              "frame": 108,
+              "image": "enriched_one_to_one_calibrated/attack_clip/gallery/85-f108.jpg",
+              "quality": 47.268908984695294,
+              "overlap": 0.0,
+              "sharpness": 3301.6945449394993
+            },
+            {
+              "frame": 113,
+              "image": "enriched_one_to_one_calibrated/attack_clip/gallery/85-f113.jpg",
+              "quality": 46.550165398829016,
+              "overlap": 0.0,
+              "sharpness": 2023.6946219135802
+            },
+            {
+              "frame": 125,
+              "image": "enriched_one_to_one_calibrated/attack_clip/gallery/85-f125.jpg",
+              "quality": 45.306366556090694,
+              "overlap": 0.0,
+              "sharpness": 2469.088805709159
+            }
+          ],
+          "106": [
+            {
+              "frame": 147,
+              "image": "enriched_one_to_one_calibrated/attack_clip/gallery/106-f147.jpg",
+              "quality": 38.62948816713548,
+              "overlap": 0.0,
+              "sharpness": 2870.418713919617
+            }
+          ]
+        },
+        "attack_clip2": {
+          "212": [
+            {
+              "frame": 2,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/212-f2.jpg",
+              "quality": 120.9616025211,
+              "overlap": 0.0,
+              "sharpness": 386.95764884072054
+            },
+            {
+              "frame": 8,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/212-f8.jpg",
+              "quality": 115.8218146017291,
+              "overlap": 0.0,
+              "sharpness": 424.4188066574627
+            },
+            {
+              "frame": 16,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/212-f16.jpg",
+              "quality": 101.1792579080737,
+              "overlap": 0.04422680455560958,
+              "sharpness": 601.8301089327249
+            },
+            {
+              "frame": 21,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/212-f21.jpg",
+              "quality": 70.27746287574904,
+              "overlap": 0.10623379010472382,
+              "sharpness": 490.15432095213447
+            },
+            {
+              "frame": 26,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/212-f26.jpg",
+              "quality": 69.87203833089141,
+              "overlap": 0.07063260315066001,
+              "sharpness": 384.5164627678314
+            },
+            {
+              "frame": 59,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/212-f59.jpg",
+              "quality": 71.85054165432092,
+              "overlap": 0.0,
+              "sharpness": 742.7341623134739
+            }
+          ],
+          "219": [
+            {
+              "frame": 8,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/219-f8.jpg",
+              "quality": 91.38904355105137,
+              "overlap": 0.0,
+              "sharpness": 389.5867667520823
+            },
+            {
+              "frame": 17,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/219-f17.jpg",
+              "quality": 104.21009044586204,
+              "overlap": 0.0,
+              "sharpness": 323.24970582447855
+            },
+            {
+              "frame": 22,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/219-f22.jpg",
+              "quality": 100.20993492908879,
+              "overlap": 0.0,
+              "sharpness": 307.3828194122575
+            },
+            {
+              "frame": 27,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/219-f27.jpg",
+              "quality": 95.11259610381302,
+              "overlap": 0.0,
+              "sharpness": 455.02205171603606
+            },
+            {
+              "frame": 33,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/219-f33.jpg",
+              "quality": 105.54778364929692,
+              "overlap": 0.0,
+              "sharpness": 814.5497060717746
+            },
+            {
+              "frame": 38,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/219-f38.jpg",
+              "quality": 78.12568233505118,
+              "overlap": 0.0,
+              "sharpness": 567.101708420894
+            },
+            {
+              "frame": 43,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/219-f43.jpg",
+              "quality": 117.58147114178722,
+              "overlap": 0.0,
+              "sharpness": 600.2577842190545
+            },
+            {
+              "frame": 48,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/219-f48.jpg",
+              "quality": 97.39816351241927,
+              "overlap": 0.0,
+              "sharpness": 566.1882780718186
+            }
+          ],
+          "228": [
+            {
+              "frame": 146,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/228-f146.jpg",
+              "quality": 83.81262299736055,
+              "overlap": 0.0,
+              "sharpness": 899.7687058003112
+            },
+            {
+              "frame": 151,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/228-f151.jpg",
+              "quality": 93.82154907317768,
+              "overlap": 0.0,
+              "sharpness": 826.3185902022757
+            },
+            {
+              "frame": 158,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/228-f158.jpg",
+              "quality": 94.75213514510361,
+              "overlap": 0.0,
+              "sharpness": 701.47547445491
+            },
+            {
+              "frame": 164,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/228-f164.jpg",
+              "quality": 96.79226804267479,
+              "overlap": 0.0,
+              "sharpness": 844.2471778990417
+            },
+            {
+              "frame": 170,
+              "image": "enriched_one_to_one_calibrated/attack_clip2/gallery/228-f170.jpg",
+              "quality": 105.1829524947906,
+              "overlap": 0.0,
+              "sharpness": 820.4034835061728
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "calibration_note": "After the first eight variants, enriched one-to-one margins 0.0005, 0.001, 0.0015, 0.002 and 0.003 were inspected on these development labels. 0.001 is a development choice, not held-out validation.",
+  "note": "Reviewed development pairs only. Selection and comparison rules use no ID-specific labels. No retraining, new tracker inference or manual identity overrides. Unreviewed merges are unknown."
+}

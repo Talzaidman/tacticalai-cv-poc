@@ -1,0 +1,70 @@
+{
+  "status": "complete",
+  "active_baseline": true,
+  "automatic_only": true,
+  "roles_used": false,
+  "manual_identity_corrections": false,
+  "networks_rerun": false,
+  "tracking_profile": {
+    "model": "yolo26s.pt",
+    "conf": 0.1,
+    "iou": 0.7,
+    "imgsz": 1280,
+    "max_det": 100,
+    "device": "0",
+    "half": false,
+    "seed": 0,
+    "trackers": [
+      "tracktrack"
+    ],
+    "with_reid": true,
+    "gmc_method": "sparseOptFlow",
+    "track_buffer": 30,
+    "reid_model": "yolo26n-cls.pt",
+    "tracker_overrides": {
+      "tracktrack": {
+        "track_high_thresh": 0.6,
+        "track_low_thresh": 0.25,
+        "new_track_thresh": 0.7,
+        "match_thresh": 0.7,
+        "lost_match_thr": 0.0,
+        "iou_weight": 0.5,
+        "reid_weight": 0.5,
+        "conf_weight": 0.1,
+        "angle_weight": 0.05,
+        "penalty_p": 0.2,
+        "penalty_q": 0.4,
+        "reduce_step": 0.05,
+        "tai_thr": 0.55,
+        "min_track_len": 3
+      }
+    }
+  },
+  "tracking_profile_sha256": "edbf8190936e6e8def5c5b02c4a7597fc6ea607fcd2b4fccb750e5e537475e96",
+  "identity_stage": "Automatic CLIP-ReIdent temporal splitting and gallery linking",
+  "defaults": {
+    "pending_detections": false,
+    "boundary_cases": false,
+    "id_source": "linked"
+  },
+  "offline_future_frames_used": true,
+  "thresholds_developed_on_these_clips": true,
+  "independent_accuracy_metrics": null,
+  "clips": {
+    "attack_clip": {
+      "frames": 150,
+      "annotated_frames_decoded": 150,
+      "metadata_sha256": "4fbec93671e63fe1329f5b6428828b8c82b9d10effb0e7e90350a426c558976f"
+    },
+    "attack_clip2": {
+      "frames": 175,
+      "annotated_frames_decoded": 175,
+      "metadata_sha256": "83045aeb61671f2a0433f580c8e18679118f6fde99ef212fb655df8bceaa2d36"
+    }
+  },
+  "source_sha256": {
+    "id_review.html": "3d0cc7391fd7d0d58b1245df3ac19ffe157253271f374a41873461a79a54e89a",
+    "restore_identity_presentation.py": "69528c55e4ea53928dc159bd477a2ab607ad188773dd8c3303153b762b4aeb89",
+    "serve_review.py": "ebb17c2e6c67bbbfee6d53f6a629d967f00bb15545ba8f3ff84deb8bd2dd36e6"
+  }
+}

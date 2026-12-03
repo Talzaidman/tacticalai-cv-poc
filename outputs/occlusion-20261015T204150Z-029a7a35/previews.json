@@ -1,0 +1,25 @@
+{
+  "previews": [
+    {
+      "path": "/content/drive/MyDrive/TacticalAI/outputs/occlusion-20261015T204150Z-029a7a35/comparisons/attack_clip-botsort.mp4",
+      "frames": 150,
+      "fps": 25.0
+    },
+    {
+      "path": "/content/drive/MyDrive/TacticalAI/outputs/occlusion-20261015T204150Z-029a7a35/comparisons/attack_clip-tracktrack.mp4",
+      "frames": 150,
+      "fps": 25.0
+    },
+    {
+      "path": "/content/drive/MyDrive/TacticalAI/outputs/occlusion-20261015T204150Z-029a7a35/comparisons/attack_clip2-botsort.mp4",
+      "frames": 175,
+      "fps": 25.0
+    },
+    {
+      "path": "/content/drive/MyDrive/TacticalAI/outputs/occlusion-20261015T204150Z-029a7a35/comparisons/attack_clip2-tracktrack.mp4",
+      "frames": 175,
+      "fps": 25.0
+    }
+  ],
+  "errors": []
+}

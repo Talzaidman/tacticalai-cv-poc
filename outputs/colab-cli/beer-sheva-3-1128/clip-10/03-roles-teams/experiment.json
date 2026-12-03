@@ -1,0 +1,168 @@
+{
+  "status": "complete",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "source": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/02-segmented",
+  "source_manifest_sha256": "aef97103f12a075416f8c0bb1a0d0cf0ba019ea30aa7097e2f4cda94655b8e90",
+  "configuration": {
+    "model": "ViT-L-14",
+    "pretrained": "openai",
+    "crop_view": "aspect_pad_gray",
+    "samples_per_identity": 8,
+    "sample_spacing_frames": 5,
+    "minimum_crop_height": 40,
+    "minimum_crop_width": 12,
+    "minimum_samples": 3,
+    "minimum_role_similarity": 0.2,
+    "minimum_role_margin": 0.012,
+    "minimum_role_agreement": 0.625,
+    "minimum_team_separation_lab": 20.0,
+    "maximum_team_distance_lab": 40.0,
+    "minimum_team_margin_lab": 8.0,
+    "minimum_team_agreement": 0.625,
+    "minimum_team_members": 2,
+    "minimum_torso_pixels": 30,
+    "torso_fraction_xyxy": [
+      0.25,
+      0.2,
+      0.75,
+      0.5
+    ],
+    "role_prompts": {
+      "player": [
+        "a photo of a person wearing a sleeveless basketball jersey and basketball shorts",
+        "a full body photo of a basketball player in a sleeveless team uniform",
+        "a basketball athlete wearing a tank top jersey with a number and shorts",
+        "a person in a basketball uniform with bare arms and bare lower legs"
+      ],
+      "referee": [
+        "a photo of a basketball referee wearing a short sleeved referee shirt and long black pants",
+        "a full body photo of a sports referee wearing a referee polo shirt and black trousers",
+        "a basketball game official in a short sleeved shirt and long dark trousers",
+        "a referee wearing an official uniform with long black pants"
+      ],
+      "other_person": [
+        "a photo of a spectator wearing ordinary everyday clothes",
+        "a full body photo of a coach wearing a suit jacket and trousers",
+        "a member of staff wearing a jacket and ordinary clothes",
+        "a person wearing casual clothing watching a game"
+      ]
+    }
+  },
+  "configuration_sha256": "eebf7028521cb5a218f55b30ba196337e804a472575bd8af55ed79ac16e3fef3",
+  "device": "cuda:0",
+  "cpu_threads": 4,
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "versions": {
+    "torch": "2.12.1",
+    "open-clip-torch": "2.0.2",
+    "numpy": "2.2.6",
+    "opencv-python": "4.12.0.88",
+    "scipy": "1.18.1",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "detector_tracker_identity_camera_segmentation_rerun": false,
+  "role_network_executed": true,
+  "offline_future_frames_used": true,
+  "full_pipeline_benchmark_s": null,
+  "independent_accuracy_metrics": null,
+  "clips": {
+    "10": {
+      "counts": {
+        "observations": 5473,
+        "person_hypotheses": 30,
+        "unknown_identity_observations": 0,
+        "role_observations": {
+          "player": 4578,
+          "referee": 741,
+          "other_person": 112,
+          "unknown": 42
+        },
+        "team_observations": {
+          "A": 2611,
+          "unknown": 1464,
+          "B": 1398
+        },
+        "projected_observations": 4884,
+        "counts_are_predictions_not_ground_truth": true
+      },
+      "timings": {
+        "decoded_frames": 597,
+        "sampled_crops": 197,
+        "role_encoding_s": 4.496750119000353,
+        "new_clip_processing_s": 52.621326587,
+        "annotated_frames_decoded": 597
+      },
+      "historical_stages": {
+        "other_stages": {
+          "benchmark_s": null,
+          "reason": "No independently validated end-to-end benchmark"
+        },
+        "tracking": {
+          "scope": "Fresh automatic source stage",
+          "tracker_config": {
+            "tracker_type": "tracktrack",
+            "track_high_thresh": 0.35,
+            "track_low_thresh": 0.15,
+            "new_track_thresh": 0.35,
+            "track_buffer": 50,
+            "match_thresh": 0.7,
+            "lost_match_thr": 0.0,
+            "iou_weight": 0.5,
+            "reid_weight": 0.5,
+            "conf_weight": 0.1,
+            "angle_weight": 0.05,
+            "penalty_p": 0.2,
+            "penalty_q": 0.4,
+            "reduce_step": 0.05,
+            "tai_thr": 0.55,
+            "min_track_len": 2,
+            "gmc_method": "sparseOptFlow",
+            "with_reid": true,
+            "model": "/content/beer-sheva/models/yolo26n-cls.pt"
+          },
+          "timing": {
+            "person_inference_s": 40.72247259099959,
+            "camera_s": 46.44330320899826,
+            "ball_detection_s": 0.0003906960010908733,
+            "ball_association_s": 0.014141787001676676,
+            "render_encode_s": 13.906211223000014
+          },
+          "versions": null
+        },
+        "segmentation": {
+          "inference_s": 13.692803288999244,
+          "hardware": "cuda:0",
+          "scope": "Segmentation inference reused by role/team stage"
+        }
+      },
+      "metadata_sha256": "a2ac6d3d96cfc71d14748bb89ca7764aca87e146752fa4f5c4f44423b89ca74b"
+    }
+  },
+  "limitations": [
+    "Experimental generic CLIP roles; scores and margins are not probabilities.",
+    "Role model, prompts and full-body preprocessing were revised after observing ambiguity on these clips; evaluation is a development spot check.",
+    "Two uniform groups assumed. A/B are anonymous and local to each clip; no roster or fixed player count.",
+    "Roles/teams aggregate the whole person hypothesis and inherit upstream identity mistakes.",
+    "Known clip feedback was used for upstream identity and smoothing development.",
+    "No manual role, team or identity corrections enter classification.",
+    "Court dimensions assume 28 x 15 m. Bbox bottom center is an unverified floor point.",
+    "Camera and position smoothing use future frames; this is offline processing.",
+    "Ball, jersey identity, off-screen position and tactics remain unknown.",
+    "Historical stage times overlap and use different hardware/caches; they must not be summed.",
+    "No held-out-video accuracy or generalization claim."
+  ],
+  "role_model_sha256": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836",
+  "role_model_setup_s": 23.315515218999963,
+  "new_run_total_s": 79.02056427499997,
+  "source_sha256": {
+    "role_team_review.html": "618c6dbbf963f5885f9050bff800fa75c3a353e2f9b2e3ac2cdd8bafed746221",
+    "role_team_schema.json": "1ca0ff4a4c5b86d5ae86293f970e20784619363cb5c0477a3b771867588bb330",
+    "role_team.py": "90f080c78f5be1af371111e62bc471bfd0119fac9e1aafcb954114b653a3922e",
+    "identity_presentation.py": "cf84e4a03f125339e081d9abb9ea9c3ac69f8fa223af91d5865aae5ba63dd017",
+    "export.py": "545546bca1e09a52d8502ab2bc27e6fc01a2a774a9955fded81fa3427ee406e0",
+    "role_team_cli.py": "f91b7073f49e19bb7de49d8b86cd20417a6487bd2132f660fe4a38778336417d",
+    "silhouette_presentation.py": "52424d4bb4792d447f43b1f29a56abc113d9fac9a93d18110ae38917a26ceefb"
+  }
+}

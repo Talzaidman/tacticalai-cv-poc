@@ -1,0 +1,40 @@
+{
+  "attack_clip": {
+    "frames": 150,
+    "changed_assignments": [],
+    "original_people_and_ball_unchanged": true,
+    "raw_assignments_preserved": true,
+    "all_filled_assignments_bracketed_by_measured_same_owner": true,
+    "artifacts_verified": true
+  },
+  "attack_clip2": {
+    "frames": 175,
+    "changed_assignments": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      48,
+      53,
+      54,
+      55,
+      56,
+      60,
+      61,
+      62,
+      63
+    ],
+    "original_people_and_ball_unchanged": true,
+    "raw_assignments_preserved": true,
+    "all_filled_assignments_bracketed_by_measured_same_owner": true,
+    "artifacts_verified": true
+  }
+}

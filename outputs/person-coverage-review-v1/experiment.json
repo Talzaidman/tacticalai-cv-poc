@@ -1,0 +1,252 @@
+{
+  "status": "complete",
+  "clips": {
+    "attack_clip": {
+      "video": {
+        "width": 640,
+        "height": 360,
+        "fps": 25.0,
+        "frames": 150
+      },
+      "summary": {
+        "before": {
+          "frames": 150,
+          "observations": 1358,
+          "with_track_id": 1358,
+          "unassigned": 0,
+          "masks": 1356,
+          "outside_removed": 0
+        },
+        "after": {
+          "frames": 150,
+          "observations": 3305,
+          "with_track_id": 2529,
+          "unassigned": 776,
+          "masks": 2912,
+          "outside_removed": 551
+        }
+      }
+    },
+    "attack_clip2": {
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 25.0,
+        "frames": 175
+      },
+      "summary": {
+        "before": {
+          "frames": 175,
+          "observations": 1894,
+          "with_track_id": 1894,
+          "unassigned": 0,
+          "masks": 1894,
+          "outside_removed": 0
+        },
+        "after": {
+          "frames": 175,
+          "observations": 5496,
+          "with_track_id": 2987,
+          "unassigned": 2509,
+          "masks": 4649,
+          "outside_removed": 691
+        }
+      }
+    }
+  },
+  "automatic_only": true,
+  "primary_detector_rerun": false,
+  "tracker_and_reid_rerun": true,
+  "segmentation_rerun": true,
+  "roles_used": false,
+  "identity_gallery_rerun": false,
+  "label_policy": "T = tracker ID, ? = current detection without a confirmed ID. IDs are local to each variant/clip.",
+  "court_policy": "Automatic geometry; 3m safety margin, clipped/uncertain cases retained. Not a role classifier.",
+  "outside_gate_limit": "Approximate cameras and bbox-bottom footpoints can retain spectators or exclude boundary persons. No verified floor mask.",
+  "offline_future_frames_used": true,
+  "court": {
+    "length_m": 28.0,
+    "width_m": 15.0,
+    "key_depth_m": 5.8,
+    "key_width_m": 4.9,
+    "three_point_corner_offset_m": 0.9,
+    "assumption": "Nominal FIBA dimensions, not venue survey"
+  },
+  "detector_config": "YOLO26s, conf 0.10, imgsz 1280, iou 0.7, max_det 100; identical cached detections in both variants",
+  "tracking_config": {
+    "before": {
+      "high": 0.6,
+      "low": 0.25,
+      "new": 0.7,
+      "min_track_len": 3,
+      "tai_thr": 0.55
+    },
+    "after": {
+      "high": 0.25,
+      "low": 0.1,
+      "new": 0.25,
+      "min_track_len": 3,
+      "tai_thr": 0.55
+    },
+    "reid": "yolo26n-cls.pt",
+    "gmc": "sparseOptFlow",
+    "buffer": 30
+  },
+  "masks_config": {
+    "status": "complete",
+    "model": "yolo26s-seg.pt",
+    "model_sha256": "3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+    "imgsz": 1280,
+    "conf": 0.1,
+    "iou": 0.7,
+    "classes": [
+      0
+    ],
+    "retina_masks": true,
+    "device": "cpu",
+    "clips": {
+      "attack_clip": {
+        "video_sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11",
+        "frames": 150,
+        "model_s": 89.7303185000028,
+        "model_fps": 1.6716757781261562,
+        "processing_s": 90.0995898000001,
+        "masks_sha256": "2efc81ecba6b55fcb32ffdbcbe226d15d5a5db0f5b541594e4773950962374e2"
+      },
+      "attack_clip2": {
+        "video_sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96",
+        "frames": 175,
+        "model_s": 144.73138429999926,
+        "model_fps": 1.2091365037817916,
+        "processing_s": 147.7632861000002,
+        "masks_sha256": "5ad69a3661b2c813c8859111095471182e323cc0a9d07fc0b834a40f35bf7946"
+      }
+    },
+    "versions": {
+      "ultralytics": "8.4.158",
+      "torch": "2.12.1",
+      "opencv-python": "4.12.0.88",
+      "numpy": "2.2.6"
+    }
+  },
+  "source_replay": {
+    "status": "complete",
+    "primary_detector_rerun": false,
+    "reid_rerun": true,
+    "reid_model": "yolo26n-cls.pt",
+    "reid_model_sha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+    "detector_comparison": "identical saved detections for every tracker variant",
+    "recovered_pre_nms_boxes_used": false,
+    "replay_limit": "Saved post-NMS detections do not include TrackTrack loose-NMS recovery extras. Control is a local replay, not an exact reproduction of the original GPU run.",
+    "court_margin_m": 3.0,
+    "court_minimum_box_overlap": 0.1,
+    "versions": {
+      "ultralytics": "8.4.158",
+      "torch": "2.12.1",
+      "opencv-python": "4.12.0.88",
+      "numpy": "2.2.6"
+    },
+    "clips": {
+      "attack_clip": {
+        "control": {
+          "detections": 3856,
+          "accepted_detections": 3856,
+          "confirmed_tracks": 1358,
+          "unassigned_detections": 2498,
+          "rejected_outside": 0,
+          "frames": 150
+        },
+        "lower_gates": {
+          "detections": 3856,
+          "accepted_detections": 3856,
+          "confirmed_tracks": 2618,
+          "unassigned_detections": 1238,
+          "rejected_outside": 0,
+          "frames": 150
+        },
+        "court": {
+          "detections": 3856,
+          "accepted_detections": 3305,
+          "confirmed_tracks": 2529,
+          "unassigned_detections": 776,
+          "rejected_outside": 551,
+          "frames": 150
+        },
+        "court_confirm1": {
+          "detections": 3856,
+          "accepted_detections": 3305,
+          "confirmed_tracks": 2644,
+          "unassigned_detections": 661,
+          "rejected_outside": 551,
+          "frames": 150
+        },
+        "court_overlap": {
+          "detections": 3856,
+          "accepted_detections": 3305,
+          "confirmed_tracks": 2658,
+          "unassigned_detections": 647,
+          "rejected_outside": 551,
+          "frames": 150
+        }
+      },
+      "attack_clip2": {
+        "control": {
+          "detections": 6187,
+          "accepted_detections": 6187,
+          "confirmed_tracks": 1894,
+          "unassigned_detections": 4293,
+          "rejected_outside": 0,
+          "frames": 175
+        },
+        "lower_gates": {
+          "detections": 6187,
+          "accepted_detections": 6187,
+          "confirmed_tracks": 3151,
+          "unassigned_detections": 3036,
+          "rejected_outside": 0,
+          "frames": 175
+        },
+        "court": {
+          "detections": 6187,
+          "accepted_detections": 5496,
+          "confirmed_tracks": 2987,
+          "unassigned_detections": 2509,
+          "rejected_outside": 691,
+          "frames": 175
+        },
+        "court_confirm1": {
+          "detections": 6187,
+          "accepted_detections": 5496,
+          "confirmed_tracks": 3548,
+          "unassigned_detections": 1948,
+          "rejected_outside": 691,
+          "frames": 175
+        },
+        "court_overlap": {
+          "detections": 6187,
+          "accepted_detections": 5496,
+          "confirmed_tracks": 3577,
+          "unassigned_detections": 1919,
+          "rejected_outside": 691,
+          "frames": 175
+        }
+      }
+    },
+    "seconds": 87.01430530000016
+  },
+  "render_processing_s": 99.15296790000002,
+  "source_sha256": {
+    "cache_person_masks.py": "ed8ef1554e1487c8f2ee5bfc815356d9153a947ab983b389b0400b914836b7e9",
+    "court_gate.py": "ff4a310c3f4cf26259ee6ea073277d92be87780497acf6981a79da0c97da6012",
+    "coverage_presentation.html": "9c19a49df4fd7f3ce14402be606a6bcc75b4912c6f631123340f534bde8769e5",
+    "coverage_presentation.py": "aab66c6bcee89956e12fc58724414f4f3c9aa693149747ca9fbfbf4d68e72ed2",
+    "evaluate_person_coverage.py": "d53104501f2fdefa23f9faa0f1383794c09f7187c53f158a1c392834cbab9fd2",
+    "probe_detection_coverage.py": "96314b244cdb4ba2f94d8715295feba33a9ac99e55e3cc46be6a54ae646bb2ef",
+    "replay_person_coverage.py": "27058ea91028640983efc67b5fcd9615335cdc1f988d975c4316232b4c3a7ac9",
+    "silhouette_presentation.py": "89ce6f77655761ffc3d3fb5bd09f392d8d8a6c6b5889f47f64f418dec57adcf3"
+  },
+  "display_defaults": {
+    "pending_detections": false,
+    "boundary_cases": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 640,
+    "height": 360,
+    "fps": 25.0,
+    "frames": 150,
+    "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "calibration_sha256": "194bd9fdf5eb484108d372e9e689e49ffdf14a599cad58e70e36fe074e63b0b5",
+  "tracking_frames_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1",
+  "tracking_metadata_sha256": "c9b062533d70adfa8f9c5a39dbc60772cfa8d85fc9b87288982f883b4f18fda7",
+  "versions": {
+    "opencv": "4.12.0",
+    "numpy": "2.2.6"
+  },
+  "source_sha256": {
+    "court.py": "e50fb66380f0dc56e978ad6ea42e847176bfe5775134c6d701a10eb415722732",
+    "calibration.py": "165537281a00dcf593cd2b97f981631fe30c0c8c3e99a41bad6c08dac68e8a48",
+    "calibration_cli.py": "9e81e7b9e9bd57a869be376e09489071744f1147c50b8675071475ee17e36a82"
+  },
+  "accuracy_metrics": null,
+  "annotations_status": "draft",
+  "notes": "All confirmed person tracks retained; roles and ground contact unverified. No off-screen inference. Fit residuals are not player accuracy.",
+  "counts": {
+    "frames": 1,
+    "calibrated_frames": 1,
+    "track_observations": 10,
+    "projected_observations": 9
+  },
+  "elapsed_s": 0.248580899999979
+}

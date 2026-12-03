@@ -1,0 +1,86 @@
+{
+  "method": "Approximate visual clicks on 960x540 source stills, converted to 1920x1080. Diagnostic only. Checks were not used to fit the automatic homography.",
+  "clips": [
+    {
+      "clip": "beer-sheva",
+      "frame": 298,
+      "time_s": 5.96,
+      "source_frames": "outputs/beer-sheva-10-handler-passes-v2/10/frames.jsonl",
+      "checks": [
+        {
+          "landmark": "half_far",
+          "draft_click_source_px": [
+            568,
+            492
+          ],
+          "predicted_source_px": [
+            518.6831472527102,
+            485.89549605875067
+          ],
+          "error_px": 49.69322824356043,
+          "error_m": 0.4969264210895444
+        }
+      ]
+    },
+    {
+      "clip": "galil",
+      "frame": 177,
+      "time_s": 3.54,
+      "source_frames": "outputs/galil-30s-minimap-passes-v3/galil_elion_offense_30s/frames.jsonl",
+      "checks": [
+        {
+          "landmark": "left_key_base_far",
+          "draft_click_source_px": [
+            650,
+            512
+          ],
+          "predicted_source_px": [
+            697.6544792867579,
+            509.04139794234476
+          ],
+          "error_px": 47.74623254485741,
+          "error_m": 0.49765453535201487
+        },
+        {
+          "landmark": "left_key_base_near",
+          "draft_click_source_px": [
+            388,
+            674
+          ],
+          "predicted_source_px": [
+            451.09209074036295,
+            652.7213624644068
+          ],
+          "error_px": 66.58372420765716,
+          "error_m": 0.7852242536312546
+        },
+        {
+          "landmark": "left_key_free_far",
+          "draft_click_source_px": [
+            1236,
+            586
+          ],
+          "predicted_source_px": [
+            1253.4065458128605,
+            605.1916214741665
+          ],
+          "error_px": 25.909576838360348,
+          "error_m": 0.5478337815434673
+        },
+        {
+          "landmark": "left_key_free_near",
+          "draft_click_source_px": [
+            1060,
+            786
+          ],
+          "predicted_source_px": [
+            1055.6164784150596,
+            776.4005631976183
+          ],
+          "error_px": 10.552935535127533,
+          "error_m": 0.20708588528945795
+        }
+      ]
+    }
+  ]
+}

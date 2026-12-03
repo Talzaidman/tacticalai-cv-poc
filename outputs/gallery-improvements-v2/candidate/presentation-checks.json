@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "clip": "attack_clip",
+      "original_observations_preserved": true,
+      "frames": 150,
+      "original_ids": 18,
+      "resulting_ids": 16
+    },
+    {
+      "clip": "attack_clip2",
+      "original_observations_preserved": true,
+      "frames": 175,
+      "original_ids": 18,
+      "resulting_ids": 14
+    }
+  ],
+  "page_sha256": "50cc9e35791d6a3ff2219d6bdd4be90d3d3878ad96f606f262eb7934b9a008e1",
+  "source_template_sha256": "bc4b3008dc299993db77b34e3249597763b7e2ae3b257df7ed680f9820922eac",
+  "labels_sha256": "9de135abe5b41c1d948823d0ea2ebcd1957ff8d5041f4529c960cdbb1723ea1c",
+  "note": "Presentation annotations reflect development review; matching outputs are not manually overridden.",
+  "reported_switch_events": 3,
+  "reviewed_pairs": 8
+}

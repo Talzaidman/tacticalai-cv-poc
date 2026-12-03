@@ -1,0 +1,573 @@
+{
+  "status": "complete",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "neural_inference_rerun": false,
+  "offline_processing": true,
+  "device": "cpu",
+  "ball_source": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/04-sam3-ball",
+  "ball_prefix": "SAM3-Native",
+  "people_source": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/03-roles-teams",
+  "people_lineage": [
+    {
+      "path": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/03-roles-teams/experiment.json",
+      "sha256": "d5050d41bd4fd17b4df65c72e8a221f0953adced650e12d3713884d7f7d09fe2",
+      "tracking_profile": null,
+      "identity_stage": null,
+      "manual_labels_used": false,
+      "manual_identity_corrections": null
+    },
+    {
+      "path": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/02-segmented/experiment.json",
+      "sha256": "aef97103f12a075416f8c0bb1a0d0cf0ba019ea30aa7097e2f4cda94655b8e90",
+      "tracking_profile": null,
+      "identity_stage": null,
+      "manual_labels_used": false,
+      "manual_identity_corrections": null
+    }
+  ],
+  "possession_configuration": {
+    "detection_confidence": 0.15,
+    "nms_iou": 0.4,
+    "max_ball_height_fraction": 0.08,
+    "max_gap_s": 0.12,
+    "association_radius_diagonal": 0.035,
+    "max_speed_diagonal_s": 1.5,
+    "confirmation_frames": 2,
+    "candidate_margin": 0.08,
+    "possession_confirmation_s": 0.12,
+    "possession_min_score": 0.55,
+    "possession_margin": 0.12
+  },
+  "association": "temporal",
+  "temporal_control_configuration": {
+    "support_window_s": 0.24,
+    "minimum_measurements": 3,
+    "minimum_contact_score": 0.35,
+    "ambiguity_margin": 0.12,
+    "max_contact_distance_heights": 0.45,
+    "max_relative_speed_heights_s": 8.0,
+    "continuity_s": 0.16,
+    "pose_required": true,
+    "keypoint_confidence": 0.25,
+    "wrist_distance_heights": 0.25,
+    "dribble_continuity_s": 0.28
+  },
+  "clips": {
+    "10": {
+      "status": "complete",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 50.0,
+        "frames": 597,
+        "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+      },
+      "source": {
+        "path": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/03-roles-teams/10/frames.jsonl",
+        "sha256": "d3c2e9bc21eb232a1308d57e1f8c025aab218045bf369218af9cd61a0e4419fd",
+        "metadata_sha256": "a2ac6d3d96cfc71d14748bb89ca7764aca87e146752fa4f5c4f44423b89ca74b",
+        "experiment_sha256": "d5050d41bd4fd17b4df65c72e8a221f0953adced650e12d3713884d7f7d09fe2"
+      },
+      "ball_source": {
+        "path": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/04-sam3-ball/SAM3-Native_10.json",
+        "sha256": "e5122eb2bc6fea3c5c3deaa08ccf3c11ca882eb8a23c1d1720bfe7ced0849c1a",
+        "video_hash_verified": false,
+        "config": {
+          "model_id": "facebook/sam3",
+          "prompt": "basketball",
+          "tracker": "sam3_native_video_track",
+          "reid": false,
+          "gmc": false,
+          "offline": true,
+          "selection_config": {
+            "minimum_coverage": 0.05,
+            "maximum_radius_diagonal": 0.04,
+            "minimum_speed_diagonal_frame": 0.0015,
+            "maximum_prediction_s": 0.2
+          },
+          "selected_native_track_id": null,
+          "native_track_diagnostics": null,
+          "chunked": true,
+          "chunk_frames": 100,
+          "chunks": 6,
+          "chunk_diagnostics": [
+            {
+              "chunk_index": 0,
+              "first_frame": 0,
+              "frames": 100,
+              "selected_native_track_id": 1,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 26.0,
+                  "mean_speed_px_frame": 0.36643269388695304,
+                  "eligible": false
+                },
+                "1": {
+                  "observations": 93,
+                  "coverage": 0.93,
+                  "median_radius_px": 13.5,
+                  "mean_speed_px_frame": 16.19638654508251,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 1,
+              "first_frame": 100,
+              "frames": 100,
+              "selected_native_track_id": 2,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 25.0,
+                  "mean_speed_px_frame": 0.26594370833076963,
+                  "eligible": false
+                },
+                "1": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 26.0,
+                  "mean_speed_px_frame": 0.2687535527050325,
+                  "eligible": false
+                },
+                "2": {
+                  "observations": 34,
+                  "coverage": 0.34,
+                  "median_radius_px": 16.5,
+                  "mean_speed_px_frame": 25.906290536614836,
+                  "eligible": true
+                },
+                "3": {
+                  "observations": 5,
+                  "coverage": 0.05,
+                  "median_radius_px": 511.0,
+                  "mean_speed_px_frame": 242.42891130647234,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 2,
+              "first_frame": 200,
+              "frames": 100,
+              "selected_native_track_id": 2,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 141.5,
+                  "mean_speed_px_frame": 25.71162634915243,
+                  "eligible": false
+                },
+                "1": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 26.0,
+                  "mean_speed_px_frame": 0.28264641433766485,
+                  "eligible": false
+                },
+                "2": {
+                  "observations": 95,
+                  "coverage": 0.95,
+                  "median_radius_px": 15.5,
+                  "mean_speed_px_frame": 10.484734335262317,
+                  "eligible": true
+                },
+                "4": {
+                  "observations": 3,
+                  "coverage": 0.03,
+                  "median_radius_px": 77.0,
+                  "mean_speed_px_frame": 25.072340529597916,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 3,
+              "first_frame": 300,
+              "frames": 100,
+              "selected_native_track_id": 3,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 6,
+                  "coverage": 0.06,
+                  "median_radius_px": 65.75,
+                  "mean_speed_px_frame": 14.951055276388013,
+                  "eligible": true
+                },
+                "1": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 70.0,
+                  "mean_speed_px_frame": 15.490196219312644,
+                  "eligible": true
+                },
+                "2": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 26.0,
+                  "mean_speed_px_frame": 0.2918808947656759,
+                  "eligible": false
+                },
+                "3": {
+                  "observations": 77,
+                  "coverage": 0.77,
+                  "median_radius_px": 16.5,
+                  "mean_speed_px_frame": 132.03059327264265,
+                  "eligible": true
+                },
+                "5": {
+                  "observations": 23,
+                  "coverage": 0.23,
+                  "median_radius_px": 13.5,
+                  "mean_speed_px_frame": 9.229857337715156,
+                  "eligible": true
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 4,
+              "first_frame": 400,
+              "frames": 100,
+              "selected_native_track_id": 0,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 68,
+                  "coverage": 0.68,
+                  "median_radius_px": 15.0,
+                  "mean_speed_px_frame": 7.583175832947,
+                  "eligible": true
+                },
+                "1": {
+                  "observations": 100,
+                  "coverage": 1.0,
+                  "median_radius_px": 25.5,
+                  "mean_speed_px_frame": 0.1471161121438988,
+                  "eligible": false
+                },
+                "4": {
+                  "observations": 25,
+                  "coverage": 0.25,
+                  "median_radius_px": 14.0,
+                  "mean_speed_px_frame": 1.507192733257342,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            },
+            {
+              "chunk_index": 5,
+              "first_frame": 500,
+              "frames": 97,
+              "selected_native_track_id": 4,
+              "native_track_diagnostics": {
+                "0": {
+                  "observations": 97,
+                  "coverage": 1.0,
+                  "median_radius_px": 26.0,
+                  "mean_speed_px_frame": 0.2945643186776252,
+                  "eligible": false
+                },
+                "2": {
+                  "observations": 97,
+                  "coverage": 1.0,
+                  "median_radius_px": 25.0,
+                  "mean_speed_px_frame": 8.366993477241458,
+                  "eligible": true
+                },
+                "4": {
+                  "observations": 56,
+                  "coverage": 0.5773195876288659,
+                  "median_radius_px": 17.25,
+                  "mean_speed_px_frame": 44.66508900243712,
+                  "eligible": true
+                },
+                "5": {
+                  "observations": 4,
+                  "coverage": 0.041237113402061855,
+                  "median_radius_px": 17.25,
+                  "mean_speed_px_frame": 4.697073321440032,
+                  "eligible": false
+                }
+              },
+              "selection": "small moving native track; static broadcast graphics rejected"
+            }
+          ],
+          "selection": "one small moving native track selected independently per bounded chunk"
+        },
+        "historical_stats": {
+          "frames": 597,
+          "detector_seconds": 208.217936775,
+          "fps_model": 2.8671881454916024,
+          "frames_with_any_detection": 423,
+          "states": {
+            "detected": 423,
+            "predicted": 56,
+            "none": 118
+          }
+        }
+      },
+      "original_player_observations_preserved": true,
+      "annotated_frames_decoded": 597,
+      "counts": {
+        "ball_states": {
+          "detected": 423,
+          "predicted": 56,
+          "none": 118
+        },
+        "pass_events": 8,
+        "control_states": {
+          "unknown": 361,
+          "estimated_control": 154,
+          "estimated_control_continuity": 82
+        },
+        "unknown_reasons": {
+          "pending_temporal_support": 31,
+          "no_contact_or_relative_motion": 188,
+          "ball_unavailable": 118,
+          "ambiguous_people": 1,
+          "continuity_expired": 7,
+          "no_supported_controller": 14,
+          "ambiguous_continuity": 2
+        },
+        "controller_frames": {
+          "10:S1-T4": 79,
+          "10:S1-T1": 36,
+          "10:S1-T12": 4,
+          "10:S1-T26": 1,
+          "10:S1-T3": 87,
+          "10:S1-T5": 5,
+          "10:S1-T9": 24
+        },
+        "shot_contact_candidates": 4,
+        "attributed_shots": 0,
+        "hardware_sampled_frames": 341,
+        "hardware_frames_by_kind": {
+          "hoop": 267,
+          "backboard": 221
+        }
+      },
+      "processing_s": 47.181110578000016,
+      "accuracy_metrics": null,
+      "artifacts_sha256": {
+        "frame-0213.jpg": "a64dfadea90edcc8660602907b0947d26daebe31727900362ddd2e19d3496fa1",
+        "frame-0030.jpg": "4086294d212e1ed0c0586a61a44180e904db0800f775bcd1c85344914985ff0b",
+        "frames.jsonl": "efe54dd181ff33fc4ec53d061a0a334e903cabd7edeeb8a2ce2e57a97b6b41ad",
+        "frame-0051.jpg": "e186e72d770596b1bdaff0a0c351a62f632ef13522e57db04a11fedc53fcdb5c",
+        "frame-0216.jpg": "a593d1448bea766567b1ce38a4bb68177128b55bb4b62471addea76da389025e",
+        "frame-0305.jpg": "de0e6a64bdc405d6fa1fe30ba22abce4bcbca9fdb8d459c6827b9f02b4c75451",
+        "frame-0362.jpg": "a30652a6c88d47a065f927138a273b531dfc59f9cacb933ef67b2312447d60d2",
+        "frame-0199.jpg": "7154dcc900514528ffbd1935118dea94b12ec2db9391d964d1428a044eddc276",
+        "ball_possession.csv": "a07bec0e008230d4428dbb17f9d75dcea422513af59a5ccb321998d2e4b5a694",
+        "frame-0223.jpg": "586704fdbbe3ec5ec0e462ccae4783f0da171703136a2c0ea85bebb62aa0a395",
+        "frame-0256.jpg": "a1c1800403357dfe153ebcfcf34e3c165b61c1aed86596d3d36e536379b38385",
+        "frame-0259.jpg": "5ec9ef1879d5c04e62b44d5203584522b9d5c19d39f65f3766df2bbe0a7de05b",
+        "frame-0028.jpg": "19bca8b1ae4b3b04820f824fbf7afd316e3a900357f374e92e68cc4497113e99",
+        "frame-0180.jpg": "69fa882dcf1a996f0f05bd57ea28ef17864f5671265b08610ad80bbb88a7dc81",
+        "frame-0375.jpg": "4dfa915d09d998d67dcf8dce5ccd66f5af48a62c220934f6d04e45aafb061e71",
+        "annotated.mp4": "68fb21da35cc3f25811d94e38854e35f6f3986497bd48490c3eb9afac6955e60",
+        "frame-0402.jpg": "b111bacf1d5ac4c04133374e962e72385a7b0fcf42b0715f04f03cfdfae7a892",
+        "frame-0511.jpg": "9249ee75740df33de5a41be72e1b157a9dd1ef7509482e4c4e30a69cebb617d7",
+        "frame-0282.jpg": "16d8ddb29955090ad4002e122a9a2322f2fe79982fc07e20eb6aee36b3b0c553",
+        "frame-0062.jpg": "60262011747feb482bd6ab63a0c4ae289455ad7862b19a85d734fc2580032fc8",
+        "frame-0415.jpg": "714cae11fda35bb1dbff208453757e6831fc756e3fd12e42b4485aa137e651c3",
+        "frame-0398.jpg": "bf49028df749c082e5ff504584dde0ba1bd3888818c0482af5f9bcaa399aa106",
+        "frame-0295.jpg": "ba3006d911b669ecb98bf7c9443602c3423b269c69bcacd19e6e3b6f870a1624",
+        "frame-0000.jpg": "183104181db946dcb4d50aa7eb29d0834729f78ab3e398ed04bd587ccab4fc28",
+        "frame-0195.jpg": "6d1cb9240082f7679c190888ff502dcb35ca2fb3c4b2f80f787340f48fd8d552",
+        "shot_events.json": "432202ba766d9e88785bb6384f6dda972435ec32cf2cc479c39553328da697c2",
+        "frame-0445.jpg": "0c2c552e3b28ac7d040acd6da35f33baa1dc405e8f5041db2dfa267d52def6c5",
+        "frame-0002.jpg": "2f4635ff96060960f8c07f47b8e21a6b13c447f36d9280cf5839c8fa4bb10670",
+        "frame-0033.jpg": "e13c14eeab92b5818a65af4ad1613971882b3ea7462f90dcf3f867483b651454",
+        "frame-0549.jpg": "5a64d178352a97c2a9aa2b73afdbd431c22cdfc9076515210b582b8e05c036f5",
+        "frame-0368.jpg": "0d67ba30770f5b836a0d616a7fb847d9fbb9ad5583243c49ab45c2e5507946ab",
+        "frame-0596.jpg": "90893960fdb87628ae0fed71858ff9093cde8c6e27bd881e223c31a88ceb82ee",
+        "frame-0182.jpg": "b5f0e9cb67ca209c8e99a7d3f8440c188ee689d203bd26ae59fc2617fe0ca86e",
+        "frame-0266.jpg": "b3567f8122b9eda6df5df1665aa2f27cedb84980af65cc7b05afa669eeeface7",
+        "frame-0544.jpg": "c03bef71389b062f32384b07cfdf5fc940d2b5c39954505923513c338dd0c11c",
+        "frame-0183.jpg": "b03d4b320833569d49c09ea86d2887dc4dbbc2ded4ba73e256c144f3a31e1113",
+        "control_smoothing.json": "b873644c6f3227a178ce359eb43ab2db465e3b858a7f203a4f52d72c202d60f6",
+        "frame-0008.jpg": "96ed12eae04149f8b01a4fac0bd16e5f5a2c52eb85e6e115e62ad24c281da8d0",
+        "frame-0372.jpg": "a409708b91ce9aba5173ec8565509102c6653e1e02b33a8be4ccb67a16f2fd36",
+        "frame-0092.jpg": "bb68cfe8263b0645a19cbff0f4935752283e42ef62f5bf2bed493332d8de3f81",
+        "frame-0013.jpg": "b5157bd02bc2ec5e3fb2eede9f8e9596a347478d81ad0fed11ec6817f14d4183",
+        "frame-0060.jpg": "ed60cd8b410c3071c9353d117d4fa2605ec7fafe210940440c6aa56ae9591c2d",
+        "pass_events.json": "95a1c1932a52f3d8b42a470ada3cc949735fe5e3711b9e947fc46032a8a56d07"
+      },
+      "hoop_source": {
+        "status": "complete",
+        "model": "facebook/sam3",
+        "model_revision": "3c879f39826c281e95690f02c7821c4de09afae7",
+        "source": "10.mp4",
+        "source_sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229",
+        "prompts": [
+          "basketball hoop",
+          "basketball backboard"
+        ],
+        "sample_stride": 5,
+        "confidence_threshold": 0.3,
+        "mode": "adaptive_boxes",
+        "mask_threshold": null,
+        "device": "NVIDIA L4",
+        "dtype": "torch.bfloat16",
+        "automatic_only": true,
+        "offline_processing": true,
+        "manual_labels_used": false,
+        "tracking": false,
+        "packages": {
+          "torch": "2.12.1",
+          "transformers": "5.24.1",
+          "opencv-python": "4.12.0.88",
+          "imageio-ffmpeg": "0.6.0"
+        },
+        "implementation_sha256": {
+          "sam3_hoop_cli.py": "6eda56b7c91276034705e94b4397fb4537279c881e31914a068f283b0ca7681d",
+          "hoop_sampling.py": "64e7583a484dcb3ff5f55d41e90be0ab20ccac3267adb846ce628dbc2f66b142"
+        },
+        "ball_sha256": "e5122eb2bc6fea3c5c3deaa08ccf3c11ca882eb8a23c1d1720bfe7ced0849c1a",
+        "refinement": {
+          "margin_diagonal": 0.05,
+          "lead_s": 0.3,
+          "tail_s": 0.2
+        },
+        "processing_s": 115.11290358600013,
+        "artifacts_sha256": {
+          "detections.jsonl": "6d2282068093c4dd4f234fce7bbbed504a09b88db057cd85a92b20547c58087c",
+          "summary.json": "acd3a3d6587935ff06c58407115d6715aff87eeba449c0b528bf9f985f380721"
+        },
+        "association": {
+          "nms_iou": 0.65,
+          "min_match_iou": 0.15,
+          "max_missed_frames": 3,
+          "max_center_distance_in_box_diagonals": 0.6,
+          "coordinates": "source_image_pixels",
+          "position_interpolation": false
+        }
+      }
+    }
+  },
+  "accuracy_metrics": null,
+  "pose_source": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/05-ball-poses",
+  "pose_provenance": {
+    "status": "complete",
+    "device": "0",
+    "model": {
+      "path": "/content/beer-sheva/models/yolo26n-pose.pt",
+      "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9"
+    },
+    "imgsz": 640,
+    "threads": 4,
+    "minimum_pose_box_iou": 0.35,
+    "roi_policy": "union of automatically classified players within .65 body heights of the ball silhouette distance",
+    "keypoint_order": "COCO 17: left/right wrist indices 9/10; confidence is model visibility score",
+    "versions": {
+      "torch": "2.12.1",
+      "ultralytics": "8.4.158",
+      "numpy": "2.2.6",
+      "opencv-python": "4.12.0.88",
+      "scipy": "1.18.1"
+    },
+    "clips": {
+      "10": {
+        "status": "complete",
+        "video": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 50.0,
+          "frames": 597,
+          "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+        },
+        "source_people": {
+          "path": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/03-roles-teams/10/frames.jsonl",
+          "sha256": "d3c2e9bc21eb232a1308d57e1f8c025aab218045bf369218af9cd61a0e4419fd",
+          "metadata_sha256": "a2ac6d3d96cfc71d14748bb89ca7764aca87e146752fa4f5c4f44423b89ca74b",
+          "experiment_sha256": "d5050d41bd4fd17b4df65c72e8a221f0953adced650e12d3713884d7f7d09fe2"
+        },
+        "ball_json_sha256": "e5122eb2bc6fea3c5c3deaa08ccf3c11ca882eb8a23c1d1720bfe7ced0849c1a",
+        "ball_prefix": "SAM3-Native",
+        "frames": 597,
+        "roi_frames": 422,
+        "matched_people": 916,
+        "inference_s": 10.530434978002177,
+        "processing_s": 14.92149963299994,
+        "poses_sha256": "6e51089d0bb3094709b5276bd5b370615e6278b40d82b694bdd97417254dba47"
+      }
+    },
+    "processing_s": 14.925648460000048,
+    "source_sha256": "ba76f859c87487ea90a832812e76eeec3cce49b1f7fef69ed4af3786d3ad3b18"
+  },
+  "control_smoothing": {
+    "max_gap_s": 0.6,
+    "max_missing_player_s": 0.12,
+    "max_body_distance_heights": 0.65,
+    "max_horizontal_heights": 1.0,
+    "minimum_vertical_fraction": -0.15,
+    "maximum_vertical_fraction": 1.35,
+    "strong_rival_contact": 0.7,
+    "repeated_rival_contact": 0.35,
+    "repeated_rival_measurements": 2
+  },
+  "presentation": {
+    "style": "assigned_box_and_ball_trail",
+    "player_presentation": "silhouettes",
+    "minimap_marker": "estimated controller plus inferred pass endpoints and inferred shot endpoints",
+    "ball_trail_s": 0.8,
+    "uniform_inferred_and_measured_style": true,
+    "raw_candidates_visible": false
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "opencv-python": "4.12.0.88",
+    "scipy": "1.18.1",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "limitations": [
+    "Controller is repeated body proximity, not verified hand contact or tactical possession.",
+    "Only accepted ball measurements establish/change control. Brief inferred continuity is labelled separately.",
+    "Silhouette distance, relative-motion limits and temporal windows are development heuristics, not hand-contact evidence.",
+    "Incorrect accepted ball/player detections, roles and identity links can produce wrong control.",
+    "Pass paths interpolate estimated controller endpoints. Airborne ball court coordinates remain unknown.",
+    "Historical Colab exports have no source-video hash; coordinate/frame alignment is checked.",
+    "Player identities, automatic classes, segmentation and calibration are inherited unchanged.",
+    "Player tracker/ReID/GMC are inherited from the automatic source; ball GMC/ReID are disabled.",
+    "These development clips and thresholds are not held-out accuracy evaluation.",
+    "SAM 3 hardware IDs link nearby same-prompt boxes. IDs can fragment or switch, and extra candidates can persist.",
+    "Adaptive hardware detection can miss shots when the cached ball or coarse basket detections miss the approach.",
+    "Shot candidates use measured image-space box approaches. Overlap can occur without physical contact. Basket outcome remains unknown.",
+    "A recent measured holder is an inferred shooter. Missed players or wrist evidence can still cause wrong attribution.",
+    "Shot lines interpolate from a player floor position to the nominal basket center. Basket side is assigned using approximate camera matching."
+  ],
+  "hoop_source": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/sam3-hoop-boxes-stride-5",
+  "shot_configuration": {
+    "maximum_holder_age_s": 1.25,
+    "minimum_flight_s": 0.08,
+    "maximum_release_observation_delay_s": 0.24,
+    "maximum_approach_gap_s": 0.2,
+    "minimum_rival_wrist_score": 0.55,
+    "contact_cooldown_s": 0.65,
+    "endpoint_hold_s": 0.35,
+    "maximum_camera_age_s": 0.25,
+    "maximum_target_image_error_fraction": 0.04
+  },
+  "processing_s": 47.40673261000006,
+  "source_sha256": {
+    "control_smoothing.py": "6fc5a3f534117f2dda89156815167abdaf64818cb88c652bbd27c935310cb9f8",
+    "ball.py": "db7a9c5ee6672678eec09fde4fd66e4a66601ca246e250517d22b0089f8c9444",
+    "court.py": "0685ea5b2efd8553df864235b60ddb293cb8cff6089cb6cf5a9d337c420b364e",
+    "ball_control.py": "b99bdd43d00e51eec85ffac0a6a152ff228f9b64317da2d6c584a3e119dff6fb",
+    "ball_fusion_cli.py": "199b753f9aa41afbd8235b2c09979d44e2d7d068c6ecf82b22909c33e0d6f721",
+    "hoop_tracking.py": "9b30e230320fea2a5528deb28f1aedc2abf087da216310b1fdd29cc59c8cb93b",
+    "shot_events.py": "913a1c09630f734493b3e7111b6845aefe6d4540c0be7b0965429ece08467ec9",
+    "pose_cache_cli.py": "ba76f859c87487ea90a832812e76eeec3cce49b1f7fef69ed4af3786d3ad3b18",
+    "silhouette_presentation.py": "52424d4bb4792d447f43b1f29a56abc113d9fac9a93d18110ae38917a26ceefb",
+    "pass_events.py": "3fb52a873ec62626b833f175c4ab53f4516d674e6bdcd9be43b5f488c2031e61"
+  }
+}

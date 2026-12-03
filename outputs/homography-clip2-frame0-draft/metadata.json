@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "frames": 175,
+    "sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96"
+  },
+  "calibration_sha256": "4f62984abe026912c5971a789b409dc27e3850c7efd320d2e500565fbc19ce8d",
+  "tracking_frames_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9",
+  "tracking_metadata_sha256": "1bd9f1feacde909cc12e31462ad751e0a3f88b3825d1dace1b51a30e940cc4a2",
+  "versions": {
+    "opencv": "4.12.0",
+    "numpy": "2.2.6"
+  },
+  "source_sha256": {
+    "court.py": "67f1d93c3c2dba6c9ea6d17c5f0d4ac68a678ea9cd21d246645017cb003ff2d7",
+    "calibration.py": "17ff2c218f9406a0610dbcd9daff29dbcbada44c0cb9cd327fe7b7c3f5df12e5",
+    "calibration_cli.py": "180eecc6b816ca3a4b899d14696f34b11e0981efc9dce29bb1f71a3b09b63576"
+  },
+  "accuracy_metrics": null,
+  "annotations_status": "draft",
+  "keyframe_diagnostics": {
+    "0": {
+      "fit_anchors": 4,
+      "inliers": 4,
+      "inlier_names": [
+        "left_three_base_far",
+        "left_key_base_near",
+        "left_key_free_far",
+        "left_key_free_near"
+      ],
+      "support_polygon_image_xy": [
+        [
+          1076.0,
+          673.0
+        ],
+        [
+          947.0,
+          814.0
+        ],
+        [
+          258.0,
+          772.0
+        ],
+        [
+          632.0,
+          534.0
+        ]
+      ],
+      "fit_rmse_px": 1.687887824333577e-05,
+      "checks": [
+        {
+          "name": "left_three_base_near",
+          "error_px": 11.35256737219002,
+          "error_m": 0.22778997066522252
+        }
+      ],
+      "accuracy_metrics": null
+    }
+  },
+  "notes": "All confirmed person tracks retained; roles and ground contact unverified. No off-screen inference. Fit residuals are not player accuracy.",
+  "counts": {
+    "frames": 1,
+    "calibrated_frames": 1,
+    "track_observations": 7,
+    "projected_observations": 7
+  },
+  "elapsed_s": 1.7372888999998395
+}

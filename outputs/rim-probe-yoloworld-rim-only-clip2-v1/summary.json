@@ -1,0 +1,8 @@
+{
+  "sampled_frames": 18,
+  "frames_with_any_detection": 9,
+  "detection_counts_by_prompt": {
+    "basketball rim": 12
+  },
+  "note": "Detection frequency is not precision, recall, or verified rim accuracy."
+}

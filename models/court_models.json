@@ -1,0 +1,25 @@
+{
+  "assets": {
+    "kalicalib/model_resnet.py": {
+      "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/kalicalib/model_resnet.py",
+      "sha256": "22a0a90f3804aee6461e0bba59758c36f6f76ef197bd0abe00c9907f9e6ec594"
+    },
+    "kalicalib/model_test.pth": {
+      "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/models/model_test.pth",
+      "sha256": "d3718c40a06cbaf6beb14b669755866b2d7766a9258d431f44521a208951752c"
+    },
+    "kalicalib/LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/LICENSE.txt",
+      "sha256": "553c75035cad4b13f6c6238157ffdd40e21c949d7e5e9372d7c630e1b3bb7dcc"
+    },
+    "court-keypoints/best.pt": {
+      "url": "https://huggingface.co/koppolusameer/yolo11n-basketball-court-keypoints/resolve/6cb899251439982067a81baa225b33f45f335981/best.pt",
+      "sha256": "68e5faf5fb5388cf83477238abe22e9824a69fb33a4cf34f79ab61858f410064"
+    }
+  },
+  "licenses": {
+    "kalicalib": "CeCILL-2.1; see kalicalib/LICENSE.txt",
+    "yolo_court": "AGPL-3.0 (model card)",
+    "yolo_training_dataset": "CC BY 4.0 (dataset export)"
+  }
+}

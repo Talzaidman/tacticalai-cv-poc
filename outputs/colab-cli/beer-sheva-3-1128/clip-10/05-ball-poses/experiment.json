@@ -1,0 +1,48 @@
+{
+  "status": "complete",
+  "device": "0",
+  "model": {
+    "path": "/content/beer-sheva/models/yolo26n-pose.pt",
+    "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9"
+  },
+  "imgsz": 640,
+  "threads": 4,
+  "minimum_pose_box_iou": 0.35,
+  "roi_policy": "union of automatically classified players within .65 body heights of the ball silhouette distance",
+  "keypoint_order": "COCO 17: left/right wrist indices 9/10; confidence is model visibility score",
+  "versions": {
+    "torch": "2.12.1",
+    "ultralytics": "8.4.158",
+    "numpy": "2.2.6",
+    "opencv-python": "4.12.0.88",
+    "scipy": "1.18.1"
+  },
+  "clips": {
+    "10": {
+      "status": "complete",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 50.0,
+        "frames": 597,
+        "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+      },
+      "source_people": {
+        "path": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/03-roles-teams/10/frames.jsonl",
+        "sha256": "d3c2e9bc21eb232a1308d57e1f8c025aab218045bf369218af9cd61a0e4419fd",
+        "metadata_sha256": "a2ac6d3d96cfc71d14748bb89ca7764aca87e146752fa4f5c4f44423b89ca74b",
+        "experiment_sha256": "d5050d41bd4fd17b4df65c72e8a221f0953adced650e12d3713884d7f7d09fe2"
+      },
+      "ball_json_sha256": "e5122eb2bc6fea3c5c3deaa08ccf3c11ca882eb8a23c1d1720bfe7ced0849c1a",
+      "ball_prefix": "SAM3-Native",
+      "frames": 597,
+      "roi_frames": 422,
+      "matched_people": 916,
+      "inference_s": 10.530434978002177,
+      "processing_s": 14.92149963299994,
+      "poses_sha256": "6e51089d0bb3094709b5276bd5b370615e6278b40d82b694bdd97417254dba47"
+    }
+  },
+  "processing_s": 14.925648460000048,
+  "source_sha256": "ba76f859c87487ea90a832812e76eeec3cce49b1f7fef69ed4af3786d3ad3b18"
+}

@@ -1,0 +1,684 @@
+{
+  "configuration": {
+    "minimum_control_s": 0.12,
+    "minimum_flight_s": 0.12,
+    "maximum_flight_s": 2.0,
+    "minimum_court_distance_m": 0.9,
+    "minimum_measured_ball_fraction": 0.15,
+    "minimum_visible_ball_fraction": 0.5,
+    "endpoint_hold_s": 0.35,
+    "maximum_endpoint_interpolation_s": 0.5
+  },
+  "events": [
+    {
+      "event_id": "pass-0001",
+      "source_player_id": "10:S1-T1",
+      "target_player_id": "10:S1-T12",
+      "team_id": "A",
+      "release_frame": 100,
+      "receive_frame": 180,
+      "display_end_frame": 197,
+      "start_xy_m": [
+        25.341970216288644,
+        7.039957239590108
+      ],
+      "end_xy_m": [
+        26.57030650877919,
+        7.084084222897506
+      ],
+      "source_position_frame": 99,
+      "target_position_frame": 180,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          99
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          180
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.2291286499407748,
+      "measured_ball_fraction": 0.18518518518518517,
+      "visible_ball_fraction": 0.18518518518518517,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint",
+        "insufficient_ball_evidence"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0002",
+      "source_player_id": "10:S1-T12",
+      "target_player_id": "10:S1-T26",
+      "team_id": "A",
+      "release_frame": 184,
+      "receive_frame": 195,
+      "display_end_frame": 212,
+      "start_xy_m": [
+        26.811921780980093,
+        6.831320696234527
+      ],
+      "end_xy_m": [
+        27.61313488410775,
+        6.644089968577321
+      ],
+      "source_position_frame": 183,
+      "target_position_frame": 195,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          183
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          195
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 0.8227987493928867,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint",
+        "different_team",
+        "missing_or_too_close_court_endpoints"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0003",
+      "source_player_id": "10:S1-T26",
+      "target_player_id": "10:S1-T3",
+      "team_id": "B",
+      "release_frame": 196,
+      "receive_frame": 213,
+      "display_end_frame": 230,
+      "start_xy_m": [
+        27.61313488410775,
+        6.644089968577321
+      ],
+      "end_xy_m": [
+        26.02996771258195,
+        8.449061756875642
+      ],
+      "source_position_frame": 195,
+      "target_position_frame": 213,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          195
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          213
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 2.4009042982905093,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint",
+        "different_team"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0004",
+      "source_player_id": "10:S1-T3",
+      "target_player_id": "10:S1-T1",
+      "team_id": "A",
+      "release_frame": 214,
+      "receive_frame": 216,
+      "display_end_frame": 233,
+      "start_xy_m": [
+        26.02996771258195,
+        8.449061756875642
+      ],
+      "end_xy_m": [
+        26.95816700673713,
+        7.941846548702682
+      ],
+      "source_position_frame": 213,
+      "target_position_frame": 216,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          213
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          216
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.0577434457712869,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint",
+        "flight_duration_out_of_range"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0005",
+      "source_player_id": "10:S1-T3",
+      "target_player_id": "10:S1-T5",
+      "team_id": "A",
+      "release_frame": 293,
+      "receive_frame": 295,
+      "display_end_frame": 312,
+      "start_xy_m": [
+        19.70752334312705,
+        5.8543192381551945
+      ],
+      "end_xy_m": [
+        17.40518052982293,
+        8.985069544305253
+      ],
+      "source_position_frame": 292,
+      "target_position_frame": 295,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          292
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          295
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 3.88617805940899,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint",
+        "flight_duration_out_of_range",
+        "unknown_team"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0006",
+      "source_player_id": "10:S1-T5",
+      "target_player_id": "10:S1-T3",
+      "team_id": "A",
+      "release_frame": 300,
+      "receive_frame": 305,
+      "display_end_frame": 322,
+      "start_xy_m": [
+        17.123577357984587,
+        8.583955695177659
+      ],
+      "end_xy_m": [
+        18.735119864214536,
+        6.848466921107559
+      ],
+      "source_position_frame": 299,
+      "target_position_frame": 305,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          299
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          305
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 2.3683307485039418,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint",
+        "flight_duration_out_of_range",
+        "unknown_team"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0007",
+      "source_player_id": "10:S1-T3",
+      "target_player_id": "10:S1-T9",
+      "team_id": "A",
+      "release_frame": 321,
+      "receive_frame": 362,
+      "display_end_frame": 379,
+      "start_xy_m": [
+        16.151792215827303,
+        6.021816488565175
+      ],
+      "end_xy_m": [
+        11.602325860253941,
+        2.1159713443729595
+      ],
+      "source_position_frame": 320,
+      "target_position_frame": 362,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          320
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          362
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 5.99610460306555,
+      "measured_ball_fraction": 0.6428571428571429,
+      "visible_ball_fraction": 0.8809523809523809,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "tentative",
+      "relaxed_reasons": [
+        "unstable_control_endpoint"
+      ],
+      "true_airborne_trajectory_known": false
+    },
+    {
+      "event_id": "pass-0008",
+      "source_player_id": "10:S1-T9",
+      "target_player_id": "10:S1-T1",
+      "team_id": "A",
+      "release_frame": 417,
+      "receive_frame": 445,
+      "display_end_frame": 462,
+      "start_xy_m": [
+        6.019137418659687,
+        1.7625748454823043
+      ],
+      "end_xy_m": [
+        6.642538775019439,
+        8.677436708627871
+      ],
+      "source_position_frame": 416,
+      "target_position_frame": 445,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          416
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          445
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 6.9429060081133285,
+      "measured_ball_fraction": 0.7931034482758621,
+      "visible_ball_fraction": 1.0,
+      "method": "offline_controller_change_endpoint_interpolation",
+      "confidence": "conservative",
+      "relaxed_reasons": [],
+      "true_airborne_trajectory_known": false
+    }
+  ],
+  "decisions": [
+    {
+      "source_player_id": "10:S1-T4",
+      "target_player_id": "10:S1-T1",
+      "release_frame": 65,
+      "receive_frame": 92,
+      "accepted": false,
+      "source_team": "B",
+      "target_team": "A",
+      "source_position_frame": 64,
+      "target_position_frame": 92,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          64
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          92
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 6.741911690699231,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "reason": "different_team",
+      "reasons": [
+        "different_team"
+      ]
+    },
+    {
+      "source_player_id": "10:S1-T1",
+      "target_player_id": "10:S1-T12",
+      "release_frame": 100,
+      "receive_frame": 180,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 99,
+      "target_position_frame": 180,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          99
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          180
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.2291286499407748,
+      "measured_ball_fraction": 0.18518518518518517,
+      "visible_ball_fraction": 0.18518518518518517,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint",
+        "insufficient_ball_evidence"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "10:S1-T12",
+      "target_player_id": "10:S1-T26",
+      "release_frame": 184,
+      "receive_frame": 195,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "B",
+      "source_position_frame": 183,
+      "target_position_frame": 195,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          183
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          195
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 0.8227987493928867,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint",
+        "different_team",
+        "missing_or_too_close_court_endpoints"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "10:S1-T26",
+      "target_player_id": "10:S1-T3",
+      "release_frame": 196,
+      "receive_frame": 213,
+      "accepted": true,
+      "source_team": "B",
+      "target_team": "A",
+      "source_position_frame": 195,
+      "target_position_frame": 213,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          195
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          213
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 2.4009042982905093,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint",
+        "different_team"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "10:S1-T3",
+      "target_player_id": "10:S1-T1",
+      "release_frame": 214,
+      "receive_frame": 216,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 213,
+      "target_position_frame": 216,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          213
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          216
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 1.0577434457712869,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint",
+        "flight_duration_out_of_range"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "10:S1-T3",
+      "target_player_id": "10:S1-T5",
+      "release_frame": 293,
+      "receive_frame": 295,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": null,
+      "source_position_frame": 292,
+      "target_position_frame": 295,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          292
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          295
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 3.88617805940899,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint",
+        "flight_duration_out_of_range",
+        "unknown_team"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "10:S1-T5",
+      "target_player_id": "10:S1-T3",
+      "release_frame": 300,
+      "receive_frame": 305,
+      "accepted": true,
+      "source_team": null,
+      "target_team": "A",
+      "source_position_frame": 299,
+      "target_position_frame": 305,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          299
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          305
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 2.3683307485039418,
+      "measured_ball_fraction": 1.0,
+      "visible_ball_fraction": 1.0,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint",
+        "flight_duration_out_of_range",
+        "unknown_team"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "10:S1-T3",
+      "target_player_id": "10:S1-T9",
+      "release_frame": 321,
+      "receive_frame": 362,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 320,
+      "target_position_frame": 362,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          320
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          362
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 5.99610460306555,
+      "measured_ball_fraction": 0.6428571428571429,
+      "visible_ball_fraction": 0.8809523809523809,
+      "confidence": "tentative",
+      "reasons": [
+        "unstable_control_endpoint"
+      ],
+      "reason": "user_requested_relaxed_candidate"
+    },
+    {
+      "source_player_id": "10:S1-T9",
+      "target_player_id": "10:S1-T1",
+      "release_frame": 417,
+      "receive_frame": 445,
+      "accepted": true,
+      "source_team": "A",
+      "target_team": "A",
+      "source_position_frame": 416,
+      "target_position_frame": 445,
+      "source_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          416
+        ],
+        "offline_future_frames_used": false
+      },
+      "target_position_quality": {
+        "source": "observed_controller_minimap",
+        "anchor_frames": [
+          445
+        ],
+        "offline_future_frames_used": false
+      },
+      "court_distance_m": 6.9429060081133285,
+      "measured_ball_fraction": 0.7931034482758621,
+      "visible_ball_fraction": 1.0,
+      "confidence": "conservative",
+      "reasons": [],
+      "reason": "same_team_stable_controller_change"
+    },
+    {
+      "source_player_id": "10:S1-T1",
+      "target_player_id": "10:S1-T4",
+      "release_frame": 466,
+      "receive_frame": 549,
+      "accepted": false,
+      "reason": "possible_basket_contact_in_pass_interval",
+      "reasons": [
+        "possible_basket_contact_in_pass_interval"
+      ],
+      "shot_event_id": "shot-0003"
+    }
+  ],
+  "accepted_events": 8,
+  "airborne_ball_depth_estimated": false,
+  "conservative_events": 1,
+  "tentative_events": 7,
+  "tentative_policy": [
+    "unstable_control_endpoint",
+    "unknown_team",
+    "interpolated_endpoint"
+  ],
+  "offline_future_frames_used": true
+}

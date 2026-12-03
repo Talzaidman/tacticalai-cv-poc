@@ -1,0 +1,81 @@
+{
+  "status": "complete",
+  "automatic_flow": {
+    "roles_used": false,
+    "manual_review_labels_used": false,
+    "map_filter": "all observed persons with valid inside-court projections",
+    "position_smoothing": "all persons; identity/gap/cut boundaries; no role filtering",
+    "court_assumption": {
+      "length_m": 28.0,
+      "width_m": 15.0,
+      "key_depth_m": 5.8,
+      "key_width_m": 4.9,
+      "three_point_corner_offset_m": 0.9,
+      "assumption": "Nominal FIBA dimensions, not venue survey"
+    },
+    "offline_future_frames_used": true,
+    "identity_thresholds_developed_on_these_clips": true,
+    "independent_accuracy_metrics": null
+  },
+  "source_inputs_sha256": {
+    "identities": "37286660c373a3557460b5d01d2d827bf1a137779148268f3324eb19a2ca1975",
+    "cameras": "5ed4b4397dbb9631e8066d9777aa3c463bfdbe1588d13e8cf2858597d77c415d",
+    "mask_cache": "8fc6a8384eb27b2066b1c006cff03f4d33c7d3cfb1343dcf6f8db805d237de4f",
+    "video": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "source_automatic_metadata": {
+    "identities": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\temporal-reid-final\\attack_clip\\metadata.json",
+    "cameras": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\challenge-player-smoothed-v1\\attack_clip\\metadata.json"
+  },
+  "silhouettes": {
+    "model": "models\\yolo26s-seg.pt",
+    "model_sha256": "3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+    "device": "cpu",
+    "imgsz": 640,
+    "conf": 0.2,
+    "iou": 0.7,
+    "classes": [
+      0
+    ],
+    "retina_masks": true,
+    "association": "one-to-one maximum box IoU",
+    "minimum_association_iou": 0.3,
+    "alpha": 0.4,
+    "missing_mask_policy": "null; label only",
+    "tracking_identity_projection_rerun": null,
+    "accuracy_metrics": null,
+    "versions": {
+      "ultralytics": "8.4.158",
+      "torch": "2.12.1",
+      "opencv-python": "4.12.0.88",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1"
+    },
+    "matched_masks": 1305,
+    "observed_tracks": 1358,
+    "missing_masks": 53,
+    "decoded_frames": 150,
+    "segmentation_inference_s": 43.70710450000047,
+    "segmentation_inference_fps": 3.4319363342863034,
+    "processing_s": 56.62417819999996,
+    "coverage_is_not_accuracy": true,
+    "role_source": null,
+    "mask_inference_rerun": false,
+    "positions_recomputed_without_roles": true
+  },
+  "summary": {
+    "raw_ids": 18,
+    "person_hypotheses": 16,
+    "unknown_identity_rows": 30,
+    "source_rows": 1358,
+    "rendered_frames": 150
+  },
+  "artifacts_sha256": {
+    "frames.jsonl": "9fbcf5fc6f4e48806e1f1af0f32fbebf35d298d5c7dd9ae2042ce52b7e40f7e2",
+    "positions.csv": "ec128d98485ed86a3667d00d5c8bac6f9a899d3aa99fd230d45cf65726719889",
+    "review-data.json": "89952d90a173f05bcce9772b49501014de0675916099f407bc62eeeba60ae6fd",
+    "tracking-minimap.mp4": "e501f6700d695128a7d558d9b76db309895fc39d093db4ffe1d586f209f6c322",
+    "clean.mp4": "e794d716a273971af660a6c8041691cbcf4af1c93e61e0140610d2d5015f7b56",
+    "identity-evidence.json": "8593812e953c6e0f7aedbe8102ef73ab2af192edbd20a42de5909e1b63dcca79"
+  }
+}

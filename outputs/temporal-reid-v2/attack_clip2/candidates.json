@@ -1,0 +1,240 @@
+[
+  {
+    "before": "212.0",
+    "after": "226.1",
+    "gap_frames": 56,
+    "score": 0.9749644994735718,
+    "accepted": false,
+    "outgoing_margin": -0.004736483097076416,
+    "incoming_margin": -0.0044405460357666016,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "212.0",
+    "after": "227.0",
+    "gap_frames": 19,
+    "score": 0.9507330656051636,
+    "accepted": false,
+    "outgoing_margin": -0.02896791696548462,
+    "incoming_margin": -0.03175634145736694,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "212.0",
+    "after": "228.0",
+    "gap_frames": 83,
+    "score": 0.9797009825706482,
+    "accepted": false,
+    "outgoing_margin": 0.004736483097076416,
+    "incoming_margin": -0.0027988553047180176,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "212.0",
+    "after": "229.0",
+    "gap_frames": 91,
+    "score": 0.9537453651428223,
+    "accepted": false,
+    "outgoing_margin": -0.025955617427825928,
+    "incoming_margin": -0.035527586936950684,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "214.0",
+    "after": "228.0",
+    "gap_frames": 15,
+    "score": 0.9557246565818787,
+    "accepted": false,
+    "outgoing_margin": -0.03354829549789429,
+    "incoming_margin": -0.02677518129348755,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "214.0",
+    "after": "229.0",
+    "gap_frames": 23,
+    "score": 0.989272952079773,
+    "accepted": true,
+    "outgoing_margin": 0.03354829549789429,
+    "incoming_margin": 0.01108783483505249,
+    "reason": "gallery_temporal_hypothesis"
+  },
+  {
+    "before": "218.0",
+    "after": "225.0",
+    "gap_frames": 15,
+    "score": 0.986731231212616,
+    "accepted": true,
+    "outgoing_margin": 0.008546113967895508,
+    "incoming_margin": null,
+    "reason": "gallery_temporal_hypothesis"
+  },
+  {
+    "before": "218.0",
+    "after": "226.0",
+    "gap_frames": 18,
+    "score": 0.9544240236282349,
+    "accepted": false,
+    "outgoing_margin": -0.032307207584381104,
+    "incoming_margin": null,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "218.0",
+    "after": "226.1",
+    "gap_frames": 88,
+    "score": 0.9551479816436768,
+    "accepted": false,
+    "outgoing_margin": -0.03158324956893921,
+    "incoming_margin": -0.02425706386566162,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "218.0",
+    "after": "227.0",
+    "gap_frames": 51,
+    "score": 0.9579198956489563,
+    "accepted": false,
+    "outgoing_margin": -0.028811335563659668,
+    "incoming_margin": -0.02456951141357422,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "218.0",
+    "after": "228.0",
+    "gap_frames": 115,
+    "score": 0.9522453546524048,
+    "accepted": false,
+    "outgoing_margin": -0.03448587656021118,
+    "incoming_margin": -0.030254483222961426,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "218.0",
+    "after": "229.0",
+    "gap_frames": 123,
+    "score": 0.9781851172447205,
+    "accepted": false,
+    "outgoing_margin": -0.008546113967895508,
+    "incoming_margin": -0.01108783483505249,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "219.0",
+    "after": "226.1",
+    "gap_frames": 61,
+    "score": 0.9794050455093384,
+    "accepted": false,
+    "outgoing_margin": -0.003094792366027832,
+    "incoming_margin": 0.0044405460357666016,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "219.0",
+    "after": "227.0",
+    "gap_frames": 24,
+    "score": 0.9477641582489014,
+    "accepted": false,
+    "outgoing_margin": -0.034735679626464844,
+    "incoming_margin": -0.03472524881362915,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "219.0",
+    "after": "228.0",
+    "gap_frames": 88,
+    "score": 0.9824998378753662,
+    "accepted": true,
+    "outgoing_margin": 0.003094792366027832,
+    "incoming_margin": 0.0027988553047180176,
+    "reason": "gallery_temporal_hypothesis"
+  },
+  {
+    "before": "219.0",
+    "after": "229.0",
+    "gap_frames": 96,
+    "score": 0.9551334381103516,
+    "accepted": false,
+    "outgoing_margin": -0.02736639976501465,
+    "incoming_margin": -0.03413951396942139,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "222.0",
+    "after": "226.1",
+    "gap_frames": 68,
+    "score": 0.9509499073028564,
+    "accepted": false,
+    "outgoing_margin": -0.03153949975967407,
+    "incoming_margin": -0.028455138206481934,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "222.0",
+    "after": "227.0",
+    "gap_frames": 31,
+    "score": 0.9824894070625305,
+    "accepted": true,
+    "outgoing_margin": 0.02141404151916504,
+    "incoming_margin": 0.02456951141357422,
+    "reason": "gallery_temporal_hypothesis"
+  },
+  {
+    "before": "222.0",
+    "after": "228.0",
+    "gap_frames": 95,
+    "score": 0.9489467740058899,
+    "accepted": false,
+    "outgoing_margin": -0.033542633056640625,
+    "incoming_margin": -0.03355306386947632,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "222.0",
+    "after": "229.0",
+    "gap_frames": 103,
+    "score": 0.9610753655433655,
+    "accepted": false,
+    "outgoing_margin": -0.02141404151916504,
+    "incoming_margin": -0.02819758653640747,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "226.0",
+    "after": "226.1",
+    "gap_frames": 9,
+    "score": null,
+    "accepted": false,
+    "reason": "incompatible_segments"
+  },
+  {
+    "before": "226.0",
+    "after": "228.0",
+    "gap_frames": 36,
+    "score": 0.9778326749801636,
+    "accepted": false,
+    "outgoing_margin": 0.022808372974395752,
+    "incoming_margin": -0.004667162895202637,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "226.0",
+    "after": "229.0",
+    "gap_frames": 44,
+    "score": 0.9550243020057678,
+    "accepted": false,
+    "outgoing_margin": -0.022808372974395752,
+    "incoming_margin": -0.03424865007400513,
+    "reason": "below_threshold"
+  },
+  {
+    "before": "227.0",
+    "after": "229.0",
+    "gap_frames": 6,
+    "score": 0.9577535390853882,
+    "accepted": false,
+    "outgoing_margin": null,
+    "incoming_margin": -0.031519412994384766,
+    "reason": "below_threshold"
+  }
+]

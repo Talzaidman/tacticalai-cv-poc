@@ -1,0 +1,26 @@
+[
+  {
+    "clip": "attack_clip",
+    "frames": 150,
+    "crops": 117,
+    "tracklets": 43,
+    "accepted_links": 10,
+    "cross_raw_id_links": 1,
+    "same_raw_id_links": 9,
+    "original_inference_total_s": 207.3807627999995,
+    "artifact_checks_passed": true,
+    "accuracy_metrics": null
+  },
+  {
+    "clip": "attack_clip2",
+    "frames": 175,
+    "crops": 153,
+    "tracklets": 60,
+    "accepted_links": 5,
+    "cross_raw_id_links": 0,
+    "same_raw_id_links": 5,
+    "original_inference_total_s": 256.9030388000001,
+    "artifact_checks_passed": true,
+    "accuracy_metrics": null
+  }
+]

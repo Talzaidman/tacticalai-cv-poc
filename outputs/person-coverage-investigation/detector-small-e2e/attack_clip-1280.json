@@ -1,0 +1,4409 @@
+{
+  "frames": [
+    {
+      "frame_idx": 0,
+      "timestamp_s": 0.0,
+      "detections": [
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            294.8496398925781,
+            203.13394165039062,
+            353.1204833984375,
+            293.5929870605469
+          ],
+          "det_confidence": 0.860413670539856,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            235.11669921875,
+            170.5120086669922,
+            261.4486083984375,
+            251.61663818359375
+          ],
+          "det_confidence": 0.8410062789916992,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            99.68199157714844,
+            192.47216796875,
+            131.20994567871094,
+            292.3980407714844
+          ],
+          "det_confidence": 0.7698751091957092,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            137.149658203125,
+            165.13018798828125,
+            180.49993896484375,
+            248.5491485595703
+          ],
+          "det_confidence": 0.7600172162055969,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            371.13018798828125,
+            127.7034912109375,
+            394.9793395996094,
+            199.511474609375
+          ],
+          "det_confidence": 0.7332095503807068,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            0.020263671875,
+            125.33377075195312,
+            27.606420516967773,
+            194.50961303710938
+          ],
+          "det_confidence": 0.679792046546936,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            354.3070068359375,
+            118.36602783203125,
+            380.8233947753906,
+            191.7861328125
+          ],
+          "det_confidence": 0.6537929177284241,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            155.5186309814453,
+            111.31954193115234,
+            179.58799743652344,
+            178.34764099121094
+          ],
+          "det_confidence": 0.6249060034751892,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            228.1858367919922,
+            262.5115966796875,
+            257.4616394042969,
+            347.66094970703125
+          ],
+          "det_confidence": 0.4684014916419983,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            275.93109130859375,
+            159.34158325195312,
+            313.6355285644531,
+            247.22509765625
+          ],
+          "det_confidence": 0.44383013248443604,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            576.9281005859375,
+            127.20870971679688,
+            601.1656494140625,
+            209.8350830078125
+          ],
+          "det_confidence": 0.4250413775444031,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            198.18582153320312,
+            113.92660522460938,
+            214.50437927246094,
+            158.29495239257812
+          ],
+          "det_confidence": 0.42083877325057983,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            89.70719146728516,
+            161.43115234375,
+            120.63668060302734,
+            231.587646484375
+          ],
+          "det_confidence": 0.32427072525024414,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            228.62135314941406,
+            262.7364501953125,
+            256.8458251953125,
+            324.75677490234375
+          ],
+          "det_confidence": 0.3093981146812439,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            290.7041320800781,
+            158.89266967773438,
+            315.5850524902344,
+            233.78985595703125
+          ],
+          "det_confidence": 0.3061426281929016,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            576.435791015625,
+            123.22482299804688,
+            606.0512084960938,
+            209.9428253173828
+          ],
+          "det_confidence": 0.23812265694141388,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            607.5269165039062,
+            318.4436340332031,
+            629.6258544921875,
+            352.17315673828125
+          ],
+          "det_confidence": 0.21975485980510712,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            144.09579467773438,
+            114.08016967773438,
+            160.01394653320312,
+            135.6373291015625
+          ],
+          "det_confidence": 0.21759136021137238,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            66.50320434570312,
+            113.54373931884766,
+            83.40449523925781,
+            134.419189453125
+          ],
+          "det_confidence": 0.20838147401809692,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            276.26251220703125,
+            171.251708984375,
+            309.278564453125,
+            247.21559143066406
+          ],
+          "det_confidence": 0.1811157763004303,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            581.0260620117188,
+            329.1558837890625,
+            611.5890502929688,
+            359.57000732421875
+          ],
+          "det_confidence": 0.17548632621765137,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            269.4411926269531,
+            112.8418197631836,
+            287.22125244140625,
+            140.7544403076172
+          ],
+          "det_confidence": 0.14565669000148773,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            109.67190551757812,
+            112.2781753540039,
+            132.07565307617188,
+            134.92750549316406
+          ],
+          "det_confidence": 0.12835465371608734,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            346.06939697265625,
+            63.01471710205078,
+            362.761962890625,
+            86.02677917480469
+          ],
+          "det_confidence": 0.10631030797958374,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            249.0977783203125,
+            115.67803955078125,
+            266.6448059082031,
+            155.18197631835938
+          ],
+          "det_confidence": 0.1048317700624466,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            98.53170776367188,
+            161.60702514648438,
+            120.51213073730469,
+            214.49835205078125
+          ],
+          "det_confidence": 0.09270935505628586,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            323.6438293457031,
+            109.86476135253906,
+            339.5545959472656,
+            127.23445129394531
+          ],
+          "det_confidence": 0.09099483489990234,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            47.86915969848633,
+            117.57453918457031,
+            60.120635986328125,
+            134.48057556152344
+          ],
+          "det_confidence": 0.09000886976718903,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            130.9525909423828,
+            115.58214569091797,
+            145.0662384033203,
+            135.64080810546875
+          ],
+          "det_confidence": 0.08142194896936417,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            607.260498046875,
+            318.25836181640625,
+            630.0004272460938,
+            359.5801086425781
+          ],
+          "det_confidence": 0.07826554030179977,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            92.72053527832031,
+            114.81912231445312,
+            105.57501220703125,
+            134.3992919921875
+          ],
+          "det_confidence": 0.07480848580598831,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            432.71051025390625,
+            104.1717529296875,
+            453.5978698730469,
+            123.95394897460938
+          ],
+          "det_confidence": 0.06969450414180756,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            285.0661315917969,
+            112.94129180908203,
+            309.32989501953125,
+            155.8272247314453
+          ],
+          "det_confidence": 0.06866210699081421,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            615.8989868164062,
+            177.814697265625,
+            639.8016357421875,
+            219.88890075683594
+          ],
+          "det_confidence": 0.06647541373968124,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            285.03436279296875,
+            113.33389282226562,
+            300.97821044921875,
+            155.67019653320312
+          ],
+          "det_confidence": 0.06298009306192398,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            588.4057006835938,
+            317.86279296875,
+            609.414794921875,
+            346.44085693359375
+          ],
+          "det_confidence": 0.06035012751817703,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            24.864389419555664,
+            112.16358947753906,
+            35.88544464111328,
+            133.56443786621094
+          ],
+          "det_confidence": 0.05482018366456032,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            478.0805358886719,
+            56.905487060546875,
+            496.7753601074219,
+            83.21162414550781
+          ],
+          "det_confidence": 0.05241049826145172,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            181.309814453125,
+            118.22026062011719,
+            196.1636962890625,
+            133.7831573486328
+          ],
+          "det_confidence": 0.05080610513687134,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            249.2154083251953,
+            115.69549560546875,
+            266.0929870605469,
+            145.41281127929688
+          ],
+          "det_confidence": 0.05059894919395447,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            9.221454620361328,
+            47.73579025268555,
+            28.29766845703125,
+            87.41432189941406
+          ],
+          "det_confidence": 0.05039503425359726,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            302.03778076171875,
+            59.05673599243164,
+            318.71160888671875,
+            84.89141845703125
+          ],
+          "det_confidence": 0.04446488991379738,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            600.4718627929688,
+            112.47798156738281,
+            621.933837890625,
+            139.8668212890625
+          ],
+          "det_confidence": 0.04390169307589531,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            329.27471923828125,
+            40.37924575805664,
+            346.8910827636719,
+            75.19258880615234
+          ],
+          "det_confidence": 0.04347490891814232,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            343.9090881347656,
+            328.31732177734375,
+            363.0698547363281,
+            359.39532470703125
+          ],
+          "det_confidence": 0.04018829017877579,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            270.0893249511719,
+            113.13568878173828,
+            286.8088684082031,
+            134.98199462890625
+          ],
+          "det_confidence": 0.03952941671013832,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            233.64234924316406,
+            337.845458984375,
+            261.4393310546875,
+            359.7643127441406
+          ],
+          "det_confidence": 0.039422255009412766,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            177.14324951171875,
+            342.1170654296875,
+            200.13446044921875,
+            359.8743896484375
+          ],
+          "det_confidence": 0.03923632949590683,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            631.7930908203125,
+            315.91558837890625,
+            639.9093627929688,
+            330.49432373046875
+          ],
+          "det_confidence": 0.03870243951678276,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            559.349609375,
+            119.63050079345703,
+            584.254638671875,
+            141.54092407226562
+          ],
+          "det_confidence": 0.03730110824108124,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            143.18629455566406,
+            46.341590881347656,
+            163.7921142578125,
+            75.23857116699219
+          ],
+          "det_confidence": 0.03631974384188652,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            459.8790283203125,
+            105.06818389892578,
+            472.39300537109375,
+            122.40486907958984
+          ],
+          "det_confidence": 0.03626405820250511,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            344.65966796875,
+            39.98529052734375,
+            361.5987548828125,
+            69.14481353759766
+          ],
+          "det_confidence": 0.035737939178943634,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            259.1837463378906,
+            336.0699462890625,
+            289.3052062988281,
+            359.4295349121094
+          ],
+          "det_confidence": 0.03532317653298378,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            268.2292785644531,
+            112.95292663574219,
+            287.34002685546875,
+            155.99598693847656
+          ],
+          "det_confidence": 0.034468844532966614,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            144.16146850585938,
+            114.163818359375,
+            160.16934204101562,
+            135.5769805908203
+          ],
+          "det_confidence": 0.03433850780129433,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            51.941619873046875,
+            74.33374786376953,
+            71.56758117675781,
+            95.46380615234375
+          ],
+          "det_confidence": 0.03275381401181221,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            285.5910339355469,
+            112.96987915039062,
+            309.0841979980469,
+            138.47369384765625
+          ],
+          "det_confidence": 0.03170982375741005,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            248.74244689941406,
+            115.62033081054688,
+            265.9656066894531,
+            154.93775939941406
+          ],
+          "det_confidence": 0.03170306235551834,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            115.32738494873047,
+            30.473888397216797,
+            129.99525451660156,
+            84.83829498291016
+          ],
+          "det_confidence": 0.03077627532184124,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 0,
+          "timestamp_s": 0.0,
+          "bbox_xyxy": [
+            416.1724853515625,
+            343.2614440917969,
+            431.1370544433594,
+            359.9871826171875
+          ],
+          "det_confidence": 0.030318139120936394,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        }
+      ]
+    },
+    {
+      "frame_idx": 55,
+      "timestamp_s": 2.2,
+      "detections": [
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            2.766824722290039,
+            126.688232421875,
+            36.2956657409668,
+            197.79493713378906
+          ],
+          "det_confidence": 0.7756693363189697,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            325.2697448730469,
+            145.28057861328125,
+            362.0376281738281,
+            216.37669372558594
+          ],
+          "det_confidence": 0.7418100833892822,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            383.5284118652344,
+            187.17340087890625,
+            419.8252258300781,
+            300.4278869628906
+          ],
+          "det_confidence": 0.7401877045631409,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            425.39837646484375,
+            147.60043334960938,
+            464.9629821777344,
+            234.20071411132812
+          ],
+          "det_confidence": 0.6879091262817383,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            304.5736999511719,
+            259.8893737792969,
+            338.5034484863281,
+            308.576904296875
+          ],
+          "det_confidence": 0.666357696056366,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            130.53146362304688,
+            159.89535522460938,
+            154.852294921875,
+            249.492919921875
+          ],
+          "det_confidence": 0.6056737899780273,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            527.5784912109375,
+            137.95281982421875,
+            548.63525390625,
+            210.3760986328125
+          ],
+          "det_confidence": 0.5950027108192444,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            99.43673706054688,
+            117.8885726928711,
+            128.81387329101562,
+            178.24417114257812
+          ],
+          "det_confidence": 0.5866174101829529,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            82.20415496826172,
+            165.28890991210938,
+            109.20275115966797,
+            265.9972839355469
+          ],
+          "det_confidence": 0.5490319728851318,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            360.0396728515625,
+            141.99008178710938,
+            383.180908203125,
+            202.83343505859375
+          ],
+          "det_confidence": 0.5426656603813171,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            103.24581909179688,
+            174.07461547851562,
+            132.20887756347656,
+            250.57870483398438
+          ],
+          "det_confidence": 0.5266337394714355,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            235.161865234375,
+            118.69695281982422,
+            262.7131042480469,
+            162.5789337158203
+          ],
+          "det_confidence": 0.4102148711681366,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            363.6889343261719,
+            181.26498413085938,
+            388.8080139160156,
+            268.55859375
+          ],
+          "det_confidence": 0.40607744455337524,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            144.24661254882812,
+            120.35198974609375,
+            163.50938415527344,
+            167.06117248535156
+          ],
+          "det_confidence": 0.3331865966320038,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            425.5485534667969,
+            147.83578491210938,
+            464.8590393066406,
+            234.4031219482422
+          ],
+          "det_confidence": 0.2896822392940521,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            580.9786376953125,
+            320.3602294921875,
+            605.7842407226562,
+            353.4605407714844
+          ],
+          "det_confidence": 0.27886950969696045,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            82.61085510253906,
+            165.85247802734375,
+            107.20018005371094,
+            247.44554138183594
+          ],
+          "det_confidence": 0.24549619853496552,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            304.0582580566406,
+            259.08819580078125,
+            338.5780334472656,
+            352.3104248046875
+          ],
+          "det_confidence": 0.22443047165870667,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            557.37890625,
+            323.0801086425781,
+            583.1156005859375,
+            357.882568359375
+          ],
+          "det_confidence": 0.19397789239883423,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            216.9672088623047,
+            119.43736267089844,
+            237.77700805664062,
+            163.31967163085938
+          ],
+          "det_confidence": 0.14302988350391388,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            82.2702865600586,
+            141.90914916992188,
+            108.81982421875,
+            265.7974853515625
+          ],
+          "det_confidence": 0.11640310287475586,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            55.50787353515625,
+            119.42002868652344,
+            77.26445770263672,
+            143.951416015625
+          ],
+          "det_confidence": 0.10603427141904831,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            90.19200134277344,
+            121.40352630615234,
+            106.4072494506836,
+            158.001708984375
+          ],
+          "det_confidence": 0.10077300667762756,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            295.9890441894531,
+            67.63272094726562,
+            313.763916015625,
+            92.02434539794922
+          ],
+          "det_confidence": 0.09840358793735504,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            360.3492126464844,
+            142.02761840820312,
+            382.9371032714844,
+            182.23138427734375
+          ],
+          "det_confidence": 0.09393876791000366,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            564.6212158203125,
+            176.0001983642578,
+            592.9352416992188,
+            223.019287109375
+          ],
+          "det_confidence": 0.09172793477773666,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            508.5608825683594,
+            124.4896240234375,
+            534.1658325195312,
+            146.0753173828125
+          ],
+          "det_confidence": 0.0891827866435051,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            74.16558074951172,
+            122.61514282226562,
+            89.83489227294922,
+            144.3848419189453
+          ],
+          "det_confidence": 0.08801592886447906,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            532.334228515625,
+            334.8366394042969,
+            561.5399780273438,
+            360.0
+          ],
+          "det_confidence": 0.0734575018286705,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            383.6830139160156,
+            110.27935791015625,
+            402.8550720214844,
+            130.17892456054688
+          ],
+          "det_confidence": 0.05486113950610161,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            256.7256774902344,
+            115.59947204589844,
+            275.31976318359375,
+            162.64129638671875
+          ],
+          "det_confidence": 0.05346473306417465,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            36.491336822509766,
+            121.4254150390625,
+            50.49348831176758,
+            141.78834533691406
+          ],
+          "det_confidence": 0.05146278813481331,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            273.88702392578125,
+            115.80107116699219,
+            291.53570556640625,
+            133.7769317626953
+          ],
+          "det_confidence": 0.05142488330602646,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            222.20237731933594,
+            119.72244262695312,
+            237.62374877929688,
+            146.83290100097656
+          ],
+          "det_confidence": 0.04906204342842102,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            0.023797035217285156,
+            79.19263458251953,
+            13.869155883789062,
+            103.0516128540039
+          ],
+          "det_confidence": 0.04768968001008034,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            443.35662841796875,
+            107.08443450927734,
+            465.40545654296875,
+            128.9438934326172
+          ],
+          "det_confidence": 0.0469459593296051,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            90.27562713623047,
+            121.55370330810547,
+            106.19344329833984,
+            141.87440490722656
+          ],
+          "det_confidence": 0.04617205262184143,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            196.59024047851562,
+            122.28195190429688,
+            215.71224975585938,
+            161.65769958496094
+          ],
+          "det_confidence": 0.04589547961950302,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            290.62353515625,
+            113.58397674560547,
+            306.87890625,
+            133.19174194335938
+          ],
+          "det_confidence": 0.04526570066809654,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            131.7864990234375,
+            352.81707763671875,
+            145.6239013671875,
+            360.0
+          ],
+          "det_confidence": 0.04442450776696205,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            429.0249938964844,
+            61.930641174316406,
+            447.4195556640625,
+            88.72364044189453
+          ],
+          "det_confidence": 0.043001916259527206,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            313.9281005859375,
+            97.50189971923828,
+            334.02349853515625,
+            121.84894561767578
+          ],
+          "det_confidence": 0.04035171493887901,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            256.62109375,
+            115.7294692993164,
+            275.16448974609375,
+            148.4720458984375
+          ],
+          "det_confidence": 0.03966157138347626,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            89.3099136352539,
+            51.613380432128906,
+            110.23575592041016,
+            81.47427368164062
+          ],
+          "det_confidence": 0.03928181156516075,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            620.1533203125,
+            208.31546020507812,
+            639.856201171875,
+            245.6229705810547
+          ],
+          "det_confidence": 0.037693433463573456,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            472.53643798828125,
+            337.1246643066406,
+            504.3612976074219,
+            360.0
+          ],
+          "det_confidence": 0.0360390730202198,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            0.0,
+            80.05198669433594,
+            13.621603012084961,
+            102.87176513671875
+          ],
+          "det_confidence": 0.034695204347372055,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            197.91748046875,
+            122.02075958251953,
+            215.59388732910156,
+            152.32919311523438
+          ],
+          "det_confidence": 0.03441824018955231,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            220.62734985351562,
+            63.31413269042969,
+            238.6355743408203,
+            80.83771514892578
+          ],
+          "det_confidence": 0.03352351859211922,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            616.5108032226562,
+            319.09588623046875,
+            639.806396484375,
+            359.0592041015625
+          ],
+          "det_confidence": 0.03258664533495903,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            274.1629638671875,
+            342.28802490234375,
+            296.6517333984375,
+            360.0
+          ],
+          "det_confidence": 0.03164174035191536,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            297.015625,
+            336.25518798828125,
+            323.9388732910156,
+            359.927001953125
+          ],
+          "det_confidence": 0.03115161322057247,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 55,
+          "timestamp_s": 2.2,
+          "bbox_xyxy": [
+            190.04400634765625,
+            346.0377502441406,
+            202.1396484375,
+            360.0
+          ],
+          "det_confidence": 0.030512234196066856,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        }
+      ]
+    },
+    {
+      "frame_idx": 104,
+      "timestamp_s": 4.16,
+      "detections": [
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            305.8302001953125,
+            264.45050048828125,
+            345.79443359375,
+            359.33233642578125
+          ],
+          "det_confidence": 0.824659526348114,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            117.91729736328125,
+            187.03480529785156,
+            164.90675354003906,
+            275.4518127441406
+          ],
+          "det_confidence": 0.8238608241081238,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            391.476318359375,
+            201.01544189453125,
+            432.1224365234375,
+            297.7249755859375
+          ],
+          "det_confidence": 0.7975497245788574,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            307.6564025878906,
+            125.33154296875,
+            326.253173828125,
+            190.9475555419922
+          ],
+          "det_confidence": 0.7007654309272766,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            444.10546875,
+            199.34249877929688,
+            476.71392822265625,
+            295.714111328125
+          ],
+          "det_confidence": 0.633667528629303,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            325.75732421875,
+            144.05218505859375,
+            345.7332763671875,
+            213.5379638671875
+          ],
+          "det_confidence": 0.6332339644432068,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            40.98652648925781,
+            131.74754333496094,
+            76.40379333496094,
+            198.4383544921875
+          ],
+          "det_confidence": 0.6260690689086914,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            32.15373229980469,
+            193.71139526367188,
+            58.410972595214844,
+            280.146240234375
+          ],
+          "det_confidence": 0.5597225427627563,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            506.07427978515625,
+            142.677490234375,
+            529.8306884765625,
+            216.26211547851562
+          ],
+          "det_confidence": 0.5175068378448486,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            83.33674621582031,
+            125.441162109375,
+            109.81261444091797,
+            197.15040588378906
+          ],
+          "det_confidence": 0.5069186687469482,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            145.891357421875,
+            134.51910400390625,
+            166.97328186035156,
+            212.1332550048828
+          ],
+          "det_confidence": 0.32764244079589844,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            601.4398193359375,
+            203.06846618652344,
+            639.8870849609375,
+            255.30609130859375
+          ],
+          "det_confidence": 0.3207855522632599,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            421.4220275878906,
+            197.16123962402344,
+            442.9619140625,
+            270.3051452636719
+          ],
+          "det_confidence": 0.2565838098526001,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            127.34905242919922,
+            127.9490966796875,
+            145.64527893066406,
+            174.92901611328125
+          ],
+          "det_confidence": 0.2540241479873657,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            537.5480346679688,
+            329.1813049316406,
+            564.6727905273438,
+            360.0
+          ],
+          "det_confidence": 0.18051867187023163,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            162.11668395996094,
+            151.28903198242188,
+            178.89697265625,
+            213.8727264404297
+          ],
+          "det_confidence": 0.17557010054588318,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            453.5191345214844,
+            334.537353515625,
+            482.04925537109375,
+            360.0
+          ],
+          "det_confidence": 0.17231884598731995,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            217.51611328125,
+            125.6689453125,
+            244.92645263671875,
+            169.58436584472656
+          ],
+          "det_confidence": 0.14721131324768066,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            389.09979248046875,
+            192.25259399414062,
+            408.4028015136719,
+            255.60586547851562
+          ],
+          "det_confidence": 0.10985028743743896,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            563.0875244140625,
+            325.8807373046875,
+            587.4796752929688,
+            359.786865234375
+          ],
+          "det_confidence": 0.1085861325263977,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            146.2394561767578,
+            135.98568725585938,
+            174.70008850097656,
+            229.64279174804688
+          ],
+          "det_confidence": 0.10426106303930283,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            594.3008422851562,
+            324.8603210449219,
+            632.4432373046875,
+            360.0
+          ],
+          "det_confidence": 0.09095319360494614,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            515.8087768554688,
+            339.2492370605469,
+            540.93017578125,
+            360.0
+          ],
+          "det_confidence": 0.09047998487949371,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            612.5977172851562,
+            318.8297424316406,
+            638.9571533203125,
+            353.8085632324219
+          ],
+          "det_confidence": 0.08668649196624756,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            201.53353881835938,
+            125.580322265625,
+            219.96145629882812,
+            155.40208435058594
+          ],
+          "det_confidence": 0.08421104401350021,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            279.12188720703125,
+            74.10234069824219,
+            295.83154296875,
+            98.41800689697266
+          ],
+          "det_confidence": 0.08310551941394806,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            625.7333984375,
+            163.6669464111328,
+            639.849365234375,
+            193.53665161132812
+          ],
+          "det_confidence": 0.07778475433588028,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            340.2866516113281,
+            339.1559753417969,
+            365.1959228515625,
+            360.0
+          ],
+          "det_confidence": 0.07296175509691238,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            171.90716552734375,
+            353.6002502441406,
+            183.60169982910156,
+            360.0
+          ],
+          "det_confidence": 0.06713003665208817,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            425.6728515625,
+            332.6141052246094,
+            452.2889404296875,
+            360.0
+          ],
+          "det_confidence": 0.06598315387964249,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            40.686119079589844,
+            42.87144470214844,
+            57.847373962402344,
+            96.65841674804688
+          ],
+          "det_confidence": 0.0659012421965599,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            178.43124389648438,
+            129.4030303955078,
+            198.917724609375,
+            159.90353393554688
+          ],
+          "det_confidence": 0.06516361236572266,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            199.78240966796875,
+            125.28846740722656,
+            220.1105499267578,
+            169.79122924804688
+          ],
+          "det_confidence": 0.06462137401103973,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            434.8968200683594,
+            200.32957458496094,
+            455.6194763183594,
+            284.890869140625
+          ],
+          "det_confidence": 0.060424912720918655,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            256.1752014160156,
+            121.74212646484375,
+            274.6825866699219,
+            141.46437072753906
+          ],
+          "det_confidence": 0.06031831353902817,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            149.20611572265625,
+            143.5067138671875,
+            178.70465087890625,
+            229.69993591308594
+          ],
+          "det_confidence": 0.05988407880067825,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            546.9307250976562,
+            181.15528869628906,
+            574.431396484375,
+            227.23556518554688
+          ],
+          "det_confidence": 0.059852782636880875,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            393.1947326660156,
+            336.6664123535156,
+            418.5393981933594,
+            359.9903564453125
+          ],
+          "det_confidence": 0.05887893959879875,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            612.5950927734375,
+            159.06362915039062,
+            631.69873046875,
+            196.23272705078125
+          ],
+          "det_confidence": 0.05558270588517189,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            360.29669189453125,
+            116.8402099609375,
+            386.82623291015625,
+            136.96322631835938
+          ],
+          "det_confidence": 0.05380544438958168,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            17.54574966430664,
+            128.41912841796875,
+            30.338600158691406,
+            151.39625549316406
+          ],
+          "det_confidence": 0.049164172261953354,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            482.06085205078125,
+            340.75726318359375,
+            498.98858642578125,
+            360.0
+          ],
+          "det_confidence": 0.04895392805337906,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            282.91497802734375,
+            343.13165283203125,
+            304.2626037597656,
+            359.9707336425781
+          ],
+          "det_confidence": 0.04815927892923355,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            531.4359130859375,
+            180.3760528564453,
+            574.3438110351562,
+            227.05105590820312
+          ],
+          "det_confidence": 0.045639269053936005,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            72.14085388183594,
+            128.70448303222656,
+            87.9820785522461,
+            150.6937713623047
+          ],
+          "det_confidence": 0.041155971586704254,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            261.43402099609375,
+            347.781494140625,
+            274.0339660644531,
+            360.0
+          ],
+          "det_confidence": 0.040757909417152405,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            388.63763427734375,
+            191.92852783203125,
+            408.7438049316406,
+            280.35308837890625
+          ],
+          "det_confidence": 0.040407534688711166,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            389.75482177734375,
+            192.23178100585938,
+            407.93927001953125,
+            230.23870849609375
+          ],
+          "det_confidence": 0.038615357130765915,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            388.71954345703125,
+            192.45997619628906,
+            410.0629577636719,
+            281.742431640625
+          ],
+          "det_confidence": 0.03813707455992699,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            410.7391052246094,
+            68.4102554321289,
+            429.1182861328125,
+            104.160400390625
+          ],
+          "det_confidence": 0.03739670291543007,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            498.0555419921875,
+            131.36187744140625,
+            515.409423828125,
+            153.84043884277344
+          ],
+          "det_confidence": 0.03556055203080177,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            69.3588638305664,
+            58.77531814575195,
+            89.50874328613281,
+            88.84610748291016
+          ],
+          "det_confidence": 0.03414510563015938,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            509.6925354003906,
+            327.1078186035156,
+            526.5054931640625,
+            359.52362060546875
+          ],
+          "det_confidence": 0.03407706320285797,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            233.4972686767578,
+            71.86222076416016,
+            250.61228942871094,
+            99.35023498535156
+          ],
+          "det_confidence": 0.03392500430345535,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            160.12628173828125,
+            151.17178344726562,
+            178.74661254882812,
+            229.91073608398438
+          ],
+          "det_confidence": 0.03326026350259781,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 104,
+          "timestamp_s": 4.16,
+          "bbox_xyxy": [
+            283.3985595703125,
+            343.0251770019531,
+            303.45660400390625,
+            359.9482116699219
+          ],
+          "det_confidence": 0.030662275850772858,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        }
+      ]
+    },
+    {
+      "frame_idx": 131,
+      "timestamp_s": 5.24,
+      "detections": [
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            124.28048706054688,
+            200.60311889648438,
+            168.212890625,
+            289.32470703125
+          ],
+          "det_confidence": 0.8759490251541138,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            331.5284423828125,
+            182.70693969726562,
+            365.2414245605469,
+            276.01715087890625
+          ],
+          "det_confidence": 0.8430667519569397,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            398.2642822265625,
+            202.7678680419922,
+            438.91510009765625,
+            293.10137939453125
+          ],
+          "det_confidence": 0.7941529154777527,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            275.5268249511719,
+            132.34503173828125,
+            299.7572326660156,
+            199.9777374267578
+          ],
+          "det_confidence": 0.7902370691299438,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            313.35418701171875,
+            244.9582977294922,
+            349.8172607421875,
+            358.45794677734375
+          ],
+          "det_confidence": 0.753697395324707,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            235.9418182373047,
+            133.9633331298828,
+            265.625,
+            212.08836364746094
+          ],
+          "det_confidence": 0.7324844598770142,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            446.955078125,
+            202.03207397460938,
+            485.8567199707031,
+            287.6218566894531
+          ],
+          "det_confidence": 0.7119458913803101,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            103.61741638183594,
+            160.55950927734375,
+            131.70004272460938,
+            226.8721923828125
+          ],
+          "det_confidence": 0.6684247255325317,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            353.6808776855469,
+            189.4656219482422,
+            397.6017761230469,
+            269.44512939453125
+          ],
+          "det_confidence": 0.6397022008895874,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            335.5263671875,
+            151.82431030273438,
+            366.58135986328125,
+            202.97328186035156
+          ],
+          "det_confidence": 0.574333667755127,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            492.7287292480469,
+            139.7545166015625,
+            515.0204467773438,
+            214.36895751953125
+          ],
+          "det_confidence": 0.5621126294136047,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            61.73203659057617,
+            122.74974060058594,
+            84.59991455078125,
+            199.63912963867188
+          ],
+          "det_confidence": 0.5517079830169678,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            599.00634765625,
+            195.59974670410156,
+            639.86328125,
+            255.39215087890625
+          ],
+          "det_confidence": 0.39964208006858826,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            0.01108551025390625,
+            231.85223388671875,
+            7.746480464935303,
+            274.3363037109375
+          ],
+          "det_confidence": 0.39786577224731445,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            122.27099609375,
+            127.17591857910156,
+            140.9407501220703,
+            175.05963134765625
+          ],
+          "det_confidence": 0.21344633400440216,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            193.74496459960938,
+            123.90742492675781,
+            215.9226531982422,
+            169.5073699951172
+          ],
+          "det_confidence": 0.19562289118766785,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            534.8911743164062,
+            328.7218017578125,
+            561.5811767578125,
+            360.0
+          ],
+          "det_confidence": 0.17558030784130096,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            451.8923034667969,
+            333.98492431640625,
+            479.79736328125,
+            360.0
+          ],
+          "det_confidence": 0.15523980557918549,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            213.47528076171875,
+            124.4349365234375,
+            235.7557830810547,
+            168.65908813476562
+          ],
+          "det_confidence": 0.1375286728143692,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            102.48316192626953,
+            125.43212890625,
+            117.97627258300781,
+            173.9889373779297
+          ],
+          "det_confidence": 0.1359981894493103,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            0.014774322509765625,
+            231.95858764648438,
+            7.766468048095703,
+            274.1389465332031
+          ],
+          "det_confidence": 0.12681791186332703,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            172.5153350830078,
+            124.49624633789062,
+            194.76177978515625,
+            167.4847412109375
+          ],
+          "det_confidence": 0.10813421756029129,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            0.02079486846923828,
+            231.65896606445312,
+            12.177239418029785,
+            284.64404296875
+          ],
+          "det_confidence": 0.10561081767082214,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            611.1648559570312,
+            318.16070556640625,
+            635.1111450195312,
+            355.0868225097656
+          ],
+          "det_confidence": 0.10429205745458603,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            560.59814453125,
+            325.720947265625,
+            585.1688232421875,
+            359.7757873535156
+          ],
+          "det_confidence": 0.09586171060800552,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            513.654052734375,
+            337.7785339355469,
+            538.9281616210938,
+            360.0
+          ],
+          "det_confidence": 0.09100201725959778,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            622.7083129882812,
+            160.45721435546875,
+            639.8571166992188,
+            201.15406799316406
+          ],
+          "det_confidence": 0.08854428678750992,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            593.9971313476562,
+            324.58612060546875,
+            630.60693359375,
+            360.0
+          ],
+          "det_confidence": 0.0874687135219574,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            356.5370788574219,
+            114.76000213623047,
+            384.3919982910156,
+            136.38662719726562
+          ],
+          "det_confidence": 0.08555702120065689,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            337.57403564453125,
+            338.40985107421875,
+            362.5271911621094,
+            360.0
+          ],
+          "det_confidence": 0.08535835146903992,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            232.55850219726562,
+            115.72943878173828,
+            251.33621215820312,
+            144.3402557373047
+          ],
+          "det_confidence": 0.07158108800649643,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            423.8559265136719,
+            333.3220520019531,
+            440.86822509765625,
+            360.0
+          ],
+          "det_confidence": 0.06849631667137146,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            274.9228820800781,
+            72.84913635253906,
+            292.216552734375,
+            97.11903381347656
+          ],
+          "det_confidence": 0.05920552462339401,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            31.372238159179688,
+            125.41587829589844,
+            54.39738464355469,
+            150.7936248779297
+          ],
+          "det_confidence": 0.05802949517965317,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            386.5250549316406,
+            119.23184204101562,
+            403.9823303222656,
+            133.52610778808594
+          ],
+          "det_confidence": 0.053065501153469086,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            85.52641296386719,
+            126.20918273925781,
+            104.30047607421875,
+            149.49090576171875
+          ],
+          "det_confidence": 0.051315996795892715,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            166.91603088378906,
+            354.2032470703125,
+            179.03176879882812,
+            360.0
+          ],
+          "det_confidence": 0.0513051338493824,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            34.740455627441406,
+            40.936607360839844,
+            53.52683639526367,
+            95.23042297363281
+          ],
+          "det_confidence": 0.04919382557272911,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            389.8233642578125,
+            336.29266357421875,
+            415.5211486816406,
+            360.0
+          ],
+          "det_confidence": 0.048836223781108856,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            610.3796997070312,
+            159.74639892578125,
+            630.1090087890625,
+            195.26759338378906
+          ],
+          "det_confidence": 0.04715876281261444,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            279.6462707519531,
+            342.62469482421875,
+            301.7479553222656,
+            360.0
+          ],
+          "det_confidence": 0.04212961718440056,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            257.0927734375,
+            347.744873046875,
+            269.5775146484375,
+            360.0
+          ],
+          "det_confidence": 0.04119128733873367,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            163.37252807617188,
+            116.18643951416016,
+            182.4897918701172,
+            162.99644470214844
+          ],
+          "det_confidence": 0.03968595340847969,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            630.4923706054688,
+            336.60943603515625,
+            639.87060546875,
+            360.0
+          ],
+          "det_confidence": 0.03749086707830429,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            408.0623779296875,
+            66.72012329101562,
+            426.4447021484375,
+            102.49949645996094
+          ],
+          "det_confidence": 0.03721616789698601,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            497.3374328613281,
+            326.7919006347656,
+            520.4266967773438,
+            360.0
+          ],
+          "det_confidence": 0.03701300919055939,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            583.4837036132812,
+            324.7238464355469,
+            630.7064208984375,
+            360.0
+          ],
+          "det_confidence": 0.03429268300533295,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            543.9359741210938,
+            181.16587829589844,
+            572.5304565429688,
+            227.8849334716797
+          ],
+          "det_confidence": 0.030988270416855812,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        },
+        {
+          "frame_idx": 131,
+          "timestamp_s": 5.24,
+          "bbox_xyxy": [
+            629.6829833984375,
+            336.8144226074219,
+            639.9165649414062,
+            359.59161376953125
+          ],
+          "det_confidence": 0.0302558746188879,
+          "class_id": 0,
+          "class_name": "person",
+          "role": "unknown",
+          "track_id": null,
+          "team_id": null,
+          "jersey_number": null,
+          "court_xy_m": null,
+          "position_source": "image_detection",
+          "court_projection_quality": null
+        }
+      ]
+    }
+  ],
+  "seconds": 2.4968881999998302
+}

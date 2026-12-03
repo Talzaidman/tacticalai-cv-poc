@@ -1,0 +1,286 @@
+[
+  {
+    "track_id": 226,
+    "last_old_frame": 106,
+    "first_new_frame": 116,
+    "local_gain": 0.009965166449546814,
+    "global_gain": 0.011435776948928833,
+    "sample_labels": [
+      {
+        "frame": 46,
+        "phase": 0,
+        "old_similarity": 0.9767686128616333,
+        "new_similarity": 0.9681705236434937
+      },
+      {
+        "frame": 51,
+        "phase": 0,
+        "old_similarity": 0.9739515781402588,
+        "new_similarity": 0.9659439325332642
+      },
+      {
+        "frame": 54,
+        "phase": 0,
+        "old_similarity": 0.97578364610672,
+        "new_similarity": 0.9653834104537964
+      },
+      {
+        "frame": 56,
+        "phase": 0,
+        "old_similarity": 0.9810819029808044,
+        "new_similarity": 0.9753139615058899
+      },
+      {
+        "frame": 60,
+        "phase": 0,
+        "old_similarity": 0.981108546257019,
+        "new_similarity": 0.9741541743278503
+      },
+      {
+        "frame": 61,
+        "phase": 0,
+        "old_similarity": 0.9812641143798828,
+        "new_similarity": 0.9733912944793701
+      },
+      {
+        "frame": 62,
+        "phase": 0,
+        "old_similarity": 0.9821254014968872,
+        "new_similarity": 0.9757331013679504
+      },
+      {
+        "frame": 63,
+        "phase": 0,
+        "old_similarity": 0.9825189113616943,
+        "new_similarity": 0.9777671098709106
+      },
+      {
+        "frame": 66,
+        "phase": 0,
+        "old_similarity": 0.9805651307106018,
+        "new_similarity": 0.9747374057769775
+      },
+      {
+        "frame": 68,
+        "phase": 0,
+        "old_similarity": 0.9822320342063904,
+        "new_similarity": 0.9736683368682861
+      },
+      {
+        "frame": 70,
+        "phase": 0,
+        "old_similarity": 0.983278751373291,
+        "new_similarity": 0.9715036153793335
+      },
+      {
+        "frame": 71,
+        "phase": 0,
+        "old_similarity": 0.9823218584060669,
+        "new_similarity": 0.9734702706336975
+      },
+      {
+        "frame": 73,
+        "phase": 0,
+        "old_similarity": 0.9797781705856323,
+        "new_similarity": 0.9735428094863892
+      },
+      {
+        "frame": 76,
+        "phase": 0,
+        "old_similarity": 0.9824550151824951,
+        "new_similarity": 0.9745875000953674
+      },
+      {
+        "frame": 77,
+        "phase": 0,
+        "old_similarity": 0.9819196462631226,
+        "new_similarity": 0.9732025861740112
+      },
+      {
+        "frame": 81,
+        "phase": 0,
+        "old_similarity": 0.9839078783988953,
+        "new_similarity": 0.9779817461967468
+      },
+      {
+        "frame": 85,
+        "phase": 0,
+        "old_similarity": 0.982666015625,
+        "new_similarity": 0.9760020971298218
+      },
+      {
+        "frame": 86,
+        "phase": 0,
+        "old_similarity": 0.9838536977767944,
+        "new_similarity": 0.9768078327178955
+      },
+      {
+        "frame": 91,
+        "phase": 0,
+        "old_similarity": 0.9830684065818787,
+        "new_similarity": 0.9742581844329834
+      },
+      {
+        "frame": 96,
+        "phase": 0,
+        "old_similarity": 0.9840210676193237,
+        "new_similarity": 0.9775418639183044
+      },
+      {
+        "frame": 101,
+        "phase": 0,
+        "old_similarity": 0.9838865995407104,
+        "new_similarity": 0.9772219657897949
+      },
+      {
+        "frame": 106,
+        "phase": 0,
+        "old_similarity": 0.9801424741744995,
+        "new_similarity": 0.9759921431541443
+      },
+      {
+        "frame": 111,
+        "phase": null,
+        "old_similarity": 0.9808821678161621,
+        "new_similarity": 0.9810408353805542
+      },
+      {
+        "frame": 116,
+        "phase": 1,
+        "old_similarity": 0.9808319807052612,
+        "new_similarity": 0.9866435527801514
+      },
+      {
+        "frame": 121,
+        "phase": 1,
+        "old_similarity": 0.9770898222923279,
+        "new_similarity": 0.9892573952674866
+      },
+      {
+        "frame": 123,
+        "phase": 1,
+        "old_similarity": 0.9776385426521301,
+        "new_similarity": 0.9914020895957947
+      },
+      {
+        "frame": 126,
+        "phase": 1,
+        "old_similarity": 0.9785025715827942,
+        "new_similarity": 0.9913270473480225
+      },
+      {
+        "frame": 131,
+        "phase": 1,
+        "old_similarity": 0.9767045974731445,
+        "new_similarity": 0.9917476773262024
+      },
+      {
+        "frame": 136,
+        "phase": 1,
+        "old_similarity": 0.9746659398078918,
+        "new_similarity": 0.9927690625190735
+      },
+      {
+        "frame": 141,
+        "phase": 1,
+        "old_similarity": 0.9767048358917236,
+        "new_similarity": 0.9922821521759033
+      },
+      {
+        "frame": 144,
+        "phase": 1,
+        "old_similarity": 0.977211594581604,
+        "new_similarity": 0.9939963817596436
+      },
+      {
+        "frame": 146,
+        "phase": 1,
+        "old_similarity": 0.976040244102478,
+        "new_similarity": 0.9947437644004822
+      },
+      {
+        "frame": 151,
+        "phase": 1,
+        "old_similarity": 0.9756002426147461,
+        "new_similarity": 0.9945798516273499
+      },
+      {
+        "frame": 156,
+        "phase": 1,
+        "old_similarity": 0.9745315909385681,
+        "new_similarity": 0.9944292306900024
+      },
+      {
+        "frame": 158,
+        "phase": 1,
+        "old_similarity": 0.9738982915878296,
+        "new_similarity": 0.9942532777786255
+      },
+      {
+        "frame": 161,
+        "phase": 1,
+        "old_similarity": 0.9729230999946594,
+        "new_similarity": 0.9952167868614197
+      },
+      {
+        "frame": 166,
+        "phase": 1,
+        "old_similarity": 0.9719017744064331,
+        "new_similarity": 0.9948160648345947
+      },
+      {
+        "frame": 169,
+        "phase": 1,
+        "old_similarity": 0.9737050533294678,
+        "new_similarity": 0.9949647188186646
+      },
+      {
+        "frame": 171,
+        "phase": 1,
+        "old_similarity": 0.9727439880371094,
+        "new_similarity": 0.9940303564071655
+      },
+      {
+        "frame": 174,
+        "phase": 1,
+        "old_similarity": 0.972740888595581,
+        "new_similarity": 0.9932543039321899
+      }
+    ],
+    "old_reference_frames": [
+      46,
+      51,
+      54,
+      60,
+      63,
+      66,
+      70,
+      73,
+      76,
+      81,
+      85,
+      91,
+      96,
+      101,
+      106,
+      111,
+      116
+    ],
+    "new_reference_frames": [
+      121,
+      126,
+      131,
+      136,
+      141,
+      144,
+      151,
+      156,
+      161,
+      166,
+      169,
+      174
+    ],
+    "shared_color_veto": {},
+    "status": "automatic_hypothesis"
+  }
+]

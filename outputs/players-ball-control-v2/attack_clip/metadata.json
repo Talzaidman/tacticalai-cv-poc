@@ -1,0 +1,136 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 640,
+    "height": 360,
+    "fps": 25.0,
+    "frames": 150,
+    "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "source": {
+    "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\team-colors-floor-v1\\attack_clip\\frames.jsonl",
+    "sha256": "67a3d1292699ebecb1615db8a9b59eafd7287390cfced1462759811bb05d02a3",
+    "metadata_sha256": "69059bb4fe63058bfa130eb22412db6a190a4ad37fd4fd42478492890dd25781",
+    "experiment_sha256": "7c2aa04900ad9317638e702fd813f53d8ac785916c9dd4d58944c1b1a0cca18d"
+  },
+  "ball_source": {
+    "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\colab-ball-20261026-212056\\RF-DETR-tiles-Kalman_attack_clip.json",
+    "sha256": "e066232b6ca39804b9e093eec9cf4f6399b9b49dbdbc74e30567c0c76bbff13a",
+    "video_hash_verified": false,
+    "config": {
+      "model_id": "basketball-player-detection-3-ycjdo/13",
+      "architecture_handler": "InferenceModelsObjectDetectionAdapter",
+      "backend_class": "RFDetrForObjectDetectionONNX",
+      "backend_module": "inference_models.models.rfdetr.rfdetr_object_detection_onnx",
+      "execution_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "device": "cuda",
+      "cuda": "12.4",
+      "gpu": "Tesla T4",
+      "smoke_frames": 3,
+      "packages": {
+        "inference-gpu": "1.8.3",
+        "inference-models": "0.39.5",
+        "torch": "2.6.0+cu124",
+        "torchvision": "0.21.0+cu124",
+        "numpy": "2.3.5",
+        "opencv-python": "4.11.0.86",
+        "onnxruntime-gpu": "1.21.1",
+        "onnxruntime": null,
+        "nvidia-cublas-cu12": "12.4.5.8",
+        "nvidia-cudnn-cu12": "9.1.0.70",
+        "nvidia-cuda-runtime-cu12": "12.4.127"
+      },
+      "sweep": true,
+      "full_frame": true,
+      "local_inference": true,
+      "timing_shared_views": true,
+      "timing": "preprocessing/inference/extraction; excludes decode/model load/tracking/export",
+      "mode": "tiles",
+      "candidate_confidence": 0.1,
+      "tracker_min_conf": 0.25,
+      "inference_confidence": 0.1,
+      "crop_fraction": 0.6,
+      "tile_grid": [
+        2,
+        2
+      ],
+      "tracker": "kalman_cv_gated_interpolation",
+      "reid": false,
+      "gmc": false,
+      "offline": true,
+      "temporal_config": {
+        "min_confidence": 0.25,
+        "confirmation_frames": 3,
+        "max_gap_s": 0.2,
+        "interpolation_gap_s": 0.16,
+        "max_speed_diagonal_s": 1.0,
+        "max_innovation_diagonal": 0.04,
+        "measurement_std_diagonal": 0.005,
+        "acceleration_std_diagonal_s2": 2.0,
+        "mahalanobis_squared_gate": 9.21
+      },
+      "source_detection_file": "/content/drive/MyDrive/TacticalAI/outputs/ball-notebook-20261026-205848/rf_raw_attack_clip.json",
+      "source_hash_verified": false,
+      "reused_detections": true,
+      "raw_candidates_visible": false
+    },
+    "historical_stats": {
+      "frames": 150,
+      "detector_seconds": 37.781,
+      "fps_model": 4.0,
+      "detector_time_origin": "cached_original_run",
+      "frames_with_any_detection": 144,
+      "frames_ball_tracked": 21,
+      "frames_predicted": 15,
+      "frames_interpolated": 2,
+      "tracker_seconds": 0.0045,
+      "motion_rejections": 8,
+      "check_frames": 8,
+      "raw_found": 3,
+      "tracked_correct": 3,
+      "tracked_wrong_place": 0,
+      "check_candidates": 27,
+      "check_off_target_candidates": 24
+    }
+  },
+  "original_player_observations_preserved": true,
+  "annotated_frames_decoded": 150,
+  "counts": {
+    "ball_states": {
+      "none": 112,
+      "detected": 21,
+      "interpolated": 2,
+      "predicted": 15
+    },
+    "control_states": {
+      "unknown": 131,
+      "estimated_control": 15,
+      "estimated_control_continuity": 4
+    },
+    "unknown_reasons": {
+      "ball_unavailable": 112,
+      "pending_temporal_support": 4,
+      "no_supported_controller": 12,
+      "continuity_expired": 1,
+      "no_contact_or_relative_motion": 2
+    },
+    "controller_frames": {
+      "95.0": 19
+    }
+  },
+  "processing_s": 15.769507999999405,
+  "accuracy_metrics": null,
+  "artifacts_sha256": {
+    "annotated.mp4": "dd78e6a8fb0456f1fea9d2908a3a2f13323ba13af7a951d480066cfed07b1a87",
+    "ball_possession.csv": "61e1d38332d948adca567705328aa236bd952a9905630833ffaa90418a577a9e",
+    "frame-0000.jpg": "297df82ea864c0f941473cddded787c8e1752b0a300a58d914e46f989b60e3f3",
+    "frame-0029.jpg": "9021e32807fcee08091334776b6ed69e323a663ed2287ab062a366d7cb77d096",
+    "frame-0050.jpg": "4014988c3051c791be93be2b845e8e22b3a9bbd21850cbb62db2b096065d4efb",
+    "frame-0100.jpg": "750f69c1da25c30e224840d308bff9985de863a2f232d848da57434025da19f4",
+    "frame-0149.jpg": "2ecec902e7e14af4a04037635f33ce3e78714f779937c76f67900d05ead2941d",
+    "frames.jsonl": "18afac211798335126dd7627e1530cd326f3f85165fb3052cd6a138353f5111d"
+  }
+}

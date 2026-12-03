@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 50.0,
+    "frames": 229,
+    "sha256": "bd48f9a0e490b203d270b012fdfd00adb9c45e04114f66a46162ae412107bc6b"
+  },
+  "source": {
+    "path": "/content/drive/MyDrive/TacticalAI/outputs/full-80-20261124-121207/03-roles-teams/80/frames.jsonl",
+    "sha256": "d52f9862cbad96133fef7ae06b0180b182f03f58ce9e08148d9e39b88d5af239",
+    "metadata_sha256": "6abf6653b79ac7a848fb974ff6eb8bf4f345ba9cf35eb69deea6112f322309bb",
+    "experiment_sha256": "50092dac42eac75dd48455591225c826171a2375526981a8407063a185cbd14a"
+  },
+  "person_source": "existing_automatic_cache",
+  "person_tracker": null,
+  "person_reid": "inherited_from_source",
+  "person_gmc": "inherited_from_source",
+  "counts": {
+    "ball_status": {
+      "unknown": 19,
+      "tentative": 34,
+      "predicted": 105,
+      "observed": 71
+    },
+    "possession_status": {
+      "unknown": 226,
+      "estimated_control": 3
+    },
+    "minimap_marker_frames": 3,
+    "calibrated_frames": 229
+  },
+  "timings_s": {
+    "ball_detection_s": 106.45142073899706,
+    "ball_association_s": 0.05606654300163427,
+    "render_encode_s": 11.614240109000093
+  },
+  "total_processing_s": 122.3455252220001,
+  "annotated_frames_decoded": 229,
+  "accuracy_metrics": null,
+  "artifacts_sha256": {
+    "frames.jsonl": "3f906b0490ccadc55009cf812739afad72ae146c2735b1a2df71e4a056f33bbd",
+    "review-data.json": "d058fe38365c32e0042593743bd23bc0bb826db63a09163e763beb29da91a92c",
+    "positions.csv": "9587fb4b9d2f70da72f6d633336adf77c3d9043025329ad38e04c645f370fafa",
+    "ball.csv": "ff855fe15d4443627ab240de28075802fe79eaa52c2b1591eafe01ccea34187a",
+    "frame-0000.jpg": "48d9af58939d96fcd6009c1a55dd804b49685d0bab98a112ff9b0a1f440559da",
+    "annotated.mp4": "7b0ec507f9c885f66b4ec0b232b4f91b61f109169e36f1db3a6f9153d072c417",
+    "frame-0045.jpg": "119373130a1f4442bdcbacf73d838093d2e5ebcfc56fb25a2d033d41ed9e5d8a",
+    "frame-0091.jpg": "27512c719ea835defab99a8d67ddaf4ab41f4ce4ab72f170ff9dc3afef8496a1",
+    "frame-0136.jpg": "4fab0c0643c004f8af265e36cb5eac466fdf7fcb0864ebfd3db73aca744235aa",
+    "frame-0182.jpg": "1e0fe5c83d45d4e031785b32ebe76043c1751be9b12cebbf8123f289481dd9e1",
+    "frame-0228.jpg": "de55c993e94d370dda97bcce67974b8d3692d742c1d79bfa56a58c771f16cfbd",
+    "clean.mp4": "7b0ec507f9c885f66b4ec0b232b4f91b61f109169e36f1db3a6f9153d072c417"
+  }
+}

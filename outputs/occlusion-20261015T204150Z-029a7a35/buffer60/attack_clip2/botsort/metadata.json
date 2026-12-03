@@ -1,0 +1,103 @@
+{
+  "status": "complete",
+  "started_utc": "2026-10-15T20:44:36.107408+00:00",
+  "config": {
+    "model": "yolo26s.pt",
+    "conf": 0.1,
+    "iou": 0.7,
+    "imgsz": 1280,
+    "max_det": 100,
+    "device": "0",
+    "half": false,
+    "seed": 0,
+    "trackers": [
+      "botsort",
+      "tracktrack"
+    ],
+    "with_reid": false,
+    "gmc_method": "sparseOptFlow",
+    "track_buffer": 60,
+    "reid_model": "yolo26n-cls.pt"
+  },
+  "tracker": "botsort",
+  "video": "/content/drive/MyDrive/TacticalAI/data/raw/attack_clip2.mp4",
+  "video_sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96",
+  "python": "3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "versions": {
+    "ultralytics": "8.4.158",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "lap": "0.5.12",
+    "PyYAML": "6.0.2"
+  },
+  "gpu": "Tesla T4",
+  "torch_cuda_build": "13.0",
+  "source_sha256": {
+    "cli.py": "ec30b62810b786b7a9e4c624b4e83361fd72e89abb3043632e1700e1832bcdf4",
+    "__init__.py": "165af881f5ef30c6e85e48866ddda50899a24f8eeeb3d88f4c8f70374e6c971b",
+    "preview.py": "ecb2d72cc14410da073e4b8ac4931a6bc9c962901d759104608c2c345b5a387c",
+    "export.py": "126e8d0ae16d6f244fc29073e0df00f384936942ca689e8e91b53fceb15845ab",
+    "runner.py": "98b5b8a4841dc0d85cacc86ddd56bbc1e67eacf6396d17a035b724476787a5c3"
+  },
+  "accuracy_metrics": null,
+  "timestamp_policy": "zero-based frame_idx / source FPS; CFR input",
+  "model_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "model_path": "/content/tacticalai-occlusion-20261015T204150Z-029a7a35/yolo26s.pt",
+  "tracker_config": {
+    "tracker_type": "botsort",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 60,
+    "match_thresh": 0.8,
+    "fuse_score": true,
+    "gmc_method": "sparseOptFlow",
+    "proximity_thresh": 0.5,
+    "appearance_thresh": 0.8,
+    "with_reid": false,
+    "model": "auto"
+  },
+  "source": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "declared_frames": 175,
+    "duration_s": 7.0
+  },
+  "effective_track_buffer_frames": 60,
+  "effective_tracker_config": {
+    "appearance_thresh": 0.8,
+    "fuse_score": true,
+    "gmc_method": "sparseOptFlow",
+    "match_thresh": 0.8,
+    "model": "auto",
+    "new_track_thresh": 0.25,
+    "proximity_thresh": 0.5,
+    "track_buffer": 60,
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "tracker_type": "botsort",
+    "with_reid": false,
+    "device": "cuda:0"
+  },
+  "reid_encoder_type": null,
+  "frames_processed": 175,
+  "processed_duration_s": 7.0,
+  "truncated": false,
+  "detection_rows": 6187,
+  "track_rows": 2751,
+  "unique_track_ids": 64,
+  "detections_sha256": "6527c7909eb9853ca03f006562e4d80c8ffd938f31fd99ae4943ff9dd0ce9c5e",
+  "timing": {
+    "setup_and_processing_s": 24.07396208099999,
+    "frame_loop_s": 22.656927704999987,
+    "model_calls_including_warmup_s": 15.992378064000206,
+    "export_and_overlay_s": 5.8680283349996785,
+    "pipeline_fps": 7.723906889696283,
+    "model_call_fps": 10.942712791034836
+  },
+  "timing_notes": "Model calls include preprocessing, association and first-call warmup. Loop includes decode, export and encoding; excludes setup and final video verification. Unique IDs are diagnostics, not identity accuracy."
+}

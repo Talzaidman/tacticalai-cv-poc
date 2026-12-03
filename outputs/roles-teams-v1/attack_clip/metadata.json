@@ -1,0 +1,118 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 640,
+    "height": 360,
+    "fps": 25.0,
+    "frames": 150,
+    "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+  },
+  "source_frames_sha256": "9fbcf5fc6f4e48806e1f1af0f32fbebf35d298d5c7dd9ae2042ce52b7e40f7e2",
+  "source_metadata_sha256": "4fbec93671e63fe1329f5b6428828b8c82b9d10effb0e7e90350a426c558976f",
+  "timings": {
+    "decoded_frames": 150,
+    "sampled_crops": 117,
+    "role_encoding_s": 9.042170099997747,
+    "new_clip_processing_s": 27.309590700000626,
+    "annotated_frames_decoded": 150
+  },
+  "historical_stages": {
+    "tracking": {
+      "hardware": "Tesla T4",
+      "timing": {
+        "setup_and_processing_s": 11.58274551400001,
+        "frame_loop_s": 11.238580125999931,
+        "model_calls_including_warmup_s": 10.300591791000386,
+        "export_and_overlay_s": 0.8297095169997419,
+        "pipeline_fps": 13.34688175181329,
+        "model_call_fps": 14.562270114524372
+      },
+      "scope": "Model calls include preprocessing, association and first-call warmup. Loop includes decode, export and encoding; excludes setup and final video verification. Unique IDs are diagnostics, not identity accuracy.",
+      "tracker_config": {
+        "tracker_type": "tracktrack",
+        "track_high_thresh": 0.6,
+        "track_low_thresh": 0.25,
+        "new_track_thresh": 0.7,
+        "track_buffer": 30,
+        "match_thresh": 0.7,
+        "lost_match_thr": 0.0,
+        "iou_weight": 0.5,
+        "reid_weight": 0.5,
+        "conf_weight": 0.1,
+        "angle_weight": 0.05,
+        "penalty_p": 0.2,
+        "penalty_q": 0.4,
+        "reduce_step": 0.05,
+        "tai_thr": 0.55,
+        "min_track_len": 3,
+        "gmc_method": "sparseOptFlow",
+        "with_reid": true,
+        "model": "yolo26n-cls.pt"
+      },
+      "detector_config": {
+        "model": "yolo26s.pt",
+        "conf": 0.1,
+        "iou": 0.7,
+        "imgsz": 1280,
+        "max_det": 100,
+        "device": "0",
+        "half": false,
+        "seed": 0,
+        "trackers": [
+          "botsort",
+          "tracktrack"
+        ],
+        "with_reid": true,
+        "gmc_method": "sparseOptFlow",
+        "track_buffer": 30,
+        "reid_model": "yolo26n-cls.pt"
+      },
+      "versions": {
+        "ultralytics": "8.4.158",
+        "torch": "2.11.0+cu130",
+        "torchvision": "0.26.0+cu130",
+        "opencv-python": "4.12.0.88",
+        "numpy": "2.2.6",
+        "lap": "0.5.12",
+        "PyYAML": "6.0.2"
+      }
+    },
+    "segmentation": {
+      "inference_s": 43.70710450000047,
+      "hardware": "CPU",
+      "scope": "historical segmentation inference only; reused in this run"
+    },
+    "other_stages": {
+      "benchmark_s": null,
+      "reason": "No unified end-to-end execution in this run"
+    }
+  },
+  "counts": {
+    "observations": 1358,
+    "person_hypotheses": 16,
+    "unknown_identity_observations": 30,
+    "role_observations": {
+      "unknown": 1256,
+      "player": 102
+    },
+    "team_observations": {
+      "unknown": 1358
+    },
+    "projected_observations": 1287,
+    "counts_are_predictions_not_ground_truth": true
+  },
+  "source_measurements_preserved": true,
+  "artifacts_sha256": {
+    "annotated.mp4": "cc4b12b4bd9f3d61b62958e76703f3a0a0a861d883b305642ccbb1fce25fe904",
+    "baseline-provenance.json": "4fbec93671e63fe1329f5b6428828b8c82b9d10effb0e7e90350a426c558976f",
+    "classification-evidence.json": "cf464d1cebcb2e11650a58618199002465e54deb4992a003ac339ccf6eea5e8a",
+    "clean.mp4": "e794d716a273971af660a6c8041691cbcf4af1c93e61e0140610d2d5015f7b56",
+    "frame-0000.jpg": "2caa601737d6770a53dca30d6760558c696cfcddb6d8c4ec5307ed04eef214dc",
+    "frame-0055.jpg": "1722d35fba394289b64d5737f35c2d24d3419e16dbf7977b223a1fc258a9db09",
+    "frame-0112.jpg": "ed1da1dc53a8a0196e2cabe3ef36d02b8bc76a3b15f607aa46ecc2f17501f78e",
+    "frames.jsonl": "1f81943aa5025cbf23959950819b9ef15ee4b63c6c405b255fd86f864c49c3bf",
+    "observations.csv": "019037a0db7013c6d9071e6aa8e2e549291ebb2241c5e4d787457f0133ec482a",
+    "persons.json": "dc5bb44042aa45203bb22a385d83f659a04c7b5cff644ee77ac414debab5f7a2",
+    "review-data.json": "809180ca3b656dc59ee4f03792e44bd1c82c3a2aea55b923eb4fd241e9a13e3a"
+  }
+}

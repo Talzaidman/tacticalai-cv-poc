@@ -1,0 +1,70 @@
+{
+  "status": "complete",
+  "device": "cpu",
+  "model": {
+    "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\models\\yolo26n-pose.pt",
+    "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9"
+  },
+  "imgsz": 640,
+  "threads": 4,
+  "minimum_pose_box_iou": 0.35,
+  "roi_policy": "union of automatically classified players within .65 body heights of the ball silhouette distance",
+  "keypoint_order": "COCO 17: left/right wrist indices 9/10; confidence is model visibility score",
+  "versions": {
+    "torch": "2.12.1",
+    "ultralytics": "8.4.158",
+    "numpy": "2.2.6",
+    "opencv-python": "4.12.0.88",
+    "scipy": "1.18.1"
+  },
+  "clips": {
+    "attack_clip": {
+      "status": "complete",
+      "video": {
+        "width": 640,
+        "height": 360,
+        "fps": 25.0,
+        "frames": 150,
+        "sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11"
+      },
+      "source_people": {
+        "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\team-colors-floor-v1\\attack_clip\\frames.jsonl",
+        "sha256": "67a3d1292699ebecb1615db8a9b59eafd7287390cfced1462759811bb05d02a3",
+        "metadata_sha256": "69059bb4fe63058bfa130eb22412db6a190a4ad37fd4fd42478492890dd25781",
+        "experiment_sha256": "7c2aa04900ad9317638e702fd813f53d8ac785916c9dd4d58944c1b1a0cca18d"
+      },
+      "ball_json_sha256": "e066232b6ca39804b9e093eec9cf4f6399b9b49dbdbc74e30567c0c76bbff13a",
+      "frames": 150,
+      "roi_frames": 31,
+      "matched_people": 35,
+      "inference_s": 7.517283600000155,
+      "processing_s": 8.175330400000348,
+      "poses_sha256": "fd9daab4b5a6880df933ffa17e8e4486603db142df147cff47f1ebd7a286ba39"
+    },
+    "attack_clip2": {
+      "status": "complete",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 25.0,
+        "frames": 175,
+        "sha256": "a23b63a847634602f2507e1a0300d045e2db9f4f16373de6e3f34524429d7e96"
+      },
+      "source_people": {
+        "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\team-colors-floor-v1\\attack_clip2\\frames.jsonl",
+        "sha256": "5155e99a17fc807e41807ce114f616ccd48a5075d49c8b6abcb327b943f98f9b",
+        "metadata_sha256": "25ea093a337ca644e98370ff2963723e693943749c088f4e9e09e24f02753b00",
+        "experiment_sha256": "7c2aa04900ad9317638e702fd813f53d8ac785916c9dd4d58944c1b1a0cca18d"
+      },
+      "ball_json_sha256": "fe8bfb5afd5c18bdeae6eed9c8f9ad6b69723d5effbd3bd4ebeb74689f576475",
+      "frames": 175,
+      "roi_frames": 133,
+      "matched_people": 349,
+      "inference_s": 10.603301699994518,
+      "processing_s": 13.49000199999955,
+      "poses_sha256": "df89b418c325c7e4b28523bbdaf77b4df855a38551866eac51d65ab386f2949a"
+    }
+  },
+  "processing_s": 21.700819799999408,
+  "source_sha256": "55f55a0395fe67c8c859be83ebbdec035ec4f5597928465af2d9027774f4814f"
+}

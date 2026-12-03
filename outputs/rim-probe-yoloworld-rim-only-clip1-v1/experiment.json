@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "scope": "sampled open-vocabulary detector probe; not validated rim tracking",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "source": "data\\raw\\attack_clip.mp4",
+  "source_sha256": "57948c01993d0593c872acbf4767cea0ee530144e3ca25a17437c22ed1559f11",
+  "video": {
+    "fps": 25.0,
+    "width": 640,
+    "height": 360,
+    "frames": 150
+  },
+  "configuration": {
+    "model": "yolov8s-worldv2.pt",
+    "prompts": [
+      "basketball rim"
+    ],
+    "sample_stride": 10,
+    "imgsz": 960,
+    "conf": 0.01,
+    "device": "cpu"
+  },
+  "packages": {
+    "ultralytics": "8.4.158",
+    "clip": "1.0",
+    "torch": "2.12.1",
+    "torchvision": "0.27.1",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6"
+  },
+  "python": "3.12.10",
+  "model_checkpoint": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\yolov8s-worldv2.pt",
+  "model_sha256": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+  "elapsed_s": 11.482340000002296,
+  "summary": {
+    "sampled_frames": 15,
+    "frames_with_any_detection": 0,
+    "detection_counts_by_prompt": {},
+    "note": "Detection frequency is not precision, recall, or verified rim accuracy."
+  },
+  "artifacts_sha256": {
+    "annotated_samples.mp4": "cdd76576f6a96100a7f7ad93514cc8d33f768746fd64f5d614bc63d00de7ef6c",
+    "detections.jsonl": "12eeabbeefa07aa777d651374e1606f28a43c52bbd829a040573875fb1d52d72",
+    "summary.json": "a9aac3585b116ea2a5491b9eb6363095cb7a654cb8aecc14854b50ec19c8b265"
+  }
+}

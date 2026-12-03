@@ -1,0 +1,48 @@
+{
+  "status": "complete",
+  "title": "Galil Elyon",
+  "source": {
+    "frames": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\galil-30s-minimap-passes-v3\\galil_elion_offense_30s\\frames.jsonl",
+    "frames_sha256": "29f64e8712335ca178699f9079b8aa2d586377746c204c0dd2f6c80cf2794231",
+    "video": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\data\\raw\\galil_elion_offense_30s.mp4",
+    "video_info": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 50.0,
+      "frames": 1500,
+      "sha256": "914eb7fd601d1124bd673567440c135bd3b7859ed4a9376262f01b78d611f6d3"
+    },
+    "experiment_sha256": "cb9080aaeeacfcb5f0f5150dd5c6898992b05043c1bfa46d22d1525109c2504d",
+    "metadata_sha256": "393f6434fcb3788810b7e9feaa158ff2ab81d7db2378797860a7c1e498667613"
+  },
+  "first_source_frame": 100,
+  "last_source_frame": 499,
+  "poster_source_frame": 177,
+  "fps": 50.0,
+  "width": 1600,
+  "height": 900,
+  "decoded_frames": 400,
+  "frames_with_projected_tracks": 400,
+  "frames_with_handler_hint": 139,
+  "render_seconds": 23.18809610000062,
+  "neural_inference_rerun": false,
+  "automatic_only": true,
+  "court_m": {
+    "length_m": 28.0,
+    "width_m": 15.0,
+    "key_depth_m": 5.8,
+    "key_width_m": 4.9
+  },
+  "trail_seconds": 0.72,
+  "camera": "Illustrative perspective camera with a top-down hold",
+  "orientation": "Matches the 2D minimap: court +X right and +Y down in overhead view",
+  "coordinates": "Cached minimap floor projections, or cached court XY when absent from schema",
+  "marker_height": "Illustrative",
+  "handler_hint": "Cached estimated control when its controller has a visible map track",
+  "ball_3d": null,
+  "accuracy_metrics": null,
+  "artifacts_sha256": {
+    "replay.mp4": "b809c924ca458cbcafb3d705ab63158d0c1eb5a55d3cd938d142aab594252e41",
+    "poster.jpg": "cca391a62f90e127363e523a4e81ba176846e3c6c519d1a847c227be39d22c5a"
+  }
+}

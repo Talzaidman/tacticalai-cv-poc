@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "tracker_config": {
+    "tracker_type": "tracktrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.7,
+    "lost_match_thr": 0.0,
+    "iou_weight": 0.5,
+    "reid_weight": 0.5,
+    "conf_weight": 0.1,
+    "angle_weight": 0.05,
+    "penalty_p": 0.2,
+    "penalty_q": 0.4,
+    "reduce_step": 0.05,
+    "tai_thr": 0.55,
+    "min_track_len": 3,
+    "gmc_method": "sparseOptFlow",
+    "with_reid": true,
+    "model": "yolo26n-cls.pt",
+    "device": "cpu"
+  },
+  "detector_config": {
+    "model": "yolo26s.pt",
+    "conf": 0.1,
+    "iou": 0.7,
+    "imgsz": 1280,
+    "max_det": 100,
+    "device": "0",
+    "half": false,
+    "seed": 0,
+    "trackers": [
+      "botsort",
+      "tracktrack"
+    ],
+    "with_reid": true,
+    "gmc_method": "sparseOptFlow",
+    "track_buffer": 30,
+    "reid_model": "yolo26n-cls.pt"
+  },
+  "source_frames_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1",
+  "camera_sha256": "5ed4b4397dbb9631e8066d9777aa3c463bfdbe1588d13e8cf2858597d77c415d",
+  "court_gate_enabled": true,
+  "summary": {
+    "detections": 3856,
+    "accepted_detections": 3305,
+    "confirmed_tracks": 2529,
+    "unassigned_detections": 776,
+    "rejected_outside": 551,
+    "frames": 150
+  },
+  "frames_sha256": "979d5d47b4c83a10b62d941de386b980283dce362b127d1d47b5aebcb8a82bf1"
+}

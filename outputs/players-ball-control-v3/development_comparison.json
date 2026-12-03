@@ -1,0 +1,87 @@
+{
+  "status": "development_diagnostics_not_possession_accuracy",
+  "checkpoints": [
+    {
+      "frame_idx": 0,
+      "ball_error_vs_draft_reference_px": null,
+      "old_controller": null,
+      "new_controller": null,
+      "new_status": "unknown"
+    },
+    {
+      "frame_idx": 24,
+      "ball_error_vs_draft_reference_px": 2.0615528128088303,
+      "old_controller": null,
+      "new_controller": "221.0",
+      "new_status": "estimated_control"
+    },
+    {
+      "frame_idx": 36,
+      "ball_error_vs_draft_reference_px": 0.7071067811865476,
+      "old_controller": null,
+      "new_controller": null,
+      "new_status": "unknown"
+    },
+    {
+      "frame_idx": 48,
+      "ball_error_vs_draft_reference_px": 1.118033988749895,
+      "old_controller": null,
+      "new_controller": null,
+      "new_status": "unknown"
+    },
+    {
+      "frame_idx": 60,
+      "ball_error_vs_draft_reference_px": 0.7071067811865476,
+      "old_controller": null,
+      "new_controller": null,
+      "new_status": "unknown"
+    },
+    {
+      "frame_idx": 96,
+      "ball_error_vs_draft_reference_px": 404.45642534146987,
+      "old_controller": null,
+      "new_controller": null,
+      "new_status": "unknown"
+    },
+    {
+      "frame_idx": 108,
+      "ball_error_vs_draft_reference_px": 3.5355339059327378,
+      "old_controller": null,
+      "new_controller": "221.0",
+      "new_status": "estimated_control"
+    },
+    {
+      "frame_idx": 120,
+      "ball_error_vs_draft_reference_px": 2.0615528128088303,
+      "old_controller": null,
+      "new_controller": "210.0",
+      "new_status": "estimated_control"
+    },
+    {
+      "frame_idx": 144,
+      "ball_error_vs_draft_reference_px": 3.0413812651491097,
+      "old_controller": null,
+      "new_controller": null,
+      "new_status": "unknown"
+    },
+    {
+      "frame_idx": 156,
+      "ball_error_vs_draft_reference_px": 2.5495097567963922,
+      "old_controller": null,
+      "new_controller": "224.0",
+      "new_status": "estimated_control_continuity"
+    },
+    {
+      "frame_idx": 168,
+      "ball_error_vs_draft_reference_px": 32.035136959282696,
+      "old_controller": null,
+      "new_controller": null,
+      "new_status": "unknown"
+    }
+  ],
+  "notes": [
+    "No possession ground truth was used to tune IDs or assign labels.",
+    "Ball/person/source data were held fixed; v2 silhouette-only trial was not promoted.",
+    "At frame 111 old assignment P211 changes to P221 with reliable wrist evidence."
+  ]
+}

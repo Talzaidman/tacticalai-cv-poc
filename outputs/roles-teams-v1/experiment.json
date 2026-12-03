@@ -1,0 +1,281 @@
+{
+  "status": "complete",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "source": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\restored-identity-baseline-v1",
+  "source_manifest_sha256": "7eaabbae7ebbd16712ed0eecbb07a19957bb6d2ac9d6dd8a5a1edfcbaa3350b9",
+  "configuration": {
+    "model": "ViT-B-32",
+    "pretrained": "openai",
+    "samples_per_identity": 8,
+    "sample_spacing_frames": 5,
+    "minimum_crop_height": 40,
+    "minimum_crop_width": 12,
+    "minimum_samples": 3,
+    "minimum_role_similarity": 0.2,
+    "minimum_role_margin": 0.012,
+    "minimum_role_agreement": 0.625,
+    "minimum_team_separation_lab": 20.0,
+    "maximum_team_distance_lab": 40.0,
+    "minimum_team_margin_lab": 8.0,
+    "minimum_team_agreement": 0.625,
+    "minimum_team_members": 2,
+    "minimum_torso_pixels": 30,
+    "torso_fraction_xyxy": [
+      0.25,
+      0.2,
+      0.75,
+      0.5
+    ],
+    "role_prompts": {
+      "player": [
+        "a photo of a basketball player wearing a basketball uniform on a basketball court",
+        "a basketball athlete wearing a sleeveless jersey and shorts",
+        "a basketball player playing in a game",
+        "a person wearing a basketball team uniform"
+      ],
+      "referee": [
+        "a photo of a basketball referee officiating a basketball game",
+        "a basketball referee wearing an official referee shirt and black trousers",
+        "a basketball game official standing on the court",
+        "a referee running during a basketball match"
+      ],
+      "other_person": [
+        "a photo of a spectator watching a basketball game from the sideline",
+        "a basketball coach wearing casual clothes beside the court",
+        "a member of staff standing beside a basketball court",
+        "a person sitting in the audience at a basketball game"
+      ]
+    }
+  },
+  "configuration_sha256": "99a37a46f2a377b41e0b8237610941fe25ab1d25c6081830763d31c040c7b057",
+  "device": "cpu",
+  "cpu_threads": 4,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "versions": {
+    "torch": "2.12.1",
+    "open-clip-torch": "2.0.2",
+    "numpy": "2.2.6",
+    "opencv-python": "4.12.0.88",
+    "scipy": "1.18.1",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "detector_tracker_identity_camera_segmentation_rerun": false,
+  "role_network_executed": true,
+  "offline_future_frames_used": true,
+  "full_pipeline_benchmark_s": null,
+  "independent_accuracy_metrics": null,
+  "clips": {
+    "attack_clip": {
+      "counts": {
+        "observations": 1358,
+        "person_hypotheses": 16,
+        "unknown_identity_observations": 30,
+        "role_observations": {
+          "unknown": 1256,
+          "player": 102
+        },
+        "team_observations": {
+          "unknown": 1358
+        },
+        "projected_observations": 1287,
+        "counts_are_predictions_not_ground_truth": true
+      },
+      "timings": {
+        "decoded_frames": 150,
+        "sampled_crops": 117,
+        "role_encoding_s": 9.042170099997747,
+        "new_clip_processing_s": 27.309590700000626,
+        "annotated_frames_decoded": 150
+      },
+      "historical_stages": {
+        "tracking": {
+          "hardware": "Tesla T4",
+          "timing": {
+            "setup_and_processing_s": 11.58274551400001,
+            "frame_loop_s": 11.238580125999931,
+            "model_calls_including_warmup_s": 10.300591791000386,
+            "export_and_overlay_s": 0.8297095169997419,
+            "pipeline_fps": 13.34688175181329,
+            "model_call_fps": 14.562270114524372
+          },
+          "scope": "Model calls include preprocessing, association and first-call warmup. Loop includes decode, export and encoding; excludes setup and final video verification. Unique IDs are diagnostics, not identity accuracy.",
+          "tracker_config": {
+            "tracker_type": "tracktrack",
+            "track_high_thresh": 0.6,
+            "track_low_thresh": 0.25,
+            "new_track_thresh": 0.7,
+            "track_buffer": 30,
+            "match_thresh": 0.7,
+            "lost_match_thr": 0.0,
+            "iou_weight": 0.5,
+            "reid_weight": 0.5,
+            "conf_weight": 0.1,
+            "angle_weight": 0.05,
+            "penalty_p": 0.2,
+            "penalty_q": 0.4,
+            "reduce_step": 0.05,
+            "tai_thr": 0.55,
+            "min_track_len": 3,
+            "gmc_method": "sparseOptFlow",
+            "with_reid": true,
+            "model": "yolo26n-cls.pt"
+          },
+          "detector_config": {
+            "model": "yolo26s.pt",
+            "conf": 0.1,
+            "iou": 0.7,
+            "imgsz": 1280,
+            "max_det": 100,
+            "device": "0",
+            "half": false,
+            "seed": 0,
+            "trackers": [
+              "botsort",
+              "tracktrack"
+            ],
+            "with_reid": true,
+            "gmc_method": "sparseOptFlow",
+            "track_buffer": 30,
+            "reid_model": "yolo26n-cls.pt"
+          },
+          "versions": {
+            "ultralytics": "8.4.158",
+            "torch": "2.11.0+cu130",
+            "torchvision": "0.26.0+cu130",
+            "opencv-python": "4.12.0.88",
+            "numpy": "2.2.6",
+            "lap": "0.5.12",
+            "PyYAML": "6.0.2"
+          }
+        },
+        "segmentation": {
+          "inference_s": 43.70710450000047,
+          "hardware": "CPU",
+          "scope": "historical segmentation inference only; reused in this run"
+        },
+        "other_stages": {
+          "benchmark_s": null,
+          "reason": "No unified end-to-end execution in this run"
+        }
+      },
+      "metadata_sha256": "9433a7652227949c2d938eedb692b5e6b70e2bf5078595d565f34a3ffb184751"
+    },
+    "attack_clip2": {
+      "counts": {
+        "observations": 1894,
+        "person_hypotheses": 14,
+        "unknown_identity_observations": 0,
+        "role_observations": {
+          "referee": 255,
+          "unknown": 1639
+        },
+        "team_observations": {
+          "unknown": 1894
+        },
+        "projected_observations": 1890,
+        "counts_are_predictions_not_ground_truth": true
+      },
+      "timings": {
+        "decoded_frames": 175,
+        "sampled_crops": 112,
+        "role_encoding_s": 8.359296700004052,
+        "new_clip_processing_s": 28.800842000000557,
+        "annotated_frames_decoded": 175
+      },
+      "historical_stages": {
+        "tracking": {
+          "hardware": "Tesla T4",
+          "timing": {
+            "setup_and_processing_s": 27.142759232999992,
+            "frame_loop_s": 25.747173130999954,
+            "model_calls_including_warmup_s": 19.41138314800037,
+            "export_and_overlay_s": 5.6546208149998165,
+            "pipeline_fps": 6.796862673413167,
+            "model_call_fps": 9.015328720561952
+          },
+          "scope": "Model calls include preprocessing, association and first-call warmup. Loop includes decode, export and encoding; excludes setup and final video verification. Unique IDs are diagnostics, not identity accuracy.",
+          "tracker_config": {
+            "tracker_type": "tracktrack",
+            "track_high_thresh": 0.6,
+            "track_low_thresh": 0.25,
+            "new_track_thresh": 0.7,
+            "track_buffer": 30,
+            "match_thresh": 0.7,
+            "lost_match_thr": 0.0,
+            "iou_weight": 0.5,
+            "reid_weight": 0.5,
+            "conf_weight": 0.1,
+            "angle_weight": 0.05,
+            "penalty_p": 0.2,
+            "penalty_q": 0.4,
+            "reduce_step": 0.05,
+            "tai_thr": 0.55,
+            "min_track_len": 3,
+            "gmc_method": "sparseOptFlow",
+            "with_reid": true,
+            "model": "yolo26n-cls.pt"
+          },
+          "detector_config": {
+            "model": "yolo26s.pt",
+            "conf": 0.1,
+            "iou": 0.7,
+            "imgsz": 1280,
+            "max_det": 100,
+            "device": "0",
+            "half": false,
+            "seed": 0,
+            "trackers": [
+              "botsort",
+              "tracktrack"
+            ],
+            "with_reid": true,
+            "gmc_method": "sparseOptFlow",
+            "track_buffer": 30,
+            "reid_model": "yolo26n-cls.pt"
+          },
+          "versions": {
+            "ultralytics": "8.4.158",
+            "torch": "2.11.0+cu130",
+            "torchvision": "0.26.0+cu130",
+            "opencv-python": "4.12.0.88",
+            "numpy": "2.2.6",
+            "lap": "0.5.12",
+            "PyYAML": "6.0.2"
+          }
+        },
+        "segmentation": {
+          "inference_s": 48.12559940000085,
+          "hardware": "CPU",
+          "scope": "historical segmentation inference only; reused in this run"
+        },
+        "other_stages": {
+          "benchmark_s": null,
+          "reason": "No unified end-to-end execution in this run"
+        }
+      },
+      "metadata_sha256": "4693efc05f4ca1dd5b77460b383c6bdeb848968722dcd76b8c18be6da649e59c"
+    }
+  },
+  "limitations": [
+    "Experimental generic CLIP roles; scores and margins are not probabilities.",
+    "Two uniform groups assumed. A/B are anonymous and local to each clip; no roster or fixed player count.",
+    "Roles/teams aggregate the whole person hypothesis and inherit upstream identity mistakes.",
+    "Known clip feedback was used for upstream identity and smoothing development.",
+    "No manual role, team or identity corrections enter classification.",
+    "Court dimensions assume 28 x 15 m. Bbox bottom center is an unverified floor point.",
+    "Camera and position smoothing use future frames; this is offline processing.",
+    "Ball, jersey identity, off-screen position and tactics remain unknown.",
+    "Historical stage times overlap and use different hardware/caches; they must not be summed.",
+    "No held-out-video accuracy or generalization claim."
+  ],
+  "role_model_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "role_model_setup_s": 14.954474600001049,
+  "new_run_total_s": 71.9036715000002,
+  "source_sha256": {
+    "role_team.py": "295b992daaa7deae61c85ca6b39ea792bc8abb7f7ea21bac0ce07b302a09f5ae",
+    "role_team_cli.py": "21ced7e4f2e4230f1886218ddf8eaa257408f51b29f2c0b9b77646294c5e6c09",
+    "role_team_review.html": "69e65f300e3c843741da5516066f0a687d25dee2b614d8f32e6624ae37f9b9ec"
+  }
+}

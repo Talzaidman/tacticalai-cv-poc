@@ -1,0 +1,73 @@
+{
+  "status": "complete",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "purpose": "person detection versus track-confirmation diagnostic",
+  "source": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\full-80-review-source",
+  "model": "models\\yolo26s.pt",
+  "model_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "settings": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.7,
+    "track_high_thresh": 0.6,
+    "track_low_thresh": 0.25,
+    "new_track_thresh": 0.7,
+    "min_track_len": 3,
+    "track_buffer": 30,
+    "with_reid": true,
+    "reid_model": "models\\yolo26n-cls.pt",
+    "court_gate_margin_m": 1.5,
+    "court_gate_minimum_overlap": 0.05,
+    "match_iou": 0.3
+  },
+  "versions": {
+    "ultralytics": "8.4.158",
+    "torch": "2.12.1",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "clips": {
+    "80": {
+      "summary": {
+        "frames": 229,
+        "totals": {
+          "raw_detections": 2326,
+          "on_court_detections": 2269,
+          "raw_confirmed_tracks": 1421,
+          "confirmed_tracks": 1406,
+          "on_court_detections_matched_to_track": 1406,
+          "on_court_detections_not_confirmed": 863,
+          "outside_court_gate": 57
+        },
+        "mean_on_court_detections": 9.908296943231441,
+        "mean_confirmed_tracks": 6.139737991266376,
+        "mean_detected_not_confirmed": 3.7685589519650655,
+        "detector_inference_s": 22.113413100003527,
+        "tracking_call_s": 31.76170700003422,
+        "processing_s": 59.17163269999946,
+        "source": {
+          "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\full-80-review-source\\80\\frames.jsonl",
+          "sha256": "3f906b0490ccadc55009cf812739afad72ae146c2735b1a2df71e4a056f33bbd",
+          "metadata_sha256": "2c1a19e23ce27be2a1dd0f742ea1346097ebfd194071563d08af8068a5bfc7de",
+          "experiment_sha256": "20ce6afe7f3eb49b413eb9308445f9a4569e032a91943c284e0e185c4b16e598"
+        },
+        "counts_are_not_accuracy": true
+      },
+      "metadata_sha256": "9fdda4d554777c119cc86f711cbc742b1f8220364d8d8b7f92cdfe4ee89aec98"
+    }
+  },
+  "accuracy_metrics": null,
+  "limitations": [
+    "Counts are detector/tracker coverage diagnostics, not accuracy metrics.",
+    "Automatic homography and bbox-bottom court gating can be wrong.",
+    "No manual roles, identities, player count, or corrections are used.",
+    "Raw detection and tracking calls run separately with identical detector settings."
+  ],
+  "source_sha256": {
+    "person_diagnostic_cli.py": "497c2de71b909e1452ea4142dcc32aa2ff07db8b6a0b8bca0ea376ac486312a0"
+  }
+}

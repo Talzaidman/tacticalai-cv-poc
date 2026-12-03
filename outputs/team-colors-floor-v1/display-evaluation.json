@@ -1,0 +1,88 @@
+{
+  "counts": {
+    "total": 101,
+    "before": 99,
+    "after": 93,
+    "partially_visible": 25,
+    "before_partial": 24,
+    "after_partial": 24
+  },
+  "removed_coverage_points": [
+    {
+      "clip": "attack_clip",
+      "frame_idx": 0,
+      "point_index": 11,
+      "point_xy": [
+        1182,
+        269
+      ],
+      "observation_id": "0:det:11",
+      "predicted_role": null,
+      "display_filter_reason": "low_floor_context_unlinked_or_nonplayer"
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 55,
+      "point_index": 11,
+      "point_xy": [
+        1077,
+        297
+      ],
+      "observation_id": "55:det:7",
+      "predicted_role": null,
+      "display_filter_reason": "low_floor_context_unlinked_or_nonplayer"
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 104,
+      "point_index": 12,
+      "point_xy": [
+        1038,
+        307
+      ],
+      "observation_id": "104:det:9",
+      "predicted_role": null,
+      "display_filter_reason": "low_floor_context_unlinked_or_nonplayer"
+    },
+    {
+      "clip": "attack_clip",
+      "frame_idx": 131,
+      "point_index": 12,
+      "point_xy": [
+        1008,
+        314
+      ],
+      "observation_id": "131:track:9",
+      "predicted_role": "referee",
+      "display_filter_reason": "low_floor_context_unlinked_or_nonplayer"
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 0,
+      "point_index": 12,
+      "point_xy": [
+        217,
+        302
+      ],
+      "observation_id": "0:det:8",
+      "predicted_role": null,
+      "display_filter_reason": "low_floor_context_unlinked_or_nonplayer"
+    },
+    {
+      "clip": "attack_clip2",
+      "frame_idx": 149,
+      "point_index": 11,
+      "point_xy": [
+        939,
+        300
+      ],
+      "observation_id": "149:track:3",
+      "predicted_role": "referee",
+      "display_filter_reason": "low_floor_context_unlinked_or_nonplayer"
+    }
+  ],
+  "annotations_sha256": "b03bad4e79e7f566e1e73f88f8ce5354ae7b26d2163153d4e8edc1a6707a6d50",
+  "script_sha256": "d554e94368931a4448aa0010ef3e5dd6eddf6f443bf2126b65b7a551e5aa318d",
+  "annotations_used_for_filter": false,
+  "note": "Development-clip point coverage only, including sideline people. Does not label who should be filtered, measure filter precision or establish held-out accuracy."
+}

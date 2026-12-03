@@ -1,0 +1,81 @@
+{
+  "status": "complete",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 50.0,
+    "frames": 229,
+    "sha256": "bd48f9a0e490b203d270b012fdfd00adb9c45e04114f66a46162ae412107bc6b"
+  },
+  "settings": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.7,
+    "track_high_thresh": 0.6,
+    "track_low_thresh": 0.25,
+    "new_track_thresh": 0.7,
+    "min_track_len": 3,
+    "track_buffer": 30,
+    "with_reid": true,
+    "reid_model": "models\\yolo26n-cls.pt",
+    "court_gate_margin_m": 1.5,
+    "court_gate_minimum_overlap": 0.05,
+    "match_iou": 0.3
+  },
+  "summary": {
+    "frames": 229,
+    "totals": {
+      "raw_detections": 2326,
+      "on_court_detections": 2269,
+      "raw_confirmed_tracks": 1421,
+      "confirmed_tracks": 1406,
+      "on_court_detections_matched_to_track": 1406,
+      "on_court_detections_not_confirmed": 863,
+      "outside_court_gate": 57
+    },
+    "mean_on_court_detections": 9.908296943231441,
+    "mean_confirmed_tracks": 6.139737991266376,
+    "mean_detected_not_confirmed": 3.7685589519650655,
+    "detector_inference_s": 22.113413100003527,
+    "tracking_call_s": 31.76170700003422,
+    "processing_s": 59.17163269999946,
+    "source": {
+      "path": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\full-80-review-source\\80\\frames.jsonl",
+      "sha256": "3f906b0490ccadc55009cf812739afad72ae146c2735b1a2df71e4a056f33bbd",
+      "metadata_sha256": "2c1a19e23ce27be2a1dd0f742ea1346097ebfd194071563d08af8068a5bfc7de",
+      "experiment_sha256": "20ce6afe7f3eb49b413eb9308445f9a4569e032a91943c284e0e185c4b16e598"
+    },
+    "counts_are_not_accuracy": true
+  },
+  "tracker_config": {
+    "tracker_type": "tracktrack",
+    "track_high_thresh": 0.6,
+    "track_low_thresh": 0.25,
+    "new_track_thresh": 0.7,
+    "track_buffer": 30,
+    "match_thresh": 0.7,
+    "lost_match_thr": 0.0,
+    "iou_weight": 0.5,
+    "reid_weight": 0.5,
+    "conf_weight": 0.1,
+    "angle_weight": 0.05,
+    "penalty_p": 0.2,
+    "penalty_q": 0.4,
+    "reduce_step": 0.05,
+    "tai_thr": 0.55,
+    "min_track_len": 3,
+    "gmc_method": "sparseOptFlow",
+    "with_reid": true,
+    "model": "models\\yolo26n-cls.pt"
+  },
+  "artifacts_sha256": {
+    "annotated.mp4": "35683d80b891aff955f5c0214aa1c8451cbd5e46ab1510bab5467e4e2ad08a8f",
+    "frame-0000.jpg": "e5c1d54f5d0125757af4c121b943992b83a00aeadebbddc8c552b214510f8465",
+    "frame-0057.jpg": "9853aba438caa9e976e85e45505ffd76a10ac7ba914f82efec5903e63b7e6b3a",
+    "frame-0114.jpg": "9d9317f1ff93f62b4ae7b2fbc9174ed968739cc366d96f85d0c148157f765bee",
+    "frame-0171.jpg": "ce86594e09d003029013186cc7914db9286bb484175d56c5a2e3f017c1b4226f",
+    "frame-0228.jpg": "504e03bfc2e2cd6e00301e3e00f9b82163820cc29428bcbc214a2198d9b1af97",
+    "frames.jsonl": "acf0831141d20368af3333bf534a64dde4b18a016c787f8108f23099b5cb6ce5",
+    "person_tracker.yaml": "3edbeeb4685c9364b4bf6549deb066abad6944f18fb72f8f4a2f483bd9a6318c"
+  }
+}

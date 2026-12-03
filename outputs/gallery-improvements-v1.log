@@ -1,0 +1,598 @@
+[
+  {
+    "name": "baseline",
+    "counts": {
+      "correct_merge": 4,
+      "false_merge": 1,
+      "missed_connection": 1,
+      "correct_rejection": 1
+    },
+    "unreviewed_merges": 0,
+    "clips": [
+      {
+        "clip": "attack_clip",
+        "before": 18,
+        "after": 16,
+        "accepted": [
+          {
+            "before": 85,
+            "after": 106,
+            "gap_frames": 6,
+            "score": 0.986890971660614,
+            "accepted": true,
+            "outgoing_margin": null,
+            "incoming_margin": 0.006577193737030029,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 88,
+            "after": 101,
+            "gap_frames": 40,
+            "score": 0.9873149394989014,
+            "accepted": true,
+            "outgoing_margin": 0.006744503974914551,
+            "incoming_margin": 0.0035227537155151367,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+      },
+      {
+        "clip": "attack_clip2",
+        "before": 18,
+        "after": 15,
+        "accepted": [
+          {
+            "before": 214,
+            "after": 229,
+            "gap_frames": 23,
+            "score": 0.9850955605506897,
+            "accepted": true,
+            "outgoing_margin": 0.031056582927703857,
+            "incoming_margin": 0.006346642971038818,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 218,
+            "after": 225,
+            "gap_frames": 15,
+            "score": 0.9861586689949036,
+            "accepted": true,
+            "outgoing_margin": 0.0074097514152526855,
+            "incoming_margin": null,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 222,
+            "after": 227,
+            "gap_frames": 31,
+            "score": 0.9815542101860046,
+            "accepted": true,
+            "outgoing_margin": 0.021155953407287598,
+            "incoming_margin": 0.01975184679031372,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+      }
+    ]
+  },
+  {
+    "name": "one_to_one_only",
+    "counts": {
+      "correct_merge": 4,
+      "false_merge": 2,
+      "missed_connection": 1,
+      "correct_rejection": 0
+    },
+    "unreviewed_merges": 0,
+    "clips": [
+      {
+        "clip": "attack_clip",
+        "before": 18,
+        "after": 16,
+        "accepted": [
+          {
+            "before": 85,
+            "after": 106,
+            "gap_frames": 6,
+            "score": 0.9871715903282166,
+            "accepted": true,
+            "outgoing_margin": null,
+            "incoming_margin": 0.005913674831390381,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 88,
+            "after": 101,
+            "gap_frames": 40,
+            "score": 0.9864991307258606,
+            "accepted": true,
+            "outgoing_margin": 0.007218539714813232,
+            "incoming_margin": 0.0033628344535827637,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+      },
+      {
+        "clip": "attack_clip2",
+        "before": 18,
+        "after": 14,
+        "accepted": [
+          {
+            "before": 212,
+            "after": 228,
+            "gap_frames": 83,
+            "score": 0.9804118871688843,
+            "accepted": true,
+            "outgoing_margin": 0.02504587173461914,
+            "incoming_margin": 0.003125011920928955,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 214,
+            "after": 229,
+            "gap_frames": 23,
+            "score": 0.9862493276596069,
+            "accepted": true,
+            "outgoing_margin": 0.03191328048706055,
+            "incoming_margin": 0.008209228515625,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 218,
+            "after": 225,
+            "gap_frames": 15,
+            "score": 0.9861140251159668,
+            "accepted": true,
+            "outgoing_margin": 0.008073925971984863,
+            "incoming_margin": null,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 222,
+            "after": 227,
+            "gap_frames": 31,
+            "score": 0.9810489416122437,
+            "accepted": true,
+            "outgoing_margin": 0.021893560886383057,
+            "incoming_margin": 0.018550753593444824,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+      }
+    ]
+  },
+  {
+    "name": "spacing_only",
+    "counts": {
+      "correct_merge": 4,
+      "false_merge": 0,
+      "missed_connection": 1,
+      "correct_rejection": 2
+    },
+    "unreviewed_merges": 1,
+    "clips": [
+      {
+        "clip": "attack_clip",
+        "before": 18,
+        "after": 16,
+        "accepted": [
+          {
+            "before": 88,
+            "after": 101,
+            "gap_frames": 40,
+            "score": 0.9892740845680237,
+            "accepted": true,
+            "outgoing_margin": 0.012462854385375977,
+            "incoming_margin": 0.008127689361572266,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 100,
+            "after": 103,
+            "gap_frames": 32,
+            "score": 0.9807034730911255,
+            "accepted": true,
+            "outgoing_margin": 0.00976872444152832,
+            "incoming_margin": 0.0034320950508117676,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+      },
+      {
+        "clip": "attack_clip2",
+        "before": 18,
+        "after": 15,
+        "accepted": [
+          {
+            "before": 214,
+            "after": 229,
+            "gap_frames": 23,
+            "score": 0.9850955605506897,
+            "accepted": true,
+            "outgoing_margin": 0.031056582927703857,
+            "incoming_margin": 0.006346642971038818,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 218,
+            "after": 225,
+            "gap_frames": 15,
+            "score": 0.9861586689949036,
+            "accepted": true,
+            "outgoing_margin": 0.0074097514152526855,
+            "incoming_margin": null,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 222,
+            "after": 227,
+            "gap_frames": 31,
+            "score": 0.9815542101860046,
+            "accepted": true,
+            "outgoing_margin": 0.021155953407287598,
+            "incoming_margin": 0.02196556329727173,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+      }
+    ]
+  },
+  {
+    "name": "spacing_one_to_one",
+    "counts": {
+      "correct_merge": 4,
+      "false_merge": 0,
+      "missed_connection": 1,
+      "correct_rejection": 2
+    },
+    "unreviewed_merges": 0,
+    "clips": [
+      {
+        "clip": "attack_clip",
+        "before": 18,
+        "after": 17,
+        "accepted": [
+          {
+            "before": 88,
+            "after": 101,
+            "gap_frames": 40,
+            "score": 0.9890020489692688,
+            "accepted": true,
+            "outgoing_margin": 0.013559043407440186,
+            "incoming_margin": 0.010715961456298828,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+      },
+      {
+        "clip": "attack_clip2",
+        "before": 18,
+        "after": 15,
+        "accepted": [
+          {
+            "before": 214,
+            "after": 229,
+            "gap_frames": 23,
+            "score": 0.9862493276596069,
+            "accepted": true,
+            "outgoing_margin": 0.03390192985534668,
+            "incoming_margin": 0.008209228515625,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 218,
+            "after": 225,
+            "gap_frames": 15,
+            "score": 0.9858075380325317,
+            "accepted": true,
+            "outgoing_margin": 0.007767438888549805,
+            "incoming_margin": null,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 222,
+            "after": 227,
+            "gap_frames": 31,
+            "score": 0.9814522862434387,
+            "accepted": true,
+            "outgoing_margin": 0.022296905517578125,
+            "incoming_margin": 0.023438990116119385,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+      }
+    ]
+  },
+  {
+    "name": "strict_overlap",
+    "counts": {
+      "correct_merge": 1,
+      "false_merge": 0,
+      "missed_connection": 4,
+      "correct_rejection": 2
+    },
+    "unreviewed_merges": 1,
+    "clips": [
+      {
+        "clip": "attack_clip",
+        "before": 18,
+        "after": 17,
+        "accepted": [
+          {
+            "before": 94,
+            "after": 103,
+            "gap_frames": 60,
+            "score": 0.9814876317977905,
+            "accepted": true,
+            "outgoing_margin": 0.019634246826171875,
+            "incoming_margin": 0.004676401615142822,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+      },
+      {
+        "clip": "attack_clip2",
+        "before": 18,
+        "after": 17,
+        "accepted": [
+          {
+            "before": 214,
+            "after": 229,
+            "gap_frames": 23,
+            "score": 0.9853265285491943,
+            "accepted": true,
+            "outgoing_margin": 0.03127121925354004,
+            "incoming_margin": 0.02856314182281494,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+      }
+    ]
+  },
+  {
+    "name": "strict_overlap_one_to_one",
+    "counts": {
+      "correct_merge": 1,
+      "false_merge": 0,
+      "missed_connection": 4,
+      "correct_rejection": 2
+    },
+    "unreviewed_merges": 1,
+    "clips": [
+      {
+        "clip": "attack_clip",
+        "before": 18,
+        "after": 17,
+        "accepted": [
+          {
+            "before": 94,
+            "after": 103,
+            "gap_frames": 60,
+            "score": 0.9805080890655518,
+            "accepted": true,
+            "outgoing_margin": 0.02082926034927368,
+            "incoming_margin": 0.0050650835037231445,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "aa0bff5f0b073af5ec0e268139565f7044ef657fe4dd24a02b373cf53c77858f",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+      },
+      {
+        "clip": "attack_clip2",
+        "before": 18,
+        "after": 17,
+        "accepted": [
+          {
+            "before": 214,
+            "after": 229,
+            "gap_frames": 23,
+            "score": 0.9862493276596069,
+            "accepted": true,
+            "outgoing_margin": 0.03390192985534668,
+            "incoming_margin": 0.029967010021209717,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "98613d189b11d7f0613ecce5ede2f8264af88ee4a2fd4c9417775fc0982e1fe4",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+      }
+    ]
+  },
+  {
+    "name": "enriched_nearest",
+    "counts": {
+      "correct_merge": 4,
+      "false_merge": 0,
+      "missed_connection": 1,
+      "correct_rejection": 2
+    },
+    "unreviewed_merges": 1,
+    "clips": [
+      {
+        "clip": "attack_clip",
+        "before": 18,
+        "after": 16,
+        "accepted": [
+          {
+            "before": 88,
+            "after": 101,
+            "gap_frames": 40,
+            "score": 0.9892801642417908,
+            "accepted": true,
+            "outgoing_margin": 0.010569989681243896,
+            "incoming_margin": 0.004722297191619873,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 100,
+            "after": 103,
+            "gap_frames": 32,
+            "score": 0.9824776649475098,
+            "accepted": true,
+            "outgoing_margin": 0.010688424110412598,
+            "incoming_margin": 0.0037113428115844727,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "8fae3e3052c7de8d4f7b275d2af878e4ff36752828b461b8fb22162bada080e5",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+      },
+      {
+        "clip": "attack_clip2",
+        "before": 18,
+        "after": 15,
+        "accepted": [
+          {
+            "before": 214,
+            "after": 229,
+            "gap_frames": 23,
+            "score": 0.9876489639282227,
+            "accepted": true,
+            "outgoing_margin": 0.031124234199523926,
+            "incoming_margin": 0.007495284080505371,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 218,
+            "after": 225,
+            "gap_frames": 15,
+            "score": 0.9870200157165527,
+            "accepted": true,
+            "outgoing_margin": 0.006866335868835449,
+            "incoming_margin": null,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 222,
+            "after": 227,
+            "gap_frames": 31,
+            "score": 0.9838600754737854,
+            "accepted": true,
+            "outgoing_margin": 0.022451162338256836,
+            "incoming_margin": 0.0235251784324646,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "1e5000b20ec78893cdeed168eb4f7d8d7cca2ffe8938a8f29c19b93e214ef971",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+      }
+    ]
+  },
+  {
+    "name": "enriched_one_to_one",
+    "counts": {
+      "correct_merge": 4,
+      "false_merge": 0,
+      "missed_connection": 1,
+      "correct_rejection": 2
+    },
+    "unreviewed_merges": 1,
+    "clips": [
+      {
+        "clip": "attack_clip",
+        "before": 18,
+        "after": 16,
+        "accepted": [
+          {
+            "before": 88,
+            "after": 101,
+            "gap_frames": 40,
+            "score": 0.989060640335083,
+            "accepted": true,
+            "outgoing_margin": 0.012878119945526123,
+            "incoming_margin": 0.005183100700378418,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 100,
+            "after": 103,
+            "gap_frames": 32,
+            "score": 0.9827978610992432,
+            "accepted": true,
+            "outgoing_margin": 0.012158513069152832,
+            "incoming_margin": 0.004232287406921387,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "8fae3e3052c7de8d4f7b275d2af878e4ff36752828b461b8fb22162bada080e5",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "b1ce87f27870edf42927f06d6e5667b2d48fe6689453730f664eb7093bba23b1"
+      },
+      {
+        "clip": "attack_clip2",
+        "before": 18,
+        "after": 15,
+        "accepted": [
+          {
+            "before": 214,
+            "after": 229,
+            "gap_frames": 23,
+            "score": 0.9881874918937683,
+            "accepted": true,
+            "outgoing_margin": 0.03208392858505249,
+            "incoming_margin": 0.010002374649047852,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 218,
+            "after": 225,
+            "gap_frames": 15,
+            "score": 0.9869070649147034,
+            "accepted": true,
+            "outgoing_margin": 0.00872194766998291,
+            "incoming_margin": null,
+            "reason": "gallery_temporal_hypothesis"
+          },
+          {
+            "before": 222,
+            "after": 227,
+            "gap_frames": 31,
+            "score": 0.9828053712844849,
+            "accepted": true,
+            "outgoing_margin": 0.02188253402709961,
+            "incoming_margin": 0.024885475635528564,
+            "reason": "gallery_temporal_hypothesis"
+          }
+        ],
+        "embeddings_sha256": "1e5000b20ec78893cdeed168eb4f7d8d7cca2ffe8938a8f29c19b93e214ef971",
+        "checkpoint_sha256": "4dcd441f9553ad6f11b2908134e3c538f24f4318b72b68baf267c15cc567ef4e",
+        "source_sha256": "7a61a36ac0844e0728f5051b8fcd6449bf31db7c11f942ee575f04fd3ac8cfd9"
+      }
+    ]
+  }
+]
