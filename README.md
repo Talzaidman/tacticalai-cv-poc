@@ -263,6 +263,14 @@ Intermediate outputs persist under `MyDrive/TacticalAI/outputs/`. The runner
 attempts to release its runtime on exit. Use `-PrepareOnly` to build the private
 source archive and Python driver locally without WSL or a GPU.
 
+The full pipeline runs jersey recognition after fusion and includes both
+`07-jerseys` and `08-scene-review` in the results bundle. Jersey labels split
+at sustained uniform changes and frame-edge interruptions. A bounded follow-up
+scan checks promising OCR reads. Open `08-scene-review/index.html` to inspect
+the visual IDs and jump to the supporting frames. To replay this stage locally
+with an existing automatic fusion run and its original video, use
+`python -m tacticalai.jersey_cli --help` and `python -m tacticalai.scene_review_cli --help`.
+
 From a staged checkout with Python 3.10+ (3.12 recommended):
 
 ```bash

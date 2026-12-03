@@ -1,8 +1,29 @@
 import numpy as np
 
 from tacticalai.minimap_3d import (
-    STAGE, SUBJECT, CourtRenderer, Track, camera_at, floor_point, replay_frame,
+    STAGE, SUBJECT, CourtRenderer, Track, camera_at, camera_view_on_court,
+    floor_point, replay_frame,
 )
+
+
+def test_camera_view_clips_to_court_and_distinguishes_missing_calibration():
+    matrix = np.array([[1, 0, -5], [0, 1, 4], [0, 0, 1]])
+    view = camera_view_on_court(matrix, 21, 21)
+    assert set(view) == {(0, 4), (15, 4), (15, 15), (0, 15)}
+    assert camera_view_on_court(-matrix, 21, 21) == view
+    matrix[0, 2] = 40
+    assert camera_view_on_court(matrix, 21, 21) == ()
+    assert camera_view_on_court(np.zeros((3, 3)), 21, 21) is None
+
+
+def test_camera_view_handles_a_horizon_inside_the_source_image():
+    matrix = [[1, 0, 0], [0, 8, -39], [0, 1, -5]]
+    view = np.array(camera_view_on_court(matrix, 21, 21))
+    assert len(view) >= 3
+    assert (view[:, 1] > 8).all()
+    pixel_rays = np.column_stack((view, np.ones(len(view)))) @ np.linalg.inv(matrix).T
+    pixels = pixel_rays[:, :2] / pixel_rays[:, 2:]
+    assert ((pixels >= -1e-9) & (pixels <= 20+1e-9)).all()
 
 
 def test_court_and_hoops_stay_framed_during_orbit():

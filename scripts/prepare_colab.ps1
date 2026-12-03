@@ -68,7 +68,9 @@ try {
 $verification = [System.IO.Compression.ZipFile]::OpenRead($temporaryArchive)
 try {
     $entries = @($verification.Entries | ForEach-Object FullName)
-    foreach ($required in @('pyproject.toml', 'requirements.txt', 'src/tacticalai/runner.py', 'notebooks/colab_baseline.ipynb')) {
+    foreach ($required in @('pyproject.toml', 'requirements.txt', 'src/tacticalai/runner.py', 'notebooks/colab_baseline.ipynb',
+                            'notebooks/colab_full_pipeline.ipynb', 'src/tacticalai/jersey.py', 'src/tacticalai/jersey_cli.py',
+                            'src/tacticalai/scene_review_cli.py', 'src/tacticalai/scene_review.html')) {
         if ($entries -notcontains $required) { throw "Missing archive entry: $required" }
     }
     if ($entries | Where-Object { $_ -match '\.(mp4|pt|pyc)$|(^|/)(\.env|__pycache__)(/|$)' }) {

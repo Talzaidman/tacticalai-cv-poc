@@ -16,3 +16,13 @@ def test_generated_notebook_defines_hash_helper_before_hashing_inputs():
                                 for target in node.targets))
 
     assert sha256_line < source_hash_line
+
+
+def test_main_pipeline_exports_jersey_scene_from_fusion():
+    path = Path(__file__).parents[1]/'notebooks/colab_full_pipeline.ipynb'
+    notebook = json.loads(path.read_text(encoding='utf-8'))
+    code = [''.join(cell['source']) for cell in notebook['cells'] if cell['cell_type'] == 'code']
+    jersey = next(source for source in code if 'tacticalai.jersey_cli' in source)
+    assert "'--source', str(final)" in jersey
+    assert "'--jersey-run', str(jerseys)" in jersey
+    assert "scene_review/'index.html'" in code[-1]

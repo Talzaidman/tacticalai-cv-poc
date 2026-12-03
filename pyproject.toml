@@ -14,6 +14,7 @@ clip-reident = ["open-clip-torch==2.0.2", "gdown==5.2.0"]
 preview = ["imageio-ffmpeg==0.6.0"]
 geometry = ["scipy==1.18.1"]
 roles = ["open-clip-torch==2.0.2", "imageio-ffmpeg==0.6.0", "scipy==1.18.1"]
+jersey = ["rapidocr==3.8.4", "onnxruntime>=1.23,<2", "imageio-ffmpeg==0.6.0"]
 rim-probe = ["clip @ git+https://github.com/ultralytics/CLIP.git@7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40"]
 
 [tool.setuptools.dynamic]
@@ -28,7 +29,7 @@ addopts = ["-m", "not requires_torch"]
 markers = ["requires_torch: exercises code that imports the PyTorch runtime"]
 
 [tool.setuptools.package-data]
-tacticalai = ["auto_review.html", "kalicalib_reference_review.html", "challenge_presentation.html", "gallery_review.html", "temporal_review.html", "identity_presentation.html", "automatic_presentation.html", "coverage_presentation.html", "id_review.html", "role_team_review.html", "role_team_schema.json"]
+tacticalai = ["auto_review.html", "kalicalib_reference_review.html", "challenge_presentation.html", "gallery_review.html", "temporal_review.html", "identity_presentation.html", "automatic_presentation.html", "coverage_presentation.html", "id_review.html", "role_team_review.html", "role_team_schema.json", "scene_review.html"]
 
 [project.scripts]
 tacticalai-track = "tacticalai.cli:main"

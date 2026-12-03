@@ -26,6 +26,7 @@ def color(value):
 INK, PAPER, MUTED = map(color, ('10171f', 'f1f5f5', 'a9b7c1'))
 PANEL, LINE = map(color, ('141d26', '303f4d'))
 GOLD = color('ffdc86')
+CAMERA_VIEW = color('d0f889')
 TEAM = {'A': color('58e4ef'), 'B': color('ff829d'), None: color('d2dbe3')}
 
 
@@ -129,6 +130,39 @@ class ReplayFrame:
     shot: int | None
     tracks: tuple[Track, ...]
     controller: Track | None
+    camera_view: tuple[tuple[float, float], ...] | None = None
+
+
+def camera_view_on_court(image_to_court, width, height):
+    """Return the in-frame floor polygon in court meters, or None without calibration."""
+    if image_to_court is None:
+        return None
+    matrix = np.asarray(image_to_court, dtype=float)
+    if matrix.shape != (3, 3) or not np.isfinite(matrix).all():
+        return None
+    try:
+        court_to_image = np.linalg.inv(matrix)
+    except np.linalg.LinAlgError:
+        return None
+
+    # The bottom center is on the floor side of the horizon in the broadcast view.
+    floor_side = matrix[2] @ [(width-1)/2, height-1, 1]
+    if floor_side == 0 or not np.isfinite(court_to_image).all():
+        return None
+    u, v, depth = np.sign(floor_side)*court_to_image
+    # Clip in court space so a horizon inside the image cannot send corners to infinity.
+    points = list(floor_rect(0, 0, COURT['length_m'], COURT['width_m']))
+    points = [np.array([x, y, 1.]) for x, y, _ in points]
+    for plane in (u, (width-1)*depth-u, v, (height-1)*depth-v):
+        clipped = []
+        for start, end in zip(points[-1:]+points[:-1], points):
+            a, b = plane @ start, plane @ end
+            if (a < 0) != (b < 0):
+                clipped.append(start + (end-start)*(a/(a-b)))
+            if b >= 0:
+                clipped.append(end)
+        points = clipped
+    return tuple((float(x), float(y)) for x, y, _ in points) if len(points) >= 3 else ()
 
 
 def valid_point(value):
@@ -137,7 +171,7 @@ def valid_point(value):
     return tuple(value)
 
 
-def replay_frame(row):
+def replay_frame(row, image_size=None):
     """Use exported display coordinates. Explicitly missing projections stay absent."""
     tracks = []
     handler = row.get('possession') or {}
@@ -170,7 +204,9 @@ def replay_frame(row):
                     matches = handler_key in (key, item.get('player_id'))
                 if matches and handler.get('current_player_box_observed') is not False:
                     controller = track
-    return ReplayFrame((row.get('calibration') or {}).get('shot'), tuple(tracks), controller)
+    view = None if image_size is None else camera_view_on_court(
+        row.get('image_to_court_h'), *image_size)
+    return ReplayFrame((row.get('calibration') or {}).get('shot'), tuple(tracks), controller, view)
 
 
 class Camera:
@@ -324,7 +360,7 @@ class CourtRenderer:
         label(frame, 'TRACKS ON MAP', 1130, 750, 14, MUTED, bold=True)
         return frame
 
-    def draw_court(self, scene, camera):
+    def draw_court(self, scene, camera, camera_view):
         project = camera.project
         cv2.ellipse(scene, (527, 507), (408, 46), 0, 0, 360, color('121a21'), -1,
                     cv2.LINE_AA)
@@ -345,6 +381,13 @@ class CourtRenderer:
         matrix = cv2.getPerspectiveTransform(uv, target.astype(np.float32))
         cv2.warpPerspective(self.texture, matrix, STAGE[2:], dst=scene,
                             borderMode=cv2.BORDER_TRANSPARENT)
+        view_pixels = None
+        if camera_view:
+            xy = [(x, COURT['width_m']-y) for x, y in camera_view]
+            view_pixels = project(floor_polyline(xy))
+            overlay = scene.copy()
+            polygon(overlay, view_pixels, CAMERA_VIEW)
+            cv2.addWeighted(overlay, .25, scene, .75, 0, dst=scene)
         for line in self.lines:
             stroke(scene, project(line), color('e1c8aa'), 2)
         for x, sign in ((BASKET_OFFSET_M, 1), (28.-BASKET_OFFSET_M, -1)):
@@ -352,6 +395,8 @@ class CourtRenderer:
             arc = np.column_stack((x+sign*1.30*np.cos(theta),
                                    7.5+1.30*np.sin(theta), np.full(len(theta), .001)))
             stroke(scene, project(arc), color('dfc3a6'))
+        if view_pixels is not None:
+            stroke(scene, view_pixels, CAMERA_VIEW, 2, closed=True)
 
     def update_trails(self, frame):
         if frame.shot != self.shot:
@@ -424,7 +469,7 @@ class CourtRenderer:
         scene = self.stage_background.copy()
         progress = index / max(1, total-1)
         camera, elevation = camera_at(progress)
-        self.draw_court(scene, camera)
+        self.draw_court(scene, camera, frame.camera_view)
         self.update_trails(frame)
         self.draw_trails(scene, camera, frame)
         elements = [(camera.depth(floor_point(track.scene_xy)), track) for track in frame.tracks]
@@ -437,6 +482,12 @@ class CourtRenderer:
                 draw_hoop(scene, camera, element)
         label(scene, 'TOP-DOWN' if elevation >= 89.9 else 'PERSPECTIVE',
               25, 22, 15, TEAM['A'], bold=True)
+        if frame.camera_view is None:
+            label(scene, 'Camera view unavailable', STAGE[2]-25, 22, 15, MUTED, align='right')
+        elif frame.camera_view:
+            label(scene, 'Estimated camera view', STAGE[2]-25, 22, 15, CAMERA_VIEW, align='right')
+        else:
+            label(scene, 'Court outside camera view', STAGE[2]-25, 22, 15, MUTED, align='right')
         if not frame.tracks:
             label(scene, 'No projected tracks', STAGE[2]//2, 554, 18, MUTED, align='center')
         x, y, width, height = STAGE

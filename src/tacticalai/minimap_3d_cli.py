@@ -48,7 +48,7 @@ def load_replay(run_root, video, start, end):
                     row['timestamp_s'], index/fps, rel_tol=0, abs_tol=1e-6):
                 raise ValueError(f'Source timeline does not match the video at frame {index}')
             if first <= index < stop:
-                frames.append(replay_frame(row))
+                frames.append(replay_frame(row, (info['width'], info['height'])))
     if count != info['frames']:
         raise ValueError('Source frame export and video have different frame counts')
     evidence = dict(frames=str(frames_path.resolve()), frames_sha256=digest,
@@ -140,6 +140,9 @@ def run(run_root, video, output, title, start=0., end=None):
             render_seconds=time.perf_counter()-started, neural_inference_rerun=False,
             automatic_only=True, court_m=COURT, trail_seconds=TRAIL_SECONDS,
             camera='Illustrative perspective camera with a top-down hold',
+            camera_view='Estimated floor coverage from each frame’s cached image-to-court homography',
+            frames_with_camera_view=sum(bool(frame.camera_view) for frame in frames),
+            frames_with_unknown_camera_view=sum(frame.camera_view is None for frame in frames),
             orientation='Matches the 2D minimap: court +X right and +Y down in overhead view',
             coordinates='Cached minimap floor projections, or cached court XY when absent from schema',
             marker_height='Illustrative',

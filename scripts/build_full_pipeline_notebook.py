@@ -73,7 +73,8 @@ MODEL_ROOT = ROOT / 'models'
 assert VIDEO.is_file(), VIDEO
 
 required_source = {f'src/tacticalai/{name}'
-                   for name in ('sam3_hoop_cli.py', 'hoop_sampling.py', 'hoop_tracking.py', 'shot_events.py')}
+                   for name in ('sam3_hoop_cli.py', 'hoop_sampling.py', 'hoop_tracking.py', 'shot_events.py',
+                                'jersey.py', 'jersey_cli.py', 'scene_review_cli.py', 'scene_review.html')}
 archive_candidates = (ARCHIVE,)
 
 def current_archive():
@@ -113,7 +114,7 @@ WORK.mkdir()
 subprocess.run(['unzip', '-q', '-o', str(source_archive), '-d', str(WORK)], check=True)
 os.chdir(WORK)
 subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '-r', 'requirements.txt'], check=True)
-subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '--no-build-isolation', '-e', '.[roles]'], check=True)
+subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '--no-build-isolation', '-e', '.[roles,jersey]'], check=True)
 subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'transformers==5.24.1', 'accelerate'], check=True)
 
 import torch, ultralytics
@@ -336,11 +337,39 @@ else:
 print(json.loads((final/'experiment.json').read_text())['status'])
 """),
     cell("code", r"""
+# Stage 7: resolve jersey identity across track segments with edge and uniform boundaries.
+# A bounded follow-up OCR scan checks promising reads before exporting the scene review.
+jerseys = RUN / '07-jerseys'
+cmd = [sys.executable, '-m', 'tacticalai.jersey_cli', '--source', str(final),
+       '--video', str(VIDEO), '--output', str(jerseys)]
+jersey_fp = stage_fingerprint('jerseys', cmd, {'fusion': final_fp})
+if not stage_complete(jerseys, jersey_fp):
+    if jerseys.exists():
+        shutil.rmtree(jerseys)
+    run_stage('Jerseys', cmd)
+    record_stage_fingerprint(jerseys, jersey_fp)
+
+scene_review = RUN / '08-scene-review'
+cmd = [sys.executable, '-m', 'tacticalai.scene_review_cli', '--run', str(final),
+       '--video', str(VIDEO), '--jersey-run', str(jerseys), '--output', str(scene_review),
+       '--title', CLIP_NAME]
+review_fp = stage_fingerprint('scene-review', cmd, {'fusion': final_fp, 'jerseys': jersey_fp})
+if not stage_complete(scene_review, review_fp):
+    if scene_review.exists():
+        shutil.rmtree(scene_review)
+    run_stage('Scene review', cmd)
+    (scene_review/'experiment.json').write_text(json.dumps({'status': 'complete'}))
+    record_stage_fingerprint(scene_review, review_fp)
+"""),
+    cell("code", r"""
 # Validate required artifacts and display the final native-controls video.
 from IPython.display import Video, display
 clip_output = final/CLIP_NAME
 required = [final/'experiment.json', clip_output/'metadata.json', clip_output/'frames.jsonl',
-            clip_output/'ball_possession.csv', clip_output/'annotated.mp4', clip_output/'shot_events.json']
+            clip_output/'ball_possession.csv', clip_output/'annotated.mp4', clip_output/'shot_events.json',
+            jerseys/'experiment.json', jerseys/CLIP_NAME/'metadata.json',
+            jerseys/CLIP_NAME/'frames.jsonl', jerseys/CLIP_NAME/'jersey_evidence.json',
+            scene_review/'index.html', scene_review/f'broadcast{VIDEO.suffix.lower()}']
 if BACKBOARD_CALIBRATION:
     required.append(clip_output/'backboard_calibration.json')
 for path in required:
@@ -350,12 +379,14 @@ metadata = json.loads((clip_output/'metadata.json').read_text())
 assert manifest['status'] == metadata['status'] == 'complete'
 assert metadata['annotated_frames_decoded'] == metadata['video']['frames']
 summary = dict(run=str(RUN), video=metadata['video'], counts=metadata['counts'],
+               jerseys=json.loads((jerseys/'experiment.json').read_text())['clips'][CLIP_NAME],
                processing_s=metadata['processing_s'], limitations=manifest['limitations'])
 (RUN/'run-summary.json').write_text(json.dumps(summary, indent=2))
 print(json.dumps(summary, indent=2))
 if cli_run:
     with zipfile.ZipFile('/content/tacticalai-results.zip', 'w', zipfile.ZIP_DEFLATED) as bundle:
-        for path in [*required, RUN/'run-inputs.json', RUN/'run-summary.json']:
+        crops = sorted((jerseys/CLIP_NAME/'crops').glob('*.jpg')) + sorted((scene_review/'jersey-crops').glob('*.jpg'))
+        for path in [*required, *crops, RUN/'run-inputs.json', RUN/'run-summary.json']:
             bundle.write(path, path.relative_to(RUN))
 else:
     display(Video(str(clip_output/'annotated.mp4'), embed=True, width=960, html_attributes='controls'))
