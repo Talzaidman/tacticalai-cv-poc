@@ -1,0 +1,345 @@
+=== Starting Beer Sheva clip 10 ===
+Using source archive: tacticalai-source.zip
+Input SHA-256: b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229
+Clip 10 still processing (15 s elapsed)
+Clip 10 still processing (30 s elapsed)
+Clip 10 still processing (45 s elapsed)
+Clip 10 still processing (60 s elapsed)
+Clip 10 still processing (75 s elapsed)
+Clip 10 still processing (90 s elapsed)
+Clip 10 still processing (105 s elapsed)
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ipython 7.34.0 requires jedi>=0.16, which is not installed.
+Clip 10 still processing (120 s elapsed)
+Clip 10 still processing (135 s elapsed)
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings.
+GPU: NVIDIA L4 | torch 2.12.1+cu130 | ultralytics 8.4.158
+Downloading official Ultralytics weight: yolo26s.pt
+
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 100% ━━━━━━━━━━━━ 19.5MB 282.7MB/s 0.1s
+Downloading official Ultralytics weight: yolo26n-cls.pt
+
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-cls.pt to 'yolo26n-cls.pt': 100% ━━━━━━━━━━━━ 5.5MB 183.2MB/s 0.0s
+Clip 10 still processing (150 s elapsed)
+Downloading official Ultralytics weight: yolo26s-seg.pt
+
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-seg.pt to 'yolo26s-seg.pt': 100% ━━━━━━━━━━━━ 22.4MB 421.4MB/s 0.1s
+Downloading official Ultralytics weight: yolo26n-pose.pt
+
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-pose.pt to 'yolo26n-pose.pt': 100% ━━━━━━━━━━━━ 7.5MB 251.3MB/s 0.0s
+Starting persistent output: /content/beer-sheva/outputs/unified-10-beer-sheva-3-1128
+Downloading LICENSE.txt
+WARNING ⚠️ 'source' is missing. Using 'source=/usr/local/lib/python3.13/dist-packages/ultralytics/assets'.
+10 0/597: unknown, controller=None
+10 25/597: unknown, controller=None
+Clip 10 still processing (165 s elapsed)
+10 50/597: unknown, controller=None
+10 75/597: unknown, controller=None
+10 100/597: unknown, controller=None
+10 125/597: unknown, controller=None
+Clip 10 still processing (180 s elapsed)
+10 150/597: unknown, controller=None
+10 175/597: unknown, controller=None
+10 200/597: unknown, controller=None
+10 225/597: unknown, controller=None
+Clip 10 still processing (195 s elapsed)
+10 250/597: unknown, controller=None
+10 275/597: unknown, controller=None
+10 300/597: unknown, controller=None
+10 325/597: unknown, controller=None
+Clip 10 still processing (210 s elapsed)
+10 350/597: unknown, controller=None
+10 375/597: unknown, controller=None
+10 400/597: unknown, controller=None
+10 425/597: unknown, controller=None
+Clip 10 still processing (225 s elapsed)
+10 450/597: unknown, controller=None
+10 475/597: unknown, controller=None
+10 500/597: unknown, controller=None
+10 525/597: unknown, controller=None
+Clip 10 still processing (240 s elapsed)
+10 550/597: unknown, controller=None
+10 575/597: unknown, controller=None
+Clip 10 still processing (255 s elapsed)
+10 {'ball_status': {'unknown': 597}, 'possession_status': {'unknown': 597}, 'minimap_marker_frames': 0, 'calibrated_frames': 597}
+complete
+Clip 10 still processing (270 s elapsed)
+10 0 / 597
+10 25 / 597
+10 50 / 597
+10 75 / 597
+10 100 / 597
+10 125 / 597
+Clip 10 still processing (285 s elapsed)
+10 150 / 597
+10 175 / 597
+10 200 / 597
+10 225 / 597
+10 250 / 597
+10 275 / 597
+10 300 / 597
+Clip 10 still processing (300 s elapsed)
+10 325 / 597
+10 350 / 597
+10 375 / 597
+10 400 / 597
+10 425 / 597
+10 450 / 597
+10 475 / 597
+Clip 10 still processing (315 s elapsed)
+10 500 / 597
+10 525 / 597
+10 550 / 597
+10 575 / 597
+10 {'matched_masks': 5285, 'observed_tracks': 5473, 'missing_masks': 188, 'decoded_frames': 597, 'segmentation_inference_s': 13.692803288999244, 'segmentation_inference_fps': 43.59954549844647, 'processing_s': 57.09093766000001, 'coverage_is_not_accuracy': True}
+complete
+Clip 10 still processing (330 s elapsed)
+/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+
+  0%|                                               | 0.00/933M [00:00<?, ?iB/s]
+  5%|█▉                                     | 45.1M/933M [00:00<00:01, 451MiB/s]
+ 10%|███▉                                   | 93.4M/933M [00:00<00:01, 470MiB/s]
+ 15%|██████                                  | 140M/933M [00:00<00:01, 434MiB/s]
+ 20%|███████▉                                | 184M/933M [00:00<00:01, 421MiB/s]
+ 24%|█████████▋                              | 227M/933M [00:00<00:01, 417MiB/s]
+ 29%|███████████▌                            | 268M/933M [00:00<00:01, 415MiB/s]
+ 33%|█████████████▎                          | 311M/933M [00:00<00:01, 414MiB/s]
+ 38%|███████████████▏                        | 355M/933M [00:00<00:01, 411MiB/s]
+ 43%|█████████████████                       | 398M/933M [00:00<00:01, 416MiB/s]
+ 47%|██████████████████▉                     | 441M/933M [00:01<00:01, 422MiB/s]
+ 52%|████████████████████▊                   | 484M/933M [00:01<00:01, 423MiB/s]
+ 57%|██████████████████████▋                 | 529M/933M [00:01<00:00, 431MiB/s]
+ 62%|████████████████████████▋               | 576M/933M [00:01<00:00, 443MiB/s]
+ 67%|██████████████████████████▋             | 623M/933M [00:01<00:00, 449MiB/s]
+ 72%|████████████████████████████▋           | 668M/933M [00:01<00:00, 441MiB/s]
+ 77%|██████████████████████████████▋         | 716M/933M [00:01<00:00, 453MiB/s]
+ 82%|████████████████████████████████▋       | 763M/933M [00:01<00:00, 460MiB/s]
+ 87%|██████████████████████████████████▋     | 809M/933M [00:01<00:00, 427MiB/s]
+ 91%|████████████████████████████████████▌   | 853M/933M [00:02<00:00, 383MiB/s]
+ 96%|██████████████████████████████████████▏ | 892M/933M [00:02<00:00, 384MiB/s]
+100%|████████████████████████████████████████| 933M/933M [00:02<00:00, 420MiB/s]
+Clip 10 still processing (345 s elapsed)
+10: sampling frame 0
+10: sampling frame 50
+10: sampling frame 100
+10: sampling frame 150
+10: sampling frame 200
+Clip 10 still processing (360 s elapsed)
+10: sampling frame 250
+10: sampling frame 300
+10: sampling frame 350
+10: sampling frame 400
+10: sampling frame 450
+10: sampling frame 500
+10: sampling frame 550
+Clip 10 still processing (375 s elapsed)
+Clip 10 still processing (390 s elapsed)
+Clip 10 still processing (405 s elapsed)
+10 {'observations': 5473, 'person_hypotheses': 30, 'unknown_identity_observations': 0, 'role_observations': {'player': 4578, 'referee': 741, 'other_person': 112, 'unknown': 42}, 'team_observations': {'A': 2611, 'unknown': 1464, 'B': 1398}, 'projected_observations': 4884, 'counts_are_predictions_not_ground_truth': True} {'decoded_frames': 597, 'sampled_crops': 197, 'role_encoding_s': 4.496750119000353, 'new_clip_processing_s': 52.621326587, 'annotated_frames_decoded': 597}
+complete
+[transformers] `memory_attention_rope_theta` is deprecated and will be removed in v5.0. Use `rope_parameters['rope_theta']` instead.
+Clip 10 still processing (420 s elapsed)
+
+Loading weights:   0%|          | 0/1797 [00:00<?, ?it/s]
+Loading weights:  27%|██▋       | 494/1797 [00:00<00:00, 4932.77it/s]
+Loading weights:  55%|█████▍    | 988/1797 [00:00<00:00, 4744.09it/s]
+Loading weights:  82%|████████▏ | 1466/1797 [00:00<00:00, 4749.74it/s]
+Loading weights: 100%|██████████| 1797/1797 [00:00<00:00, 4768.47it/s]
+Clip 10 still processing (435 s elapsed)
+[transformers] kernels library is not installed. NMS post-processing, hole filling, and sprinkle removal will be skipped. Install it with `pip install kernels` for better mask quality.
+Clip 10 still processing (450 s elapsed)
+Clip 10 still processing (465 s elapsed)
+10 SAM3 chunk 1 frames 100 / 597
+Clip 10 still processing (480 s elapsed)
+Clip 10 still processing (495 s elapsed)
+Clip 10 still processing (510 s elapsed)
+10 SAM3 chunk 2 frames 200 / 597
+Clip 10 still processing (525 s elapsed)
+Clip 10 still processing (540 s elapsed)
+10 SAM3 chunk 3 frames 300 / 597
+Clip 10 still processing (555 s elapsed)
+Clip 10 still processing (570 s elapsed)
+Clip 10 still processing (585 s elapsed)
+10 SAM3 chunk 4 frames 400 / 597
+Clip 10 still processing (600 s elapsed)
+Clip 10 still processing (615 s elapsed)
+Clip 10 still processing (630 s elapsed)
+10 SAM3 chunk 5 frames 500 / 597
+Clip 10 still processing (645 s elapsed)
+Clip 10 still processing (660 s elapsed)
+Clip 10 still processing (675 s elapsed)
+10 SAM3 chunk 6 frames 597 / 597
+Clip 10 still processing (690 s elapsed)
+complete
+10 0 / 597 pose matches 1
+10 25 / 597 pose matches 1
+10 50 / 597 pose matches 1
+10 75 / 597 pose matches 2
+10 100 / 597 pose matches 0
+10 125 / 597 pose matches 0
+10 150 / 597 pose matches 0
+10 175 / 597 pose matches 2
+10 200 / 597 pose matches 3
+10 225 / 597 pose matches 3
+Clip 10 still processing (705 s elapsed)
+10 250 / 597 pose matches 0
+10 275 / 597 pose matches 2
+10 300 / 597 pose matches 2
+10 325 / 597 pose matches 0
+10 350 / 597 pose matches 3
+10 375 / 597 pose matches 0
+10 400 / 597 pose matches 4
+10 425 / 597 pose matches 1
+10 450 / 597 pose matches 2
+10 475 / 597 pose matches 0
+10 500 / 597 pose matches 0
+10 525 / 597 pose matches 0
+10 550 / 597 pose matches 3
+10 575 / 597 pose matches 0
+complete
+
+Loading weights:   0%|          | 0/1468 [00:00<?, ?it/s]
+Loading weights:  25%|██▍       | 364/1468 [00:00<00:00, 3639.60it/s]
+Loading weights:  50%|████▉     | 728/1468 [00:00<00:00, 2892.16it/s]
+Loading weights:  70%|██████▉   | 1027/1468 [00:00<00:00, 2705.31it/s]
+Loading weights:  89%|████████▉ | 1303/1468 [00:00<00:00, 2536.75it/s]
+Loading weights: 100%|██████████| 1468/1468 [00:00<00:00, 2698.42it/s]
+[transformers] `memory_attention_rope_theta` is deprecated and will be removed in v5.0. Use `rope_parameters['rope_theta']` instead.
+Coarse scan: 120/120 frames to measure
+Clip 10 still processing (720 s elapsed)
+Coarse scan: 25 total measured (source frame 120)
+Clip 10 still processing (735 s elapsed)
+Coarse scan: 50 total measured (source frame 245)
+Coarse scan: 75 total measured (source frame 370)
+Clip 10 still processing (750 s elapsed)
+Coarse scan: 100 total measured (source frame 495)
+Coarse scan: 120 total measured (source frame 595)
+Shot refinement: 221/221 frames to measure
+Shot refinement: 125 total measured (source frame 159)
+Clip 10 still processing (765 s elapsed)
+Shot refinement: 150 total measured (source frame 191)
+Shot refinement: 175 total measured (source frame 284)
+Clip 10 still processing (780 s elapsed)
+Shot refinement: 200 total measured (source frame 316)
+Shot refinement: 225 total measured (source frame 347)
+Clip 10 still processing (795 s elapsed)
+Shot refinement: 250 total measured (source frame 378)
+Clip 10 still processing (810 s elapsed)
+Shot refinement: 275 total measured (source frame 486)
+Shot refinement: 300 total measured (source frame 517)
+Clip 10 still processing (825 s elapsed)
+Shot refinement: 325 total measured (source frame 548)
+Shot refinement: 341 total measured (source frame 568)
+{
+  "sampled_frames": 341,
+  "frames_with_any_detection": 267,
+  "detection_counts_by_prompt": {
+    "basketball backboard": 266,
+    "basketball hoop": 300
+  },
+  "note": "Detection frequency is not precision, recall, or verified rim accuracy.",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 50.0,
+    "frames": 597,
+    "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+  },
+  "coarse_frames": 120,
+  "refinement_frames": 221,
+  "unmeasured_frames": 256,
+  "inference_s": 110.14055825799824
+}
+Clip 10 still processing (840 s elapsed)
+Clip 10 still processing (855 s elapsed)
+Clip 10 still processing (870 s elapsed)
+10 {'ball_states': {'detected': 423, 'predicted': 56, 'none': 118}, 'pass_events': 8, 'control_states': {'unknown': 361, 'estimated_control': 154, 'estimated_control_continuity': 82}, 'unknown_reasons': {'pending_temporal_support': 31, 'no_contact_or_relative_motion': 188, 'ball_unavailable': 118, 'ambiguous_people': 1, 'continuity_expired': 7, 'no_supported_controller': 14, 'ambiguous_continuity': 2}, 'controller_frames': {'10:S1-T4': 79, '10:S1-T1': 36, '10:S1-T12': 4, '10:S1-T26': 1, '10:S1-T3': 87, '10:S1-T5': 5, '10:S1-T9': 24}, 'shot_contact_candidates': 4, 'attributed_shots': 0, 'hardware_sampled_frames': 341, 'hardware_frames_by_kind': {'hoop': 267, 'backboard': 221}}
+complete
+{
+  "run": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 50.0,
+    "frames": 597,
+    "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+  },
+  "counts": {
+    "ball_states": {
+      "detected": 423,
+      "predicted": 56,
+      "none": 118
+    },
+    "pass_events": 8,
+    "control_states": {
+      "unknown": 361,
+      "estimated_control": 154,
+      "estimated_control_continuity": 82
+    },
+    "unknown_reasons": {
+      "pending_temporal_support": 31,
+      "no_contact_or_relative_motion": 188,
+      "ball_unavailable": 118,
+      "ambiguous_people": 1,
+      "continuity_expired": 7,
+      "no_supported_controller": 14,
+      "ambiguous_continuity": 2
+    },
+    "controller_frames": {
+      "10:S1-T4": 79,
+      "10:S1-T1": 36,
+      "10:S1-T12": 4,
+      "10:S1-T26": 1,
+      "10:S1-T3": 87,
+      "10:S1-T5": 5,
+      "10:S1-T9": 24
+    },
+    "shot_contact_candidates": 4,
+    "attributed_shots": 0,
+    "hardware_sampled_frames": 341,
+    "hardware_frames_by_kind": {
+      "hoop": 267,
+      "backboard": 221
+    }
+  },
+  "processing_s": 47.181110578000016,
+  "limitations": [
+    "Controller is repeated body proximity, not verified hand contact or tactical possession.",
+    "Only accepted ball measurements establish/change control. Brief inferred continuity is labelled separately.",
+    "Silhouette distance, relative-motion limits and temporal windows are development heuristics, not hand-contact evidence.",
+    "Incorrect accepted ball/player detections, roles and identity links can produce wrong control.",
+    "Pass paths interpolate estimated controller endpoints. Airborne ball court coordinates remain unknown.",
+    "Historical Colab exports have no source-video hash; coordinate/frame alignment is checked.",
+    "Player identities, automatic classes, segmentation and calibration are inherited unchanged.",
+    "Player tracker/ReID/GMC are inherited from the automatic source; ball GMC/ReID are disabled.",
+    "These development clips and thresholds are not held-out accuracy evaluation.",
+    "SAM 3 hardware IDs link nearby same-prompt boxes. IDs can fragment or switch, and extra candidates can persist.",
+    "Adaptive hardware detection can miss shots when the cached ball or coarse basket detections miss the approach.",
+    "Shot candidates use measured image-space box approaches. Overlap can occur without physical contact. Basket outcome remains unknown.",
+    "A recent measured holder is an inferred shooter. Missed players or wrist evidence can still cause wrong attribution.",
+    "Shot lines interpolate from a player floor position to the nominal basket center. Basket side is assigned using approximate camera matching."
+  ]
+}
+=== Finished clip 10, exit 0, elapsed 884.2s ===
+=== Starting Beer Sheva clip 29 ===
+Traceback (most recent call last):
+  File "/content/beer-sheva/driver-29.py", line 22, in <module>
+    assert VIDEO.is_file(), VIDEO
+           ~~~~~~~~~~~~~^^
+AssertionError: /content/beer-sheva/data/raw/29.mp4
+=== Finished clip 29, exit 1, elapsed 0.6s ===
+=== Starting Beer Sheva clip 76 ===
+Traceback (most recent call last):
+  File "/content/beer-sheva/driver-76.py", line 22, in <module>
+    assert VIDEO.is_file(), VIDEO
+           ~~~~~~~~~~~~~^^
+AssertionError: /content/beer-sheva/data/raw/76.mp4
+=== Finished clip 76, exit 1, elapsed 0.7s ===
+[0;31m---------------------------------------------------------------------------[0m[0;31mRuntimeError[0m                              Traceback (most recent call last)[0;32m/tmp/ipykernel_481/4236779681.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     67[0m     [0mprint[0m[0;34m([0m[0;34mf"=== Finished clip {name}, exit {status}, elapsed {elapsed:.1f}s ==="[0m[0;34m,[0m [0mflush[0m[0;34m=[0m[0;32mTrue[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     68[0m [0;32mif[0m [0mfailed[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 69[0;31m     [0;32mraise[0m [0mRuntimeError[0m[0;34m([0m[0;34mf"Failed clips: {failed}"[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[0;31mRuntimeError[0m: Failed clips: ['29', '76']

@@ -1,0 +1,252 @@
+{
+  "status": "complete",
+  "automatic_only": true,
+  "manual_labels_used": false,
+  "configuration": {
+    "videos": "/content/beer-sheva/data/raw",
+    "clips": [
+      "10"
+    ],
+    "source": null,
+    "render_only": false,
+    "output": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/01-foundation",
+    "model": "yolo26s.pt",
+    "skip_ball": true,
+    "ball_class": 32,
+    "model_provenance": null,
+    "person_model": "/content/beer-sheva/models/yolo26s.pt",
+    "person_tracker": "tracktrack",
+    "person_reid": true,
+    "reid_model": "/content/beer-sheva/models/yolo26n-cls.pt",
+    "person_imgsz": 640,
+    "person_conf": 0.2,
+    "person_iou": 0.7,
+    "person_track_high_thresh": 0.35,
+    "person_track_low_thresh": 0.15,
+    "person_new_track_thresh": 0.35,
+    "person_min_track_len": 2,
+    "person_track_buffer": 50,
+    "device": "0",
+    "threads": 4,
+    "imgsz": 1280,
+    "conf": 0.15,
+    "tiles": true,
+    "tile_size": 960,
+    "person_crops": true,
+    "automatic_court": true,
+    "court_models": "/content/beer-sheva/models/kalicalib",
+    "court_interval": 5
+  },
+  "ball_configuration": {
+    "detection_confidence": 0.15,
+    "nms_iou": 0.4,
+    "max_ball_height_fraction": 0.08,
+    "max_gap_s": 0.12,
+    "association_radius_diagonal": 0.035,
+    "max_speed_diagonal_s": 1.5,
+    "confirmation_frames": 2,
+    "candidate_margin": 0.08,
+    "possession_confirmation_s": 0.12,
+    "possession_min_score": 0.55,
+    "possession_margin": 0.12
+  },
+  "clips": {
+    "10": {
+      "status": "complete",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 50.0,
+        "frames": 597,
+        "sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229"
+      },
+      "source": null,
+      "minimap_smoothing": {
+        "method": "robust Kalman/RTS",
+        "display_only": true,
+        "raw_court_xy_preserved": true,
+        "gaps_filled": false,
+        "offline_future_frames_used": true,
+        "diagnostics": {
+          "observed_smoothed_rows": 4369,
+          "matched_observed_triples": 4151,
+          "raw_median_second_difference_m": 0.09308036576266598,
+          "smoothed_median_second_difference_m": 0.0017899824060551618,
+          "median_roughness_reduction_percent": 98.07694953560967,
+          "metric_is_smoothness_not_accuracy": true
+        }
+      },
+      "person_source": "fresh_tracktrack",
+      "person_tracker": {
+        "tracker_type": "tracktrack",
+        "track_high_thresh": 0.35,
+        "track_low_thresh": 0.15,
+        "new_track_thresh": 0.35,
+        "track_buffer": 50,
+        "match_thresh": 0.7,
+        "lost_match_thr": 0.0,
+        "iou_weight": 0.5,
+        "reid_weight": 0.5,
+        "conf_weight": 0.1,
+        "angle_weight": 0.05,
+        "penalty_p": 0.2,
+        "penalty_q": 0.4,
+        "reduce_step": 0.05,
+        "tai_thr": 0.55,
+        "min_track_len": 2,
+        "gmc_method": "sparseOptFlow",
+        "with_reid": true,
+        "model": "/content/beer-sheva/models/yolo26n-cls.pt"
+      },
+      "person_reid": true,
+      "person_gmc": "sparseOptFlow",
+      "person_detector_config": {
+        "imgsz": 640,
+        "conf": 0.2,
+        "iou": 0.7,
+        "classes": [
+          0
+        ]
+      },
+      "counts": {
+        "ball_status": {
+          "unknown": 597
+        },
+        "possession_status": {
+          "unknown": 597
+        },
+        "minimap_marker_frames": 0,
+        "calibrated_frames": 597
+      },
+      "timings_s": {
+        "person_inference_s": 40.72247259099959,
+        "camera_s": 46.44330320899826,
+        "ball_detection_s": 0.0003906960010908733,
+        "ball_association_s": 0.014141787001676676,
+        "render_encode_s": 13.906211223000014
+      },
+      "total_processing_s": 104.20192461500005,
+      "annotated_frames_decoded": 597,
+      "accuracy_metrics": null,
+      "artifacts_sha256": {
+        "positions.csv": "995e445e5403f472cb67f3be22b25f045d81b2ceb392d72c14a0fd679d52b316",
+        "clean.mp4": "dbfd712e4086d10757f3d886658a971f2fe36008f5b02e42393fdd4b50fe6535",
+        "frames.jsonl": "d7bc641329b83c6ba5376e211a9af6f48295b8d02bfb001e520fac21baa73f8d",
+        "review-data.json": "397f86cb3a822c80dbaf28998fa715eca1075486c1405af92a480b61342c01b1",
+        "frame-0476.jpg": "1af030ffcd483a4150105d8b80e1e37abb479d6b5825d15a012cecd1d68121d8",
+        "annotated.mp4": "dbfd712e4086d10757f3d886658a971f2fe36008f5b02e42393fdd4b50fe6535",
+        "frame-0357.jpg": "5b0f565be58ccaa37d3cb8d0c48d07f9fd2d53ce68544078dd2b1b409f5d447e",
+        "frame-0000.jpg": "c4b494b22b473ee782e767f1b65aef2a4bd800c5a7d07fcd1f35eaf09d2347b9",
+        "person_tracker.yaml": "019ce313f5920329db6134194ed3c19567ae4b7f3ba5008b3540f9761d11018c",
+        "ball.csv": "3e7e4e12157c5dcae6b7024c5066cbf23cbac0bfe48a2ba7084b76c5855951dd",
+        "frame-0596.jpg": "521bad9e9563872599701196e8c633dba217b2430da04af3bac9666778041fda",
+        "frame-0119.jpg": "0df73b34404f01a1bc7ab554089e0ea1b1cceae0c9c8d14858c3e7e26275762e",
+        "frame-0238.jpg": "f38c1cbcd7af5ac9a882e85634e6fa485751decc66c4ac0416a1273d49ad6c39"
+      },
+      "silhouettes": {
+        "matched_masks": 5285,
+        "observed_tracks": 5473,
+        "missing_masks": 188,
+        "decoded_frames": 597,
+        "segmentation_inference_s": 13.692803288999244,
+        "segmentation_inference_fps": 43.59954549844647,
+        "processing_s": 57.09093766000001,
+        "coverage_is_not_accuracy": true
+      }
+    }
+  },
+  "accuracy_metrics": null,
+  "versions": {
+    "torch": "2.12.1",
+    "torchvision": "0.27.1",
+    "ultralytics": "8.4.158",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "limitations": [
+    "Detector weights/classes are recorded; basketball performance on these clips is unvalidated.",
+    "Controller is repeated body proximity, not verified hand contact, dribble or tactical possession.",
+    "A nearby ball in flight may still create a false control estimate. Scores are not probabilities.",
+    "Unknown ball/control is retained; predictions never establish possession.",
+    "Orange map ring is the estimated controller floor position, never airborne ball XY.",
+    "Fresh tracks, when used, are new run-local person hypotheses with unknown roles/teams.",
+    "Automatic calibration and bbox footpoints are unverified; assumed court is 28 x 15 m.",
+    "Offline processing; CPU/GPU timings are measured, not playback FPS."
+  ],
+  "court_assumption": {
+    "length_m": 28.0,
+    "width_m": 15.0,
+    "key_depth_m": 5.8,
+    "key_width_m": 4.9
+  },
+  "model": {
+    "skipped": true,
+    "reason": "person_court_foundation_only"
+  },
+  "court_assets": {
+    "model_resnet.py": {
+      "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/kalicalib/model_resnet.py",
+      "sha256": "22a0a90f3804aee6461e0bba59758c36f6f76ef197bd0abe00c9907f9e6ec594"
+    },
+    "model_test.pth": {
+      "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/models/model_test.pth",
+      "sha256": "d3718c40a06cbaf6beb14b669755866b2d7766a9258d431f44521a208951752c"
+    },
+    "model_challenge.pth": {
+      "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/models/model_challenge.pth",
+      "sha256": "ab2ec59e87fd028740494302f17bcdf2dc0269f6499b4a559fc411f9d507fee7"
+    },
+    "LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/CEA-LIST/KaliCalib/3b3f52b59e8e38e155ba7e9c681281d44748c173/LICENSE.txt",
+      "sha256": "553c75035cad4b13f6c6238157ffdd40e21c949d7e5e9372d7c630e1b3bb7dcc"
+    }
+  },
+  "source_sha256": {
+    "kalicalib_reference.py": "40d6fa1e1c1dc5aba5ef08a200567559a3f4d2dfaae14e4977b1d956fca0cd75",
+    "ball_cli.py": "57b7d09171f56b5e8ee4d2b430f5e65d6d72ec94b813b55cf1db693ecf519675",
+    "calibration.py": "17ff2c218f9406a0610dbcd9daff29dbcbada44c0cb9cd327fe7b7c3f5df12e5",
+    "temporal_projection.py": "b9c47f93fc8081bfa4140d5487cecc3a2deb5684b2f5ae26f1afc33edc7a72af",
+    "export.py": "545546bca1e09a52d8502ab2bc27e6fc01a2a774a9955fded81fa3427ee406e0",
+    "ball.py": "db7a9c5ee6672678eec09fde4fd66e4a66601ca246e250517d22b0089f8c9444",
+    "identity_presentation.html": "acd37a47b8cc690db0b50d313658199fd8ba0eafe145814f1a66e93ab24e6403",
+    "court.py": "0685ea5b2efd8553df864235b60ddb293cb8cff6089cb6cf5a9d337c420b364e",
+    "auto_calibration.py": "0243526bf1f29845fb467d242248697fea347f85b771a8eb828b5db48a8f4a17",
+    "silhouette_presentation.py": "52424d4bb4792d447f43b1f29a56abc113d9fac9a93d18110ae38917a26ceefb"
+  },
+  "person_model": {
+    "path": "/content/beer-sheva/models/yolo26s.pt",
+    "sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b"
+  },
+  "total_processing_s": 106.37312074600004,
+  "source_presentation": "/content/beer-sheva/outputs/unified-10-beer-sheva-3-1128/01-foundation",
+  "source_experiment_sha256": "1141be4ef3a183314b569e56b9df70da1a1b15760e48038910d19d9122da0e09",
+  "silhouettes": {
+    "model": "/content/beer-sheva/models/yolo26s-seg.pt",
+    "model_sha256": "3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+    "device": "0",
+    "imgsz": 640,
+    "conf": 0.2,
+    "iou": 0.7,
+    "classes": [
+      0
+    ],
+    "retina_masks": true,
+    "association": "one-to-one maximum box IoU",
+    "minimum_association_iou": 0.3,
+    "alpha": 0.4,
+    "missing_mask_policy": "null; label only",
+    "role_source": "existing automatic source; roles may remain unknown",
+    "tracking_identity_projection_rerun": false,
+    "accuracy_metrics": null,
+    "versions": {
+      "ultralytics": "8.4.158",
+      "torch": "2.12.1",
+      "opencv-python": "4.12.0.88",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1"
+    }
+  },
+  "silhouette_processing_s": 60.09298101599995
+}

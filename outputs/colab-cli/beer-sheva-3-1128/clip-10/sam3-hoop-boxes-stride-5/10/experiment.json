@@ -1,0 +1,42 @@
+{
+  "status": "complete",
+  "model": "facebook/sam3",
+  "model_revision": "3c879f39826c281e95690f02c7821c4de09afae7",
+  "source": "10.mp4",
+  "source_sha256": "b39d2631c48f45abdb74e17b9b0450b17b4b9ab99b9a79fde5a533e2d47b9229",
+  "prompts": [
+    "basketball hoop",
+    "basketball backboard"
+  ],
+  "sample_stride": 5,
+  "confidence_threshold": 0.3,
+  "mode": "adaptive_boxes",
+  "mask_threshold": null,
+  "device": "NVIDIA L4",
+  "dtype": "torch.bfloat16",
+  "automatic_only": true,
+  "offline_processing": true,
+  "manual_labels_used": false,
+  "tracking": false,
+  "packages": {
+    "torch": "2.12.1",
+    "transformers": "5.24.1",
+    "opencv-python": "4.12.0.88",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "implementation_sha256": {
+    "sam3_hoop_cli.py": "6eda56b7c91276034705e94b4397fb4537279c881e31914a068f283b0ca7681d",
+    "hoop_sampling.py": "64e7583a484dcb3ff5f55d41e90be0ab20ccac3267adb846ce628dbc2f66b142"
+  },
+  "ball_sha256": "e5122eb2bc6fea3c5c3deaa08ccf3c11ca882eb8a23c1d1720bfe7ced0849c1a",
+  "refinement": {
+    "margin_diagonal": 0.05,
+    "lead_s": 0.3,
+    "tail_s": 0.2
+  },
+  "processing_s": 115.11290358600013,
+  "artifacts_sha256": {
+    "detections.jsonl": "6d2282068093c4dd4f234fce7bbbed504a09b88db057cd85a92b20547c58087c",
+    "summary.json": "acd3a3d6587935ff06c58407115d6715aff87eeba449c0b528bf9f985f380721"
+  }
+}

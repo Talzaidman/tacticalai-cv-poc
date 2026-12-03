@@ -1,0 +1,49 @@
+[
+  {
+    "clip": "10",
+    "frames": 597,
+    "fps": 50.0,
+    "duration_s": 11.94,
+    "pipeline_s": 884.228,
+    "court_frames": 597,
+    "counts": {
+      "ball_states": {
+        "detected": 423,
+        "predicted": 56,
+        "none": 118
+      },
+      "pass_events": 8,
+      "control_states": {
+        "unknown": 361,
+        "estimated_control": 154,
+        "estimated_control_continuity": 82
+      },
+      "unknown_reasons": {
+        "pending_temporal_support": 31,
+        "no_contact_or_relative_motion": 188,
+        "ball_unavailable": 118,
+        "ambiguous_people": 1,
+        "continuity_expired": 7,
+        "no_supported_controller": 14,
+        "ambiguous_continuity": 2
+      },
+      "controller_frames": {
+        "10:S1-T4": 79,
+        "10:S1-T1": 36,
+        "10:S1-T12": 4,
+        "10:S1-T26": 1,
+        "10:S1-T3": 87,
+        "10:S1-T5": 5,
+        "10:S1-T9": 24
+      },
+      "shot_contact_candidates": 4,
+      "attributed_shots": 0,
+      "hardware_sampled_frames": 341,
+      "hardware_frames_by_kind": {
+        "hoop": 267,
+        "backboard": 221
+      }
+    },
+    "video": "C:\\Users\\zaita\\OneDrive\\Documents\\POC Basketball\\outputs\\colab-cli\\beer-sheva-3-1128\\clip-10\\06-final-shots-boxes-stride-5\\10\\annotated.mp4"
+  }
+]
