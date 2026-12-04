@@ -4,17 +4,17 @@ from dataclasses import asdict, dataclass
 import math
 
 import numpy as np
+import cv2
 
 from .court import BASKET_OFFSET_M
+from .minimap_3d import camera_view_on_court
 
 
 @dataclass(frozen=True)
 class ShotConfig:
-    maximum_holder_age_s: float = 1.25
+    maximum_holder_age_s: float = 1.8
     minimum_flight_s: float = .08
-    maximum_release_observation_delay_s: float = .24
     maximum_approach_gap_s: float = .20
-    minimum_rival_wrist_score: float = .55
     contact_cooldown_s: float = .65
     endpoint_hold_s: float = .35
     maximum_camera_age_s: float = .25
@@ -25,8 +25,8 @@ class ShotConfig:
             raise ValueError('Shot settings must be positive and finite')
         if self.minimum_flight_s > self.maximum_holder_age_s:
             raise ValueError('Minimum shot flight exceeds the holder cutoff')
-        if max(self.minimum_rival_wrist_score, self.maximum_target_image_error_fraction) > 1:
-            raise ValueError('Shot score and image error fractions must not exceed one')
+        if self.maximum_target_image_error_fraction > 1:
+            raise ValueError('Shot image error fraction must not exceed one')
 
 
 def _measurement(frame):
@@ -68,26 +68,15 @@ def _control(frame):
     return frame.get('possession_raw', frame['possession'])
 
 
-def _shooter(frames, index, holder_index, approach_index, recent, fps, config):
+def _shooter_reason(index, holder_index, fps, config):
     if holder_index is None:
-        return 'no_measured_holder_in_ball_segment', None
+        return 'no_measured_holder_in_scene'
     age = (index-holder_index)/fps
     if age > config.maximum_holder_age_s+1e-9:
-        return 'stale_holder', None
+        return 'stale_holder'
     if age+1e-9 < config.minimum_flight_s:
-        return 'insufficient_time_after_last_control', None
-    flight = [i for i, _ in recent if i > holder_index]
-    if (approach_index <= holder_index or not flight or
-            (flight[0]-holder_index)/fps > config.maximum_release_observation_delay_s+1e-9):
-        return 'missing_ball_evidence_after_control', None
-    holder = _control(frames[holder_index])['controller_person_id']
-    for i in flight:
-        if any(candidate.get('person_id') != holder and
-               candidate.get('geometry_source') == 'wrist_keypoints' and
-               candidate.get('contact_score', 0.) >= config.minimum_rival_wrist_score
-               for candidate in _control(frames[i]).get('candidates', [])):
-            return 'competing_wrist_contact', i
-    return 'recent_measured_holder', None
+        return 'insufficient_time_after_last_control'
+    return 'recent_measured_holder'
 
 
 def _basket_end(frames, index, hardware, fps, width, height, court, config):
@@ -133,6 +122,14 @@ def _basket_end(frames, index, hardware, fps, width, height, court, config):
         xy = point[:2]/point[2]
         if _distance_to_box(xy, box) <= tolerance:
             distances.append(side)
+    if not distances:
+        footprint = camera_view_on_court(matrix, width, height)
+        if footprint:
+            polygon = np.asarray(footprint, dtype=np.float32)
+            ends = [('left', [BASKET_OFFSET_M, center]), ('right', [length-BASKET_OFFSET_M, center])]
+            visible = [(side, xy) for side, xy in ends if cv2.pointPolygonTest(polygon, tuple(xy), False) >= 0]
+            if len(visible) == 1:
+                return visible[0], 'only_basket_in_estimated_floor_view', anchor
     if len(distances) != 1:
         return None, 'ambiguous_basket_end' if distances else 'hardware_camera_mismatch', anchor
     side = distances[0]
@@ -158,7 +155,6 @@ def infer_shot_events(frames, info, court, config=ShotConfig()):
             recent.clear()
         if segment is None or (scene, segment) != continuity:
             continuity = (scene, segment)
-            last_holder = None
             recent.clear()
         measurement = _measurement(frame)
         if measurement is None or segment is None:
@@ -177,7 +173,7 @@ def infer_shot_events(frames, info, court, config=ShotConfig()):
                       key=lambda hit: (hit[0]['kind'] != 'hoop', hit[2], -hit[0]['confidence']), default=None)
         if contact is not None:
             hardware, approach_frame, distance, previous_distance = contact
-            reason, rival_frame = _shooter(frames, index, last_holder, approach_frame, recent, fps, config)
+            reason = _shooter_reason(index, last_holder, fps, config)
             holder = _control(frames[last_holder]) if last_holder is not None else None
             shooter = holder['controller_person_id'] if reason == 'recent_measured_holder' else None
             start = holder.get('minimap_xy_m') if shooter is not None else None
@@ -192,7 +188,8 @@ def infer_shot_events(frames, info, court, config=ShotConfig()):
                          hardware_track_id=hardware['track_id'], hardware_confidence=hardware['confidence'],
                          ball_segment_id=segment, ball_image_xy=measurement[0].tolist(),
                          ball_box_distance_px=distance, approach_box_distance_px=previous_distance,
-                         shooter_player_id=shooter, attribution_reason=reason, rival_wrist_frame=rival_frame,
+                         shooter_player_id=shooter, attribution_reason=reason,
+                         shooter_track_id=holder.get('controller_track_id') if shooter is not None else None,
                          last_measured_holder_frame=last_holder,
                          last_measured_holder_age_s=(index-last_holder)/fps if holder is not None else None,
                          last_measured_holder_player_id=holder['controller_person_id'] if holder is not None else None,
@@ -207,7 +204,6 @@ def infer_shot_events(frames, info, court, config=ShotConfig()):
                     phase='inferred_in_flight' if i < index else 'possible_contact' if i == index else 'endpoint_hold')
             events.append(event)
             last_contact = index
-            last_holder = None
             recent.clear()
         recent.append((index, measurement))
     return dict(configuration=asdict(config), events=events, contact_candidates=len(events),

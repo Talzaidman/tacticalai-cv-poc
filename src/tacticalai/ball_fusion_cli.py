@@ -505,7 +505,8 @@ def run(args):
             'SAM 3 hardware IDs link nearby same-prompt boxes. IDs can fragment or switch, and extra candidates can persist.',
             'Adaptive hardware detection can miss shots when the cached ball or coarse basket detections miss the approach.',
             'Shot candidates use measured image-space box approaches. Overlap can occur without physical contact. Basket outcome remains unknown.',
-            'A recent measured holder is an inferred shooter. Missed players or wrist evidence can still cause wrong attribution.',
+            'Shot attribution uses the last measured holder within the configured window, across ball-track gaps within a camera shot.',
+            'When hardware matching fails, an endpoint can use the only basket inside the estimated camera floor view.',
             'Shot lines interpolate from a player floor position to the nominal basket center. Basket side is assigned using approximate camera matching.'])
     if refine_backboard_camera:
         from .backboard_calibration_cli import refine_people_projection

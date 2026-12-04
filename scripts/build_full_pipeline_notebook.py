@@ -62,7 +62,7 @@ VIDEO_ROOT = ROOT / 'data/raw'
 CLIP_NAME = 'attack_clip2'  # Validate on this 7-second clip, then switch to 'galil_elion_offense_30s'.
 if cli_run:
     CLIP_NAME = cli_run['clip']
-SHOT_MAX_HOLDER_AGE_S = 1.25  # Seconds from last measured control to possible basket contact.
+SHOT_MAX_HOLDER_AGE_S = 1.8  # Seconds from last measured control to possible basket contact.
 HOOP_STRIDE = 5  # Use 1 for the full-rate boxes-only reference.
 BACKBOARD_CALIBRATION = bool(cli_run.get('backboard_calibration', False)) if cli_run else False
 VIDEO = VIDEO_ROOT / f'{CLIP_NAME}.mp4'
@@ -135,7 +135,7 @@ for name in ('yolo26s.pt','yolo26n-cls.pt','yolo26s-seg.pt','yolo26n-pose.pt'):
 
 HOOP_STAGE = f'sam3-hoop-boxes-stride-{HOOP_STRIDE}'
 FINAL_STAGE = f'06-final-shots-boxes-stride-{HOOP_STRIDE}'
-if SHOT_MAX_HOLDER_AGE_S != 1.25:
+if SHOT_MAX_HOLDER_AGE_S != 1.8:
     FINAL_STAGE += f'-holder-{SHOT_MAX_HOLDER_AGE_S}s'
 if BACKBOARD_CALIBRATION:
     FINAL_STAGE += '-backboard-calibration'
@@ -367,6 +367,7 @@ from IPython.display import Video, display
 clip_output = final/CLIP_NAME
 required = [final/'experiment.json', clip_output/'metadata.json', clip_output/'frames.jsonl',
             clip_output/'ball_possession.csv', clip_output/'annotated.mp4', clip_output/'shot_events.json',
+            clip_output/'pass_events.json',
             jerseys/'experiment.json', jerseys/CLIP_NAME/'metadata.json',
             jerseys/CLIP_NAME/'frames.jsonl', jerseys/CLIP_NAME/'jersey_evidence.json',
             scene_review/'index.html', scene_review/f'broadcast{VIDEO.suffix.lower()}']

@@ -79,17 +79,16 @@ class ShotEventsTests(unittest.TestCase):
         self.assertIsNone(event['shooter_player_id'])
         self.assertIsNone(frames[7]['shot_event'])
 
-    def test_competing_wrist_and_ball_segment_change_block_attribution(self):
+    def test_recent_holder_survives_ball_track_break(self):
         frames = make_flight()
-        frames[4]['possession']['candidates'] = [dict(person_id='other',
-            geometry_source='wrist_keypoints', contact_score=.7)]
-        event, = infer_shot_events(frames, INFO, COURT)['events']
-        self.assertEqual(event['attribution_reason'], 'competing_wrist_contact')
-        self.assertIsNone(event['shooter_player_id'])
-        for frame in frames[5:]:
+        for frame in frames[3:7]:
+            frame['ball_temporal'].update(state='none', segment_id=None, measurement_xy=None)
+        for frame in frames[7:]:
             frame['ball_temporal']['segment_id'] = 2
         event, = infer_shot_events(frames, INFO, COURT)['events']
-        self.assertEqual(event['attribution_reason'], 'no_measured_holder_in_ball_segment')
+        self.assertEqual(event['shooter_player_id'], 'p1')
+        self.assertEqual(event['last_measured_holder_frame'], 2)
+        self.assertEqual(event['start_xy_m'], [7., 5.])
 
     def test_predicted_overlap_and_approach_across_camera_cut_do_not_count(self):
         for mode in ('predicted', 'cut'):
