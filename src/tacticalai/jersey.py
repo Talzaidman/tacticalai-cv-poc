@@ -26,6 +26,9 @@ class JerseyConfig:
     track_gap_s: float = .50
     maximum_samples: int = 32
     maximum_uniform_distance_lab: float = 20.
+    scan_unclassified: bool = False
+    consistent_read_anchor_score: float = .85
+    consistent_read_support_score: float = .35
 
 
 def player_segments(frames, fps, config):
@@ -38,13 +41,18 @@ def player_segments(frames, fps, config):
             active.clear()
         for row_index, row in enumerate(frame['tracks']):
             raw_id = row.get('track_id')
-            if row.get('role') != 'player' or raw_id is None:
+            role = row.get('role')
+            evidence_only = (config.scan_unclassified and role in (None, 'unknown')
+                             and row.get('court_region') == 'inside'
+                             and row.get('role_source') != 'manual_visual_review')
+            if raw_id is None or (role != 'player' and not evidence_only):
                 continue
-            key = raw_id, row.get('identity_segment_id'), row.get('player_id')
+            key = raw_id, row.get('identity_segment_id'), row.get('player_id'), evidence_only
             segment = active.get(key)
             if segment is None or index - segment['observations'][-1][0] > config.track_gap_s * fps:
                 segment = dict(segment=len(segments), track_id=raw_id,
-                               identity_segment_id=key[1], source_player_id=key[2], observations=[])
+                               identity_segment_id=key[1], source_player_id=key[2],
+                               evidence_only=evidence_only, observations=[])
                 active[key] = segment
                 segments.append(segment)
             segment['observations'].append((index, row_index))
@@ -55,10 +63,10 @@ def torso_crop(image, row):
     """Extract native pixels and the target person's foreground in crop coordinates."""
     x1, y1, x2, y2 = row['bbox_xyxy']
     width, height = x2 - x1, y2 - y1
-    x, y, right, bottom = (
-        max(0, round(x1 + .08 * width)), max(0, round(y1 + .20 * height)),
-        min(image.shape[1], round(x2 - .08 * width)), min(image.shape[0], round(y1 + .62 * height)),
-    )
+    left, top, right, bottom = row.get('_jersey_pose_bounds') or (
+        x1 + .08 * width, y1 + .20 * height, x2 - .08 * width, y1 + .62 * height)
+    x, y = max(0, round(left)), max(0, round(top))
+    right, bottom = min(image.shape[1], round(right)), min(image.shape[0], round(bottom))
     polygon = row.get('silhouette_xy')
     if right - x < 18 or bottom - y < 20 or not polygon or len(polygon) < 3:
         return None
@@ -189,10 +197,13 @@ def resolve_segments(frames, segments, samples, scope, fps, config):
         evidence = samples.get(segment['segment'], [])
         reads = defaultdict(list)
         corroboration = defaultdict(list)
+        consistent = defaultdict(list)
         for item in sorted(evidence, key=lambda item: item['frame_idx']):
             read = item['read']
             if read is None:
                 continue
+            if read['score'] >= config.consistent_read_support_score:
+                consistent[read['number']].append((item['frame_idx'], read['score']))
             if read['score'] < config.minimum_score:
                 if read['score'] >= config.corroboration_score:
                     corroboration[read['number']].append(item['frame_idx'])
@@ -200,6 +211,17 @@ def resolve_segments(frames, segments, samples, scope, fps, config):
             indices = reads[read['number']]
             if not indices or item['frame_idx'] - indices[-1] >= round(config.sample_spacing_s * fps):
                 indices.append(item['frame_idx'])
+        if not reads and len(consistent) == 1:
+            candidate, observations_with_reads = next(iter(consistent.items()))
+            anchor = max(observations_with_reads, key=lambda item: item[1])
+            if anchor[1] >= config.consistent_read_anchor_score:
+                spacing = max(1, round(config.sample_spacing_s * fps))
+                indices = [anchor[0]]
+                for frame_idx, _ in observations_with_reads:
+                    if all(abs(frame_idx - previous) >= spacing for previous in indices):
+                        indices.append(frame_idx)
+                if len(indices) >= config.minimum_reads:
+                    reads[candidate] = sorted(indices)
         number = None
         status = 'unread'
         if reads:
@@ -217,7 +239,7 @@ def resolve_segments(frames, segments, samples, scope, fps, config):
                 status = 'conflicting_reads'
             elif len(supporting_indices) >= config.minimum_reads:
                 number = candidate
-                status = 'confirmed'
+                status = 'unclassified_track' if segment.get('evidence_only') else 'confirmed'
                 reads[candidate] = supporting_indices
                 supporting = [item for item in evidence if item['frame_idx'] in supporting_indices]
                 observed_team = decide_team(supporting, 'player', centers, TEAM_COLOR_CONFIG)['team_id']
@@ -233,7 +255,7 @@ def resolve_segments(frames, segments, samples, scope, fps, config):
                         jersey_number=number, source_team_id=source_team, uniform_lab=uniform,
                         observed_team_id=observed_team, jersey_player_id=None, status=status, support_frames=dict(reads))
         decisions.append(decision)
-        if number is not None:
+        if number is not None and not segment.get('evidence_only'):
             groups[number].append((decision, frames_seen))
 
     def same_uniform(first, second):

@@ -3,6 +3,38 @@ from tacticalai.jersey import (JerseyConfig, apply_decisions, player_segments, r
 from tacticalai.jersey_cli import followup_schedule
 
 
+def test_unclassified_on_court_ocr_never_assigns_jersey_identity():
+    frames = [dict(frame_idx=i, tracks=[
+        dict(track_id=18, court_region='inside'), dict(track_id=19, court_region='outside')
+    ]) for i in range(5)]
+    assert not player_segments(frames, 10, JerseyConfig())
+    config = JerseyConfig(scan_unclassified=True)
+    segments = player_segments(frames, 10, config)
+    segment, = segments
+    assert segment['track_id'] == 18
+    samples = {segment['segment']: [dict(frame_idx=i, read=dict(number='24', score=.98))
+                                     for i in (0, 2, 4)]}
+    decision, = resolve_segments(frames, segments, samples, 'clip', 10, config)
+    assert decision['jersey_number'] == '24'
+    assert decision['status'] == 'unclassified_track'
+    assert decision['jersey_player_id'] is None
+
+
+def test_consistent_lower_confidence_reads_require_separated_agreement():
+    frames = [dict(frame_idx=i, tracks=[dict(track_id=6, role='player', team_id='B')])
+              for i in range(8)]
+    config = JerseyConfig()
+    segments = player_segments(frames, 10, config)
+    samples = {0: [dict(frame_idx=i, read=dict(number='1', score=score))
+                   for i, score in [(0, .38), (2, .43), (6, .86)]]}
+    decision, = resolve_segments(frames, segments, samples, 'clip', 10, config)
+    assert decision['jersey_number'] == '1'
+    assert decision['support_frames']['1'] == [0, 2, 6]
+    samples[0].append(dict(frame_idx=4, read=dict(number='7', score=.40)))
+    decision, = resolve_segments(frames, segments, samples, 'clip', 10, config)
+    assert decision['jersey_number'] is None
+
+
 def test_visual_identity_uses_measured_uniform_and_does_not_join_overlapping_tracks():
     red = [43, 45, 29]
     white = [71, 1, 3]

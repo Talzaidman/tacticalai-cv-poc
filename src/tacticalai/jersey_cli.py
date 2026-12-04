@@ -85,6 +85,49 @@ def decoded_frames(path, expected):
         cap.release()
 
 
+def estimate_torso_bounds(video, frames, segments, weights):
+    """Attach temporary shoulder-to-hip bounds to matched player observations."""
+    import torch
+    from ultralytics import YOLO
+
+    from .pose_cache_cli import match_poses
+
+    torch.set_num_threads(2)
+    model = YOLO(str(weights))
+    if model.task != 'pose':
+        raise ValueError('Expected pose model weights')
+    scheduled = defaultdict(list)
+    for segment in segments:
+        for index, row in segment['observations']:
+            scheduled[index].append(frames[index]['tracks'][row])
+    count = 0
+    for index, image in decoded_frames(video, len(frames)):
+        people = scheduled.get(index)
+        if not people:
+            continue
+        result = model.predict(image, imgsz=960, device='cpu', verbose=False)[0]
+        poses = match_poses(people, result.boxes.xyxy.cpu().numpy(), result.keypoints.data.cpu().numpy())
+        by_id = {person['track_id']: person for person in people}
+        for pose in poses:
+            points = np.asarray(pose['keypoints_xy_conf'])[[5, 6, 11, 12]]
+            if np.min(points[:, 2]) < .35:
+                continue
+            row = by_id[pose['track_id']]
+            x1, y1, x2, y2 = row['bbox_xyxy']
+            top, bottom = points[:2, 1].mean(), points[2:, 1].mean()
+            if not .16*(y2-y1) <= bottom-top <= .65*(y2-y1):
+                continue
+            pad_x, pad_y = .12*(x2-x1), .10*(bottom-top)
+            left = max(x1, points[:, 0].min()-pad_x)
+            right = min(x2, points[:, 0].max()+pad_x)
+            if right-left >= 18 and bottom-top+2*pad_y >= 20:
+                row['_jersey_pose_bounds'] = [left, max(y1, top-pad_y), right, min(y2, bottom+pad_y)]
+                count += 1
+        if index % 50 == 0:
+            print(f'{video.stem}: pose crops through frame {index}/{len(frames)}', flush=True)
+    return count
+
+
 def sample_crops(video, frames, segments, fps, config):
     schedule = defaultdict(list)
     spacing = max(1, round(config.sample_spacing_s * fps))
@@ -204,7 +247,8 @@ def render_preview(video, frames, info, path):
 
 def run(args):
     cv2.setNumThreads(2)
-    config = JerseyConfig(minimum_score=args.minimum_score, minimum_reads=args.minimum_reads)
+    config = JerseyConfig(minimum_score=args.minimum_score, minimum_reads=args.minimum_reads,
+                          scan_unclassified=getattr(args, 'scan_unclassified', False))
     started = time.perf_counter()
     video, output = args.video.resolve(), args.output.resolve()
     if output.exists():
@@ -214,6 +258,9 @@ def run(args):
     frames, source = load_source(args.source, video, info)
     segments = player_segments(frames, fps, config)
     scope = f'{video.stem}-{info["sha256"][:12]}'
+    pose_weights = getattr(args, 'pose_weights', None)
+    if pose_weights and args.reuse_evidence:
+        raise ValueError('Pose-crop experiments require fresh OCR evidence')
     reused = None
     if args.reuse_evidence:
         previous = json.loads((args.reuse_evidence/'experiment.json').read_text(encoding='utf8'))
@@ -224,6 +271,8 @@ def run(args):
                 or previous.get('manual_labels_used') is not False or metadata.get('status') != 'complete'
                 or metadata.get('source') != source or metadata.get('video') != info
                 or metadata['artifacts_sha256']['jersey_evidence.json'] != sha256(prior_evidence)
+                or previous['configuration'].get('scan_unclassified', False) != config.scan_unclassified
+                or previous.get('pose_crops') is not None
                 or any(previous['configuration'].get(key) != getattr(config, key)
                        for key in ('sample_spacing_s', 'maximum_samples', 'track_gap_s'))):
             raise ValueError('Saved OCR evidence must match the video, tracks, and sampling settings')
@@ -239,6 +288,10 @@ def run(args):
                     identity_scope=scope, video=str(video), configuration=asdict(config),
                     team_color_configuration=TEAM_COLOR_CONFIG, model=model)
     write_json(output / 'experiment.json', manifest)
+    if pose_weights:
+        manifest['pose_crops'] = dict(weights_sha256=sha256(pose_weights),
+                                      matched_observations=estimate_torso_bounds(video, frames, segments, pose_weights),
+                                      imgsz=960, ultralytics=importlib.metadata.version('ultralytics'))
     if reused is None:
         raw_samples = collect_evidence(video, frames, segments, fps, config, ocr, clip / 'crops')
     else:
@@ -263,6 +316,9 @@ def run(args):
                 raise ValueError('The follow-up OCR model must match the saved evidence')
         followup_count = collect_followup(video, frames, schedule, samples, fps, ocr, clip/'crops')
         decisions = resolve_segments(frames, segments, samples, scope, fps, config)
+    for frame in frames:
+        for row in frame['tracks']:
+            row.pop('_jersey_pose_bounds', None)
     enriched = list(apply_decisions(frames, segments, decisions))
     with (clip / 'frames.jsonl').open('w', encoding='utf8') as stream:
         for frame in enriched:
@@ -292,6 +348,9 @@ def main():
     parser.add_argument('--minimum-reads', type=int, default=JerseyConfig.minimum_reads)
     parser.add_argument('--preview', action='store_true', help='Also render a review MP4 with assigned jersey labels')
     parser.add_argument('--reuse-evidence', type=Path, help='Reuse crops and OCR from a matching completed jersey run')
+    parser.add_argument('--pose-weights', type=Path, help='Compare pose-guided torso crops using local YOLO pose weights')
+    parser.add_argument('--scan-unclassified', action='store_true',
+                        help='Collect tentative OCR evidence for unclassified on-court tracks')
     args = parser.parse_args()
     if not 0 < args.minimum_score <= 1 or args.minimum_reads < 2:
         parser.error('Use a score in (0, 1] and at least two reads')
