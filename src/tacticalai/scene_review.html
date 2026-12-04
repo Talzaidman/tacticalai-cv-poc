@@ -6,23 +6,34 @@
 <style>
   :root { color-scheme: dark; font: 16px "Segoe UI", system-ui, sans-serif; color: #eff5f6; background: #10171f; }
   * { box-sizing: border-box; }
-  body { max-width: 1520px; margin: auto; padding: 24px; }
+  body { margin: auto; padding: 24px; }
   header { margin-bottom: 20px; }
   h1 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin: 4px 0; }
   h2 { font-size: 1rem; margin: 0; }
   p { margin: 0; color: #b5c4cf; }
   .brand { color: #58e4ef; font-weight: 700; letter-spacing: .12em; font-size: .82rem; }
-  main { display: grid; grid-template-columns: minmax(0, 2fr) minmax(290px, 1fr); gap: 16px; }
+  main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 16px; }
   section { background: #17222c; border: 1px solid #334452; border-radius: 12px; overflow: hidden; }
   .bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding: 12px; }
   .bar h2 { margin-right: auto; }
+  main section[aria-label="3D court"] > .bar:first-child,
+  main section[aria-label="Broadcast"] > .bar:first-child { min-height: 60px; }
   button, select { background: #223440; border: 1px solid #476070; border-radius: 6px; padding: 7px 11px; color: inherit; font: inherit; cursor: pointer; }
   button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid #58e4ef; outline-offset: 2px; }
   input { accent-color: #58e4ef; }
+  .court-key { display: flex; flex-wrap: wrap; gap: 12px; color: #eff5f6; font-size: .9rem; }
+  .court-key b { margin-right: 3px; }
   canvas { width: 100%; display: block; background: #141d26; cursor: grab; touch-action: none; }
   canvas:active { cursor: grabbing; }
-  video { width: 100%; display: block; background: #10171f; }
-  .sidebar { display: grid; align-content: start; gap: 16px; }
+  video { width: 100%; aspect-ratio: 1060 / 600; object-fit: contain; display: block; background: #10171f; }
+  .broadcast-frame { position: relative; }
+  #broadcast-overlay { position: absolute; inset: 0; height: 100%; object-fit: contain; background: transparent; pointer-events: none; }
+  #layers { border: 0; margin: 0; }
+  #layers[hidden], #events[hidden] { display: none; }
+  #layers label { white-space: nowrap; }
+  #events button[data-kind="pass"] { border-color: #58e4ef; }
+  #events button[data-kind="shot"] { border-color: #ff9e70; }
+  .inspectors { display: grid; gap: 16px; margin-top: 16px; }
   .details { padding: 12px; border-top: 1px solid #334452; min-height: 48px; }
   .timeline { margin-top: 16px; }
   #scrub { display: block; width: calc(100% - 24px); margin: 4px 12px 12px; }
@@ -59,29 +70,26 @@
     </div>
     <canvas id="court" width="1060" height="600" aria-label="3D court with estimated broadcast coverage and player tracks"></canvas>
     <div class="bar">
+      <div class="court-key" aria-label="Court marker legend">
+        <span><b style="color:#57bcff">●</b> Team A</span>
+        <span><b style="color:#ffa845">●</b> Team B</span>
+        <span><b style="color:#f1f5f9">●</b> Unassigned</span>
+        <label><input id="referees" type="checkbox"> <b style="color:#d8adff">●</b> Referees</label>
+        <span>Dashed outline · interpolated</span>
+      </div>
       <p>Drag to orbit. Click a marker to inspect.</p>
       <span id="view-status"></span>
     </div>
   </section>
-  <div class="sidebar">
     <section aria-label="Broadcast">
       <div class="bar"><h2>Broadcast</h2></div>
-      <video id="broadcast" src="broadcast__VIDEO_EXTENSION__" preload="auto" playsinline></video>
+      <div class="broadcast-frame">
+        <video id="broadcast" src="broadcast__VIDEO_EXTENSION__" preload="auto" playsinline></video>
+        <canvas id="broadcast-overlay" aria-hidden="true"></canvas>
+      </div>
+      <fieldset id="layers" class="bar" hidden><legend>Broadcast layers</legend></fieldset>
       <p id="error" hidden></p>
     </section>
-    <section aria-label="Track inspector">
-      <div class="bar">
-        <label for="track">Inspect track</label>
-        <select id="track"><option value="">Select a track</option></select>
-      </div>
-      <p id="details" class="details">Select a track to see its estimated court position.</p>
-    </section>
-    <section id="jersey" aria-labelledby="jersey-title" hidden>
-      <div class="bar"><h2 id="jersey-title">Jersey reads</h2></div>
-      <p id="jersey-summary" class="details"></p>
-      <div id="jersey-reads"></div>
-    </section>
-  </div>
 </main>
 <section class="timeline" aria-label="Timeline">
   <div class="bar">
@@ -96,16 +104,70 @@
     <output id="time"></output>
   </div>
   <input id="scrub" type="range" aria-label="Source frame" min="0" value="0">
+  <div id="events" class="bar" aria-label="Jump to event" hidden></div>
 </section>
+<div class="inspectors">
+    <section aria-label="Track inspector">
+      <div class="bar">
+        <label for="track">Inspect track</label>
+        <select id="track"><option value="">Select a track</option></select>
+      </div>
+      <p id="details" class="details">Select a track to see its estimated court position.</p>
+    </section>
+    <section id="jersey" aria-labelledby="jersey-title">
+      <div class="bar"><h2 id="jersey-title">Jersey reads</h2></div>
+      <p id="jersey-summary" class="details"></p>
+      <div id="jersey-reads"></div>
+    </section>
+</div>
 <script id="scene-data" type="application/json">__SCENE_DATA__</script>
 <script>
   const scene = JSON.parse(document.querySelector('#scene-data').textContent);
   const byId = id => document.getElementById(id);
   const canvas = byId('court'), ctx = canvas.getContext('2d');
   const video = byId('broadcast'), scrub = byId('scrub'), trackSelect = byId('track');
+  const overlay = byId('broadcast-overlay'), ink = overlay.getContext('2d');
+  const layers = new Map();
+  const eventStyle = {pass: ['Estimated pass', '#58e4ef'], shot: ['Possible shot contact', '#ff9e70']};
+  const eventName = (kind, event) => kind === 'shot' && event?.shooter_track_id != null
+    ? `Estimated shot · T${event.shooter_track_id}` : eventStyle[kind][0];
+  if (scene.video_size) [overlay.width, overlay.height] = scene.video_size;
+  const definitions = [
+    ['boxes', 'Track boxes', false], ['silhouettes', 'Silhouettes', false],
+    ['handler', 'Estimated handler', true], ['hardware', 'Hoop and backboard', false],
+    ['ball', 'Ball marker', true], ['trail', 'Ball trail', true],
+    ['pass', 'Passes', true], ['shot', 'Shot candidates', true],
+  ];
+  for (const [key, name, checked] of definitions) {
+    if (!scene.frames.some(frame => {
+      const value = frame.broadcast?.[key] ?? frame[key];
+      return Array.isArray(value) ? value.length : value;
+    }) && !scene.events?.some(event => event.kind === key)) continue;
+    const label = document.createElement('label');
+    const input = document.createElement('input');
+    input.type = 'checkbox';
+    input.checked = checked;
+    input.onchange = render;
+    label.append(input, ' '+name);
+    byId('layers').append(label);
+    layers.set(key, input);
+  }
+  byId('layers').hidden = !layers.size;
+  const enabled = key => Boolean(layers.get(key)?.checked);
+  const eventButtons = (scene.events || []).map(event => {
+    const button = document.createElement('button');
+    button.dataset.kind = event.kind;
+    button.textContent = `${eventName(event.kind, event)} · ${(event.frame/scene.fps).toFixed(2)} s`;
+    button.onclick = () => seekFrame(event.frame);
+    byId('events').append(button);
+    return {button, ...event};
+  });
   const {length_m: length, width_m: width} = scene.court;
   const lastFrame = scene.frames.length - 1;
   const coverageColor = '#d0f889';
+  const teamColors = {A:'#57bcff', B:'#ffa845', referee:'#d8adff', unassigned:'#f1f5f9'};
+  const teamColor = team => teamColors[team] || teamColors.unassigned;
+  const visibleTrack = track => !track.referee || byId('referees').checked;
   let frameIndex = 0, selected = '', azimuth = -24, elevation = 42;
   let markers = [], drag;
 
@@ -130,7 +192,9 @@
     team_unresolved: 'Team unresolved. Identity unassigned.',
     simultaneous_tracks: 'Tracks overlap. Identity unassigned.',
     ambiguous_uniform: 'Uniform matches are ambiguous. Identity unassigned.',
-    confirmed: 'Jersey identity assigned.'
+    confirmed: 'Jersey identity assigned.',
+    insufficient_reads: 'Unconfirmed OCR read. Track identity remains unassigned.',
+    unclassified_track: 'Repeated OCR reads on an unclassified track. Identity remains unassigned.'
   };
   if (scene.jersey) {
     byId('jersey').hidden = false;
@@ -142,7 +206,7 @@
       const card = document.createElement('div'), heading = document.createElement('h3');
       const status = document.createElement('p'), samples = document.createElement('div');
       card.className = 'read';
-      heading.textContent = `#${read.number} · Track ${read.track}`;
+      heading.textContent = `${read.assigned ? '' : 'Possible '}#${read.number} · Track ${read.track}`;
       if (read.uniform) {
         const swatch = document.createElement('span');
         swatch.className = 'uniform';
@@ -167,8 +231,10 @@
         };
         samples.append(button);
         sampleButtons.push({button, frame: sample.frame});
-        if (!readsAt.has(sample.frame)) readsAt.set(sample.frame, []);
-        readsAt.get(sample.frame).push(read);
+        if (!['insufficient_reads', 'unclassified_track'].includes(read.status)) {
+          if (!readsAt.has(sample.frame)) readsAt.set(sample.frame, []);
+          readsAt.get(sample.frame).push(read);
+        }
       }
       card.append(heading, status, samples);
       byId('jersey-reads').append(card);
@@ -198,6 +264,20 @@
     if (stroke) { ctx.strokeStyle = stroke; ctx.stroke(); }
   }
 
+  function pointAlongPath(points, progress) {
+    const lengths = points.slice(1).map((point, i) =>
+      Math.hypot(...point.map((value, axis) => value-points[i][axis])));
+    let distance = lengths.reduce((sum, length) => sum+length, 0) * Math.max(0, Math.min(1, progress));
+    for (const [i, length] of lengths.entries()) {
+      if (distance <= length && length > 0) {
+        const fraction = distance/length;
+        return points[i].map((value, axis) => value+(points[i+1][axis]-value)*fraction);
+      }
+      distance -= length;
+    }
+    return points[points.length-1];
+  }
+
   function ring(x, y, z, radius) {
     return Array.from({length: 32}, (_, i) => {
       const angle = i * Math.PI / 16;
@@ -214,6 +294,70 @@
     path(ring(x,y,3.05,.23), project, {stroke: '#ff9e70', close: true});
   }
 
+  function renderBroadcast(frame) {
+    ink.clearRect(0, 0, overlay.width, overlay.height);
+    const data = frame.broadcast;
+    if (!data) return;
+    const scale = overlay.height/360;
+    const line = (points, color, close = false) => {
+      if (points.length < 2) return;
+      ink.beginPath();
+      ink.moveTo(...points[0]);
+      for (const point of points.slice(1)) ink.lineTo(...point);
+      if (close) ink.closePath();
+      ink.strokeStyle = color;
+      ink.stroke();
+    };
+    const box = ([x1,y1,x2,y2], color) => {
+      ink.strokeStyle = color;
+      ink.strokeRect(x1,y1,x2-x1,y2-y1);
+    };
+    const caption = (text, x, y, color) => {
+      ink.font = `bold ${12*scale}px Segoe UI, sans-serif`;
+      ink.strokeStyle = '#10171f';
+      ink.strokeText(text,x,y);
+      ink.fillStyle = color;
+      ink.fillText(text,x,y);
+    };
+    ink.lineWidth = 2*scale;
+    ink.lineJoin = 'round';
+    if (enabled('silhouettes')) for (const [polygon, team] of data.silhouettes) line(polygon, teamColor(team), true);
+    if (enabled('boxes')) for (const [id, bounds, team] of data.boxes) {
+      const color = teamColor(team);
+      box(bounds, color);
+      caption(`T${id}`, bounds[0], Math.max(13*scale,bounds[1]-3*scale), color);
+    }
+    if (enabled('hardware')) for (const [kind, bounds] of data.hardware) {
+      box(bounds, '#ff9e70');
+      caption(kind, bounds[0], Math.max(13*scale,bounds[1]-3*scale), '#ff9e70');
+    }
+    if (enabled('handler') && data.handler) box(data.handler, '#86ffb3');
+    if (enabled('trail')) line(data.trail, '#ffc45e');
+    const marker = (x, y, color, dashed = false) => {
+      ink.setLineDash(dashed ? [3*scale,2*scale] : []);
+      ink.beginPath();
+      ink.arc(x,y,6*scale,0,2*Math.PI);
+      ink.strokeStyle = color;
+      ink.stroke();
+      ink.setLineDash([]);
+    };
+    if (enabled('ball') && data.ball) {
+      const [x,y,state] = data.ball;
+      marker(x,y,'#ffc45e',state === 'predicted');
+      if (state === 'predicted') caption('Predicted',x+9*scale,y,'#ffc45e');
+    }
+    let captionY = 20*scale;
+    for (const kind of ['pass', 'shot']) {
+      const event = frame[kind];
+      const atEvent = eventButtons.some(item => item.kind === kind && item.frame === frameIndex);
+      if (!enabled(kind) || (!event && !atEvent)) continue;
+      const [, color] = eventStyle[kind];
+      caption(eventName(kind, event), 10*scale, captionY, color);
+      captionY += 17*scale;
+      if (event?.ball_image_xy) marker(...event.ball_image_xy, color);
+    }
+  }
+
   function render() {
     const frame = scene.frames[frameIndex], project = camera();
     const reads = readsAt.get(frameIndex) || [];
@@ -228,6 +372,32 @@
       path(frame.view, project, {fill: '#d0f88943', close: true});
     }
     for (const line of scene.lines) path(line, project, {stroke: '#efd5b4'});
+    const movingBalls = [];
+    for (const kind of ['pass', 'shot']) {
+      const event = frame[kind];
+      if (!enabled(kind) || !event?.start_xy_m || !event.end_xy_m) continue;
+      ctx.lineWidth = 4;
+      ctx.setLineDash([9, 6]);
+      let points = [event.start_xy_m, event.end_xy_m];
+      if (kind === 'shot' && elevation < 90) {
+        const [startX, startY] = event.start_xy_m;
+        const [endX, endY] = event.end_xy_m;
+        const releaseHeight = 2;
+        const targetHeight = event.contact_kind === 'backboard' ? 3.45 : 3.05;
+        const arcLift = 1.8;
+        // Illustrative parabola with nominal release and basket heights.
+        points = Array.from({length: 33}, (_, i) => {
+          const t = i/32;
+          return [startX+(endX-startX)*t, startY+(endY-startY)*t,
+                  releaseHeight+(targetHeight-releaseHeight)*t+4*arcLift*t*(1-t)];
+        });
+      }
+      path(points, project, {stroke: eventStyle[kind][1]});
+      ctx.setLineDash([]);
+      if (Number.isFinite(event.progress)) {
+        movingBalls.push({point: project(pointAlongPath(points, event.progress)), color: eventStyle[kind][1]});
+      }
+    }
     if (byId('coverage').checked && frame.view?.length) {
       ctx.lineWidth = 3;
       path(frame.view, project, {stroke: coverageColor, close: true});
@@ -235,20 +405,28 @@
     const hoops = [scene.basket_offset, length-scene.basket_offset]
       .map(x => ({depth: project([x,width/2,1.5]).depth, draw: () => hoop(x, project)}));
     markers = [];
-    const players = frame.tracks.map(track => {
+    const players = frame.tracks.filter(visibleTrack).map(track => {
       const [x,y] = track.xy, base = project([x,y]), top = project([x,y,.38]);
       const read = reads.find(item => String(item.key) === String(track.key) && track.label === `T${item.track}`);
       const caption = read ? `#${read.number}?` : track.label;
       return {depth: base.depth, draw() {
-        const fill = {A:'#58e4ef', B:'#ff829d'}[track.team] || '#d2dbe3';
+        const group = track.referee ? 'referee' : track.team || 'unassigned';
+        const fill = teamColor(group);
         const active = String(track.key) === selected;
         if (active || track.handler) {
           ctx.lineWidth = 3;
+          if (track.handler && frame.handler_continuity) ctx.setLineDash([5, 4]);
           path(ring(x,y,.02,active ? .78 : .62), project,
                {stroke: active ? '#fff' : '#ffdc86', close: true});
+          ctx.setLineDash([]);
         }
-        path(ring(x,y,.02,.34), project, {fill: '#2c343a', close: true});
-        path(ring(x,y,.38,.34), project, {fill, close: true});
+        path(ring(x,y,.02,.38), project, {fill: '#2c343a', close: true});
+        ctx.lineWidth = track.interpolated ? 3 : 2;
+        if (track.interpolated) ctx.setLineDash([5, 4]);
+        path(ring(x,y,.38,.38), project, track.interpolated
+          ? {stroke: fill, close: true}
+          : {fill, stroke: '#10171f', close: true});
+        ctx.setLineDash([]);
         ctx.font = 'bold 15px Segoe UI, sans-serif';
         ctx.textAlign = 'center';
         const half = ctx.measureText(caption).width/2+5, labelY = top.y-15;
@@ -260,12 +438,21 @@
       }};
     });
     [...hoops, ...players].sort((a,b) => b.depth-a.depth).forEach(item => item.draw());
+    for (const {point, color} of movingBalls) {
+      ctx.beginPath();
+      ctx.arc(point.x, point.y, 6, 0, Math.PI*2);
+      ctx.fillStyle = '#ffc45e';
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = color;
+      ctx.stroke();
+    }
     byId('view-status').textContent = !byId('coverage').checked ? '' :
       frame.view === null ? 'Camera view unavailable' :
       frame.view.length ? 'Estimated in-frame floor' : 'Court outside camera view';
-    const track = frame.tracks.find(item => String(item.key) === selected);
+    const track = frame.tracks.find(item => String(item.key) === selected && visibleTrack(item));
     byId('details').textContent = track
-      ? `${track.label} · X ${track.xy[0].toFixed(2)} m · Y ${track.xy[1].toFixed(2)} m${track.handler ? ' · Estimated handler' : ''}`
+      ? `${track.label} · ${track.referee ? 'Referee' : track.team ? 'Team '+track.team : 'Unassigned'} · X ${track.xy[0].toFixed(2)} m · Y ${track.xy[1].toFixed(2)} m${track.interpolated ? ' · Interpolated position' : ''}${track.handler ? frame.handler_continuity ? ' · Estimated handler across a gap' : ' · Estimated handler' : ''}`
       : selected ? `${tracks.get(selected)} has no displayed position on this frame.`
                  : 'Select a track to see its estimated court position.';
     scrub.value = frameIndex;
@@ -274,6 +461,9 @@
       else button.removeAttribute('aria-current');
     }
     byId('time').textContent = `${(frameIndex/scene.fps).toFixed(2)} s · Frame ${frameIndex+1} / ${lastFrame+1}`;
+    renderBroadcast(frame);
+    for (const {button, kind} of eventButtons) button.hidden = !enabled(kind);
+    byId('events').hidden = !eventButtons.some(({button}) => !button.hidden);
   }
 
   function showFrame(index) {
@@ -312,6 +502,7 @@
   byId('speed').onchange = event => { video.playbackRate = Number(event.target.value); };
   scrub.oninput = () => seekFrame(Number(scrub.value));
   byId('coverage').onchange = render;
+  byId('referees').onchange = render;
   byId('perspective').onclick = () => { azimuth = -24; elevation = 42; render(); };
   byId('overhead').onclick = () => { azimuth = 0; elevation = 90; render(); };
   trackSelect.onchange = () => { selected = trackSelect.value; render(); };

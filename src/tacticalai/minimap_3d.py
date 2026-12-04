@@ -194,7 +194,7 @@ def replay_frame(row, image_size=None):
             track = Track(key, f'T{track_id}', xy, team if team in TEAM else None,
                           valid_point(item.get('footpoint_image_xy')))
             tracks.append(track)
-            if handler.get('status') == 'estimated_control':
+            if handler.get('status') in ('estimated_control', 'estimated_control_continuity'):
                 handler_key = handler.get('controller_identity_segment_id')
                 if handler_key is None:
                     handler_key = handler.get('controller_person_id')
