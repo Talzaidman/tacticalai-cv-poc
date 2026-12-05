@@ -2,7 +2,7 @@
 
 **Current development:** use `main` as the integration branch; `player-reid` is
 a legacy merged branch, not the current feature scope. See the
-[current handoff](docs/PROJECT_CONTEXT.md#current-handoff--30-november-2026)
+[current handoff](docs/PROJECT_CONTEXT.md#current-handoff)
 and [Git workflow/history](docs/GIT_WORKFLOW.md). The dated results and local
 preview links below are historical and may not exist on another workstation.
 

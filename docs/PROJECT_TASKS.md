@@ -13,7 +13,7 @@ Manual role labels exclude referees/staff; automatic role classification and
 verified calibration/identity accuracy remain unfinished. Preserve the current
 artifacts/configurations as the comparison checkpoint.
 
-The updated [project summary](PROJECT_CONTEXT.md#0-completed-checkpoint-and-future-research)
+The updated [project summary](PROJECT_CONTEXT.md#historical-experiment-references)
 records the delivered result and prioritized research. See
 [smoothing details](PROJECTION_SMOOTHING.md) for parameters, metrics and limits.
 
