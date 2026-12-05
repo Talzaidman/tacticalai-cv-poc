@@ -87,6 +87,9 @@ def jersey_reads(run, clip_name, info, source, staging, scene_frames):
                 raise ValueError('Jersey export does not follow the source timeline')
             assigned = {(item.get('identity_segment_id') or item.get('source_player_id') or str(item['track_id']),
                          f'T{item["track_id"]}'): item for item in row['tracks'] if item.get('jersey_player_id')}
+            jersey_by_track = {item['track_id']: item['jersey_number'] for item in assigned.values()}
+            for box in frame['broadcast']['boxes']:
+                box.append(jersey_by_track.get(box[0]))
             for track in frame['tracks']:
                 item = assigned.get((track['key'], track['label']))
                 if item is not None:
@@ -211,7 +214,7 @@ def export_review(run, video, output, title, jersey_run=None, clip_links=(), rec
                 events[event['event_id']] = (kind, event)
     scene['events'] = sorted([
         dict(kind=kind, frame=event['receive_frame'] if kind == 'pass' else event['contact_frame'],
-             shooter_track_id=event.get('shooter_track_id'))
+             release_frame=event.get('release_frame'), shooter_track_id=event.get('shooter_track_id'))
         for kind, event in events.values()
     ], key=lambda event: event['frame'])
     template = files('tacticalai').joinpath('scene_review.html').read_text(encoding='utf-8')

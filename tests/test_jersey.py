@@ -1,6 +1,17 @@
-from tacticalai.jersey import (JerseyConfig, apply_decisions, player_segments, resolve_segments,
+import numpy as np
+
+from tacticalai.jersey import (JerseyConfig, apply_decisions, player_segments, read_number, resolve_segments,
                                split_edge_interruptions, split_uniform_changes)
 from tacticalai.jersey_cli import followup_schedule
+
+
+def test_isolated_s_is_a_silhouette_supported_fallback_for_five():
+    mask = np.ones((10, 10), dtype=np.uint8)
+    letter = dict(text='S', score=.88, polygon=[[2, 2], [7, 2], [7, 7], [2, 7]])
+    assert read_number([letter], mask) == dict(number='5', score=.88, ocr_text='S')
+    assert read_number([letter], np.zeros_like(mask)) is None
+    assert read_number([dict(letter, text='SPORT')], mask) is None
+    assert read_number([letter, dict(letter, text='8', score=.73)], mask) == dict(number='8', score=.73)
 
 
 def test_unclassified_on_court_ocr_never_assigns_jersey_identity():

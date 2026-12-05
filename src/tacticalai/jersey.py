@@ -84,20 +84,28 @@ def torso_crop(image, row):
 
 
 def read_number(detections, mask):
-    """Accept a complete numeric text line supported by the player's silhouette."""
+    """Accept a silhouette-supported number or an isolated OCR lookalike."""
     numbers = []
+    lookalikes = []
     for detection in detections:
-        if not NUMBER.fullmatch(detection['text']):
+        text = detection['text']
+        if not NUMBER.fullmatch(text) and text != 'S':
             continue
         region = np.zeros_like(mask)
         polygon = np.rint(detection['polygon']).astype(np.int32)
         cv2.fillPoly(region, [polygon], 1)
         area = np.count_nonzero(region)
         if area and np.count_nonzero(region & mask) / area >= .80:
-            numbers.append(detection)
+            if text == 'S':
+                lookalikes.append(detection)
+            else:
+                numbers.append(detection)
     if len({d['text'] for d in numbers}) == 1:
         best = max(numbers, key=lambda d: d['score'])
         return dict(number=best['text'], score=best['score'])
+    if not numbers and lookalikes:
+        best = max(lookalikes, key=lambda d: d['score'])
+        return dict(number='5', score=best['score'], ocr_text='S')
     return None
 
 
